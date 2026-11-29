@@ -20,7 +20,7 @@
       <element ui_type="Button" label="Start">
         <action>
           <cmd name="run_in_background" cmd_type="api" fail_action="stop">runInBackground(true,UAC Information Monitor)</cmd>
-          <cmd name="registerUrc" cmd_type="urc">registerUrc();+ERFIDX:4,0,ant_num,&lt;12&gt;[scenario_info_ii,as_instance_info_ii,channel_info_ii,cdtn_info_ii],lte_band_num,&lt;lte_band_num&gt;[lte_band_ii],nr_band_num,&lt;nr_band_num&gt;[nr_band_ii];+ERFIDX:4,1,ant_sub_num,&lt;12&gt;[scenario_info_sub_ii,as_instance_info_sub_ii,channel_info_sub_ii,cdtn_info_sub_ii],lte_band_sub_num,&lt;lte_band_sub_num&gt;[lte_band_sub_ii],nr_band_sub_num,&lt;nr_band_sub_num&gt;[nr_band_sub_ii]</cmd>
+          <cmd name="registerUrc" cmd_type="urc">registerUrc();+ERFIDX:4,0,ant_num,&lt;15&gt;[scenario_info_ii,as_instance_info_ii,channel_info_ii,cdtn_info_ii],lte_band_num,&lt;lte_band_num&gt;[lte_band_ii],nr_band_num,&lt;nr_band_num&gt;[nr_band_ii];+ERFIDX:4,1,ant_sub_num,&lt;15&gt;[scenario_info_sub_ii,as_instance_info_sub_ii,channel_info_sub_ii,cdtn_info_sub_ii],lte_band_sub_num,&lt;lte_band_sub_num&gt;[lte_band_sub_ii],nr_band_sub_num,&lt;nr_band_sub_num&gt;[nr_band_sub_ii]</cmd>
           <cmd name="allow_urc" cmd_type="at_cmd">AT+EURCALLOW="+ERFIDX:"</cmd>
           <cmd name="request_dmf_urc" cmd_type="at_cmd" next_step="stop_dmf_urc|unregister">AT+ERFIDX=4,,1</cmd>
         </action>
@@ -35,7 +35,7 @@
     </element>
     <element ui_type="GroupView" label="ANT">
       <grid>outside</grid>
-      <sub_element column="6" batch_element="ant0~11"/>
+      <sub_element column="6" batch_element="ant0~14"/>
       <element ui_type="CheckBox" label="">
         <field>ant</field>
         <default>false</default>
@@ -61,7 +61,7 @@
       <element ui_type="CheckBox" label="Scenario">
         <field>scenario</field>
         <default>false</default>
-        <slave>scenario_info,scenario_info0~11,scenario_info_sub0~11</slave>
+        <slave>scenario_info,scenario_info0~14,scenario_info_sub0~14</slave>
         <options>
           <option state="true" value="1"/>
           <option state="false" value="0"/>
@@ -70,7 +70,7 @@
       <element ui_type="CheckBox" label="As_instance">
         <field>as_instance</field>
         <default>false</default>
-        <slave>as_instance_info,as_instance_info0~11,as_instance_info_sub0~11</slave>
+        <slave>as_instance_info,as_instance_info0~14,as_instance_info_sub0~14</slave>
         <options>
           <option state="true" value="1"/>
           <option state="false" value="0"/>
@@ -79,7 +79,7 @@
       <element ui_type="CheckBox" label="Split Band">
         <field>channel</field>
         <default>false</default>
-        <slave>channel_info,channel_info0~11,channel_info_sub0~11</slave>
+        <slave>channel_info,channel_info0~14,channel_info_sub0~14</slave>
         <options>
           <option state="true" value="1"/>
           <option state="false" value="0"/>
@@ -88,7 +88,7 @@
       <element ui_type="CheckBox" label="Condition">
         <field>cdtn</field>
         <default>false</default>
-        <slave>cdtn_info,cdtn_info0~11,cdtn_info_sub0~11</slave>
+        <slave>cdtn_info,cdtn_info0~14,cdtn_info_sub0~14</slave>
         <options>
           <option state="true" value="1"/>
           <option state="false" value="0"/>
@@ -178,7 +178,7 @@
     </element>
     <element ui_type="GroupView">
       <ui_status>runtime</ui_status>
-      <sub_element column="1" batch_element="info0~11"/>
+      <sub_element column="1" batch_element="info0~14"/>
       <slave_id>inf_panel1</slave_id>
       <dependence master="sim1" slave_attr="ui_status">
         <if sim1="0">hide</if>
@@ -239,7 +239,7 @@
     <element ui_type="GroupView">
       <if condition="getSimCount();>1"/>
       <ui_status>runtime</ui_status>
-      <sub_element column="1" batch_element="info_sub0~11"/>
+      <sub_element column="1" batch_element="info_sub0~14"/>
       <slave_id>inf_panel2</slave_id>
       <dependence master="sim2" slave_attr="ui_status">
         <if sim2="1">visible</if>

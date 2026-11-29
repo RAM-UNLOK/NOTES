@@ -1,5 +1,8 @@
 service vendor.keymint-strongbox /vendor/bin/hw/android.hardware.security.keymint-service.strongbox.nxp
     class early_hal
     user 2901
+    capabilities SYS_ADMIN SYS_NICE WAKE_ALARM
 
-capabilities SYS_ADMIN SYS_NICE WAKE_ALARM
+on init
+    setprop ro.strongbox.manufacturer "NXP"
+    setprop ro.strongbox.model "SN220"

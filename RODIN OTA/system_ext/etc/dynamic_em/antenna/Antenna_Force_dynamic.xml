@@ -25,9 +25,9 @@
         <option index="5" label="LTE TDD" value="6" />
       </options>
     </element>
-    <element ui_type="EditText" label="TAS band(0-255)" >
+    <element ui_type="EditText" label="TAS band(0-511)" >
       <field>band</field>
-      <range>0~255</range>
+      <range>0~511</range>
     </element>
     <element ui_type="GroupView">
       <sub_element column="1"/>
@@ -185,7 +185,10 @@
           <option index="9" label="ANT9" value="9" />
           <option index="10" label="ANT10" value="10" />
           <option index="11" label="ANT11" value="11" />
-          <option index="12" label="Invalid" value="255" />
+          <option index="12" label="ANT12" value="12" />
+          <option index="13" label="ANT13" value="13" />
+          <option index="14" label="ANT14" value="14" />
+          <option index="15" label="Invalid" value="255" />
         </options>
       </element>
       <element ui_type="Spinner" label="TX1" >
@@ -209,7 +212,10 @@
           <option index="9" label="ANT9" value="9" />
           <option index="10" label="ANT10" value="10" />
           <option index="11" label="ANT11" value="11" />
-          <option index="12" label="Invalid" value="255" />
+          <option index="12" label="ANT12" value="12" />
+          <option index="13" label="ANT13" value="13" />
+          <option index="14" label="ANT14" value="14" />
+          <option index="15" label="Invalid" value="255" />
         </options>
       </element>
       <element ui_type="Spinner" label="PRX" >
@@ -228,7 +234,10 @@
           <option index="9" label="ANT9" value="9" />
           <option index="10" label="ANT10" value="10" />
           <option index="11" label="ANT11" value="11" />
-          <option index="12" label="Invalid" value="255" />
+          <option index="12" label="ANT12" value="12" />
+          <option index="13" label="ANT13" value="13" />
+          <option index="14" label="ANT14" value="14" />
+          <option index="15" label="Invalid" value="255" />
         </options>
       </element>
       <element ui_type="Spinner" label="DRX" >
@@ -247,7 +256,10 @@
           <option index="9" label="ANT9" value="9" />
           <option index="10" label="ANT10" value="10" />
           <option index="11" label="ANT11" value="11" />
-          <option index="12" label="Invalid" value="255" />
+          <option index="12" label="ANT12" value="12" />
+          <option index="13" label="ANT13" value="13" />
+          <option index="14" label="ANT14" value="14" />
+          <option index="15" label="Invalid" value="255" />
         </options>
       </element>
       <element ui_type="Spinner" label="MIMO1" >
@@ -271,7 +283,10 @@
           <option index="9" label="ANT9" value="9" />
           <option index="10" label="ANT10" value="10" />
           <option index="11" label="ANT11" value="11" />
-          <option index="12" label="Invalid" value="255" />
+          <option index="12" label="ANT12" value="12" />
+          <option index="13" label="ANT13" value="13" />
+          <option index="14" label="ANT14" value="14" />
+          <option index="15" label="Invalid" value="255" />
         </options>
       </element>
       <element ui_type="Spinner" label="MIMO2" >
@@ -295,7 +310,10 @@
           <option index="9" label="ANT9" value="9" />
           <option index="10" label="ANT10" value="10" />
           <option index="11" label="ANT11" value="11" />
-          <option index="12" label="Invalid" value="255" />
+          <option index="12" label="ANT12" value="12" />
+          <option index="13" label="ANT13" value="13" />
+          <option index="14" label="ANT14" value="14" />
+          <option index="15" label="Invalid" value="255" />
         </options>
       </element>
     </element>

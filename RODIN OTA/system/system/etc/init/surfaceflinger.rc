@@ -10,12 +10,9 @@ service surfaceflinger /system/bin/surfaceflinger
     # task_profiles HighPerformance
     task_profiles DisplayPerformance
     # END Performance_PerformanceEnhance
-    # MIUI ADD: Performance_UnfairMem
-    writepid /proc/mi_mem_engine/sf_pid
-    # END Performance_UnfairMem
-    # MIUI ADD: Performance_TurboSched
-    writepid /sys/module/metis/parameters/common_persist_vip_task
-    # END Performance_TurboSched
+    # MIUI ADD: PerformanceEnhance
+    writepid /proc/mi_mem_engine/sf_pid /sys/module/metis/parameters/common_persist_vip_task
+    # END PerformanceEnhance
 
 # FIXME:Need to confirm
 # #ifdef XIAOMI_PLATFORM_MTK

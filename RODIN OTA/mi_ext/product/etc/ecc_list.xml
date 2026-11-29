@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <EccTable>
+    <EccEntry Category="2" Condition="1" Ecc="112" Plmn="466 89"/>
+    <EccEntry Category="4" Condition="1" Ecc="119" Plmn="466 89"/>
+    <EccEntry Category="1" Condition="1" Ecc="110" Plmn="466 89"/>
     <EccEntry Category="1" Condition="1" Ecc="119" Plmn="412 FFF"/>
     <EccEntry Category="4" Condition="1" Ecc="101" Plmn="412 FFF"/>
     <EccEntry Category="1" Condition="1" Ecc="100" Plmn="412 FFF"/>
@@ -518,9 +521,6 @@
     <EccEntry Category="0" Condition="1" Ecc="911" Plmn="466 97"/>
     <EccEntry Category="1" Condition="1" Ecc="110" Plmn="466 97"/>
     <EccEntry Category="0" Condition="2" Ecc="118" Plmn="466 89"/>
-    <EccEntry Category="0" Condition="2" Ecc="119" Plmn="466 89"/>
-    <EccEntry Category="0" Condition="2" Ecc="110" Plmn="466 89"/>
-    <EccEntry Category="0" Condition="1" Ecc="112" Plmn="466 89"/>
     <EccEntry Category="0" Condition="1" Ecc="911" Plmn="466 89"/>
     <EccEntry Category="0" Condition="2" Ecc="118" Plmn="466 02"/>
     <EccEntry Category="0" Condition="2" Ecc="119" Plmn="466 02"/>

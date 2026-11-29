@@ -1,19 +1,25 @@
 <string-array name="removable_apk_list">
     <item>com.android.deskclock</item>
+    <item>com.android.soundrecorder</item>
+    <item>com.mi.global.pocobbs</item>
     <item>com.miui.android.fashiongallery</item>
     <item>com.miui.calculator</item>
     <item>com.miui.mediaeditor</item>
     <item>com.miui.notes</item>
     <item>com.miui.screenrecorder</item>
     <item>com.miui.weather2</item>
+    <item>com.xiaomi.scanner</item>
 </string-array>
 
 <string-array name="removable_apk_path_list">
     <item>/product/data-app/MIUIDeskClockGlobal/MIUIDeskClockGlobal.apk</item>
-    <item>/product/data-app/MiGalleryLockScreenGlobalOs3/MiGalleryLockScreenGlobalOs3.apk</item>
+    <item>/product/data-app/MIUISoundRecorderTargetSdk30Global/MIUISoundRecorderTargetSdk30Global.apk</item>
+    <item>/product/data-app/POCOCOMMUNITY_OVERSEA/POCOCOMMUNITY_OVERSEA.apk</item>
+    <item>/product/data-app/MiGalleryLockScreenGlobalOs4/MiGalleryLockScreenGlobalOs4.apk</item>
     <item>/product/data-app/MIUICalculatorGlobal/MIUICalculatorGlobal.apk</item>
     <item>/product/data-app/MIMediaEditorGlobal/MIMediaEditorGlobal.apk</item>
     <item>/product/data-app/MIUINotes/MIUINotes.apk</item>
     <item>/product/data-app/MIUIScreenRecorder/MIUIScreenRecorder.apk</item>
     <item>/product/data-app/MIUIWeatherGlobal/MIUIWeatherGlobal.apk</item>
+    <item>/product/data-app/MiuiScanner/MiuiScanner.apk</item>
 </string-array>

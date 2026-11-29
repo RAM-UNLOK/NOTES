@@ -1,0 +1,25 @@
+<rule key="0x1500032">
+    <bytecodes>
+        <!-- const/high16 d0 i1 -->
+        <bytecode hex="0x1500032" />
+    </bytecodes>
+    <natives>
+        <!-- movz32_l16 tmp i1 -->
+        <native hex="0x52a00008" />
+        <!-- fimov32 d0 tmp -->
+        <native hex="0x1e270100" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="32" />
+        </patch>
+        <patch width="16">
+            <location offset="5" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+    </constraints>
+    <stackmaps />
+</rule>

@@ -1,0 +1,15 @@
+<rule key="0x1c00000">
+    <bytecodes>
+        <!-- const-class -->
+        <bytecode hex="0x1c00000" />
+    </bytecodes>
+    <natives>
+        <!-- ldr64 tmp sp #0 -->
+        <native hex="0xf94003e8" />
+        <!-- ldr32 X0 tmp #0 -->
+        <native hex="0xb9400100" />
+    </natives>
+    <patches />
+    <constraints />
+    <stackmaps />
+</rule>

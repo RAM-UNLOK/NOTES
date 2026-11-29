@@ -1,0 +1,43 @@
+<rule key="0x1833332">
+    <bytecodes>
+        <!-- const-wide d0 i1 i2 i3 i4 -->
+        <bytecode hex="0x1833332" />
+    </bytecodes>
+    <natives>
+        <!-- movz64_l48 tmp i1 -->
+        <native hex="0xd2e00008" />
+        <!-- movk64_l32 tmp i2 -->
+        <native hex="0xf2c00008" />
+        <!-- movk64_l16 tmp i3 -->
+        <native hex="0xf2a00008" />
+        <!-- movk64 tmp i4 -->
+        <native hex="0xf2800008" />
+        <!-- fimov64 d0 tmp -->
+        <native hex="0x9e670100" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="128" />
+        </patch>
+        <patch width="16">
+            <location offset="5" />
+        </patch>
+        <patch width="16">
+            <location offset="37" />
+        </patch>
+        <patch width="16">
+            <location offset="69" />
+        </patch>
+        <patch width="16">
+            <location offset="101" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+        <constraint type="0" value="2" indexes="0x00000004" />
+        <constraint type="0" value="3" indexes="0x00000008" />
+        <constraint type="0" value="4" indexes="0x00000010" />
+    </constraints>
+    <stackmaps />
+</rule>

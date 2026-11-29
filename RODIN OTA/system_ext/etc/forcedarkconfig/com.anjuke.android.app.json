@@ -2358,26 +2358,7 @@
         {
           "viewName": "androidx.appcompat.widget.AppCompatTextView",
           "id": "city_name_tv",
-          "forceDark": false,
-          "conditions": [
-            {
-              "parent": 0,
-              "viewName": "android.widget.LinearLayout",
-              "index": -1
-            },
-            {
-              "parent": 1,
-              "viewName": "com.anjuke.library.uicomponent.view.AjkShadowLayout",
-              "index": -1,
-              "id": "search_layout"
-            },
-            {
-              "parent": 2,
-              "viewName": "androidx.constraintlayout.widget.ConstraintLayout",
-              "index": -1,
-              "id": "search_container"
-            }
-          ]
+          "forceDark": false
         },
         {
           "viewName": "androidx.appcompat.widget.AppCompatImageView",
@@ -2651,6 +2632,16 @@
               "id": "flContainer"
             }
           ]
+        },
+        {
+          "viewName":"androidx.appcompat.widget.AppCompatTextView",
+          "id":"search_title_tv",
+          "forceDark":false
+        },
+        {
+          "viewName":"androidx.appcompat.widget.AppCompatTextView",
+          "id":"map_entrance_tv",
+          "forceDark":false
         }
       ]
     },

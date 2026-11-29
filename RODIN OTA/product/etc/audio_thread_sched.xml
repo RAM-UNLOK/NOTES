@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--audio turbo config for mtk-->
+<audio_thread_sched>
+    <thread_map>
+        <thread name="write_db" sched_type="AF_OUTPUT_FLAG_DEEP_BUFFER"/>
+        <thread name="write_ll" sched_type="AF_OUTPUT_FLAG_FAST"/>
+        <thread name="write_raw" sched_type="AF_OUTPUT_FLAG_FAST"/>
+        <thread name="write_spatial" sched_type="AF_OUTPUT_FLAG_SPATIALIZER"/>
+        <thread name="write_voip" sched_type="AF_OUTPUT_FLAG_VOIP_RX"/>
+        <thread name="MiSoundV2" sched_type="AF_OUTPUT_FLAG_DEEP_BUFFER"/>
+        <thread name="Music" sched_type="AF_OUTPUT_FLAG_DEEP_BUFFER"/>
+        <thread name="Dolby" sched_type="AF_OUTPUT_FLAG_DEEP_BUFFER"/>
+        <thread name="DAPV2" sched_type="AF_OUTPUT_FLAG_DEEP_BUFFER"/>
+        <thread name="DAP_offloadV2" sched_type="AF_OUTPUT_FLAG_DEEP_BUFFER"/>
+        <thread name="miSpatializer" sched_type="AF_OUTPUT_FLAG_SPATIALIZER"/>
+        <thread name="write_hp" sched_type="AF_OUTPUT_FLAG_HAPTICS_OUT"/>
+    </thread_map>
+    <PerformanceLevels>
+        <!-- 系统CPU核心数 -->
+        <CPUCores>8</CPUCores>
+        <!-- 高性能调度级别-->
+        <Level id="SCHED_LEVEL_HIGH">
+            <PerfLock duration="-1">
+                <!-- 绑核 -->
+                <Plkmsg type="SCHED_CPU_AFFINITY" value="0xFE" />
+            </PerfLock>
+        </Level>
+        <!-- 低性能调度级别-->
+        <Level id="SCHED_LEVEL_LOW">
+            <PerfLock duration="-1">
+                <!-- 绑核 -->
+                <Plkmsg type="SCHED_CPU_AFFINITY" value="0xF" />
+
+            </PerfLock>
+        </Level>
+    </PerformanceLevels>
+
+    <PlatformPerfLevels>
+		<PerfLevel id="ImproveThreadToRT">
+            <PerfLock duration="-1">
+                 <!-- 优先级 0:cfs 1:rt 2:vip-->
+                 <Plkmsg type="SCHED_CPU_PRIORITY" value="1" />
+            </PerfLock>
+        </PerfLevel>
+		<PerfLevel id="ImproveThreadToVIP">
+			<PerfLock duration="-1">
+                 <!-- 优先级 0:cfs 1:rt 2:vip-->
+				 <Plkmsg type="SCHED_CPU_PRIORITY" value="2" />
+			</PerfLock>
+		</PerfLevel>
+		<PerfLevel id="ImproveThreadToNormal">
+			<PerfLock duration="-1">
+                 <!-- 优先级 0:cfs 1:rt 2:vip-->
+				 <Plkmsg type="SCHED_CPU_PRIORITY" value="0" />
+			</PerfLock>
+		</PerfLevel>
+    </PlatformPerfLevels>
+
+    <DefaultPerformanceConfig>
+        <sched_type name="AF_OUTPUT_FLAG_FAST" enabled="true" defaultLevel="SCHED_LEVEL_HIGH" />
+        <sched_type name="AF_OUTPUT_FLAG_PRIMARY" enabled="true" defaultLevel="SCHED_LEVEL_HIGH" />
+        <sched_type name="AF_OUTPUT_FLAG_DEEP_BUFFER" enabled="true" defaultLevel="SCHED_LEVEL_LOW" />
+        <sched_type name="AF_OUTPUT_FLAG_SPATIALIZER" enabled="true" defaultLevel="SCHED_LEVEL_LOW" />
+        <sched_type name="AF_OUTPUT_FLAG_VOIP_RX" enabled="true" defaultLevel="SCHED_LEVEL_LOW" />
+        <sched_type name="AF_OUTPUT_FLAG_HAPTICS_OUT" enabled="true" defaultLevel="SCHED_LEVEL_HIGH" />
+    </DefaultPerformanceConfig>
+
+    <HighPerformanceConfig>
+        <sched_type name="AF_OUTPUT_FLAG_FAST" enabled="true" defaultLevel="SCHED_LEVEL_HIGH" />
+        <sched_type name="AF_OUTPUT_FLAG_PRIMARY" enabled="true" defaultLevel="SCHED_LEVEL_HIGH" />
+        <sched_type name="AF_OUTPUT_FLAG_DEEP_BUFFER" enabled="true" defaultLevel="SCHED_LEVEL_HIGH" />
+        <sched_type name="AF_OUTPUT_FLAG_SPATIALIZER" enabled="true" defaultLevel="SCHED_LEVEL_HIGH" />
+        <sched_type name="AF_OUTPUT_FLAG_VOIP_RX" enabled="true" defaultLevel="SCHED_LEVEL_HIGH" />
+        <sched_type name="AF_OUTPUT_FLAG_HAPTICS_OUT" enabled="true" defaultLevel="SCHED_LEVEL_HIGH" />
+    </HighPerformanceConfig>
+
+    <packageForNativeThread>
+        <package name="com.tencent.tmgp.sgame"       qos_type="ImproveThreadToVIP"/>   <!-- 王者荣耀                -->
+        <package name="com.miHoYo.Yuanshen"          qos_type="ImproveThreadToVIP"/>   <!-- 原神（国服）            -->
+        <package name="com.netease.aceracer"         qos_type="ImproveThreadToVIP"/>   <!-- 网易：王牌竞速          -->
+        <package name="com.tencent.tmgp.aceracer"    qos_type="ImproveThreadToVIP"/>   <!-- 腾讯：王牌竞速          -->
+        <package name="com.miHoYo.Nap"               qos_type="ImproveThreadToVIP"/>   <!-- 米哈游：绝区零          -->
+        <package name="com.miHoYo.hkrpg"             qos_type="ImproveThreadToVIP"/>   <!-- 崩坏：星穹铁道          -->
+        <package name="com.tencent.tmgp.pubgmhd"     qos_type="ImproveThreadToVIP"/>   <!-- 和平精英                -->
+        <package name="com.miHoYo.GenshinImpact"     qos_type="ImproveThreadToVIP"/>   <!-- 原神（国际服: 空月之歌）-->
+        <package name="com.tencent.tmgp.speedmobile" qos_type="ImproveThreadToVIP"/>   <!-- QQ飞车                  -->
+        <package name="com.tencent.tmgp.codev"       qos_type="ImproveThreadToVIP"/>   <!-- 腾讯：无畏契约          -->
+        <package name="com.tencent.lolm"             qos_type="ImproveThreadToVIP"/>   <!-- 英雄联盟手游            -->
+        <package name="com.garena.game.fctw"         qos_type="ImproveThreadToVIP"/>   <!-- 极速领域                -->
+        <package name="com.tencent.jkchess"          qos_type="ImproveThreadToVIP"/>   <!-- 金铲铲                  -->
+    </packageForNativeThread>
+
+    <packageForSyncTrack>
+        <package name="com.ss.android.ugc.aweme"     qos_type="ImproveThreadToVIP"/>   <!-- 抖音                    -->
+    </packageForSyncTrack>
+
+    <packageForCallBackTrack>
+        <package name="com.tencent.tmgp.sgame"       qos_type="ImproveThreadToVIP"/>   <!-- 王者荣耀                -->
+        <package name="com.miHoYo.Yuanshen"          qos_type="ImproveThreadToVIP"/>   <!-- 原神（国服）            -->
+        <package name="com.netease.aceracer"         qos_type="ImproveThreadToVIP"/>   <!-- 网易：王牌竞速          -->
+        <package name="com.tencent.tmgp.aceracer"    qos_type="ImproveThreadToVIP"/>   <!-- 腾讯：王牌竞速          -->
+        <package name="com.miHoYo.Nap"               qos_type="ImproveThreadToVIP"/>   <!-- 米哈游：绝区零          -->
+        <package name="com.miHoYo.hkrpg"             qos_type="ImproveThreadToVIP"/>   <!-- 崩坏：星穹铁道          -->
+        <package name="com.tencent.tmgp.pubgmhd"     qos_type="ImproveThreadToVIP"/>   <!-- 和平精英                -->
+        <package name="com.miHoYo.GenshinImpact"     qos_type="ImproveThreadToVIP"/>   <!-- 原神（国际服: 空月之歌）-->
+        <package name="com.tencent.tmgp.speedmobile" qos_type="ImproveThreadToVIP"/>   <!-- QQ飞车                  -->
+        <package name="com.tencent.tmgp.codev"       qos_type="ImproveThreadToVIP"/>   <!-- 腾讯：无畏契约          -->
+        <package name="com.tencent.lolm"             qos_type="ImproveThreadToVIP"/>   <!-- 英雄联盟手游            -->
+        <package name="com.garena.game.fctw"         qos_type="ImproveThreadToVIP"/>   <!-- 极速领域                -->
+        <package name="com.tencent.jkchess"          qos_type="ImproveThreadToVIP"/>   <!-- 金铲铲                  -->
+    </packageForCallBackTrack>
+</audio_thread_sched>

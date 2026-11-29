@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <spns version="1">
     <!-- Providers in Chinese mainland -->
-    <spn numeric="46000,46002,46004,46007,46008" alpha="China Mobile" short="CMCC" alpha-zh="中国移动" short-zh="移动" alpha-zh_TW="中國移動" short-zh_TW="移動" alpha-bo_CN="སྒུལ་འཕྲིན།" short-bo_CN="སྒུལ་འཕྲིན།" alpha-ug_CN="كۆچمە" short-ug_CN="كۆچمە" />
+    <spn numeric="46000,46002,46004,46007,46008,46013" alpha="China Mobile" short="CMCC" alpha-zh="中国移动" short-zh="移动" alpha-zh_TW="中國移動" short-zh_TW="移動" alpha-bo_CN="སྒུལ་འཕྲིན།" short-bo_CN="སྒུལ་འཕྲིན།" alpha-ug_CN="كۆچمە" short-ug_CN="كۆچمە" />
     <spn numeric="46001,46006,46009,45407" alpha="China Unicom" short="CU" alpha-zh="中国联通" short-zh="联通" alpha-zh_TW="中國聯通" short-zh_TW="聯通" alpha-bo_CN="འབྲེལ་འཕྲིན།" short-bo_CN="འབྲེལ་འཕྲིན།" alpha-ug_CN="بىرلەشمە" short-ug_CN="بىرلەشمە" />
     <spn numeric="46003,46005,46011,46059" alpha="China Telecom" short="CT" alpha-zh="中国电信" short-zh="电信" alpha-zh_TW="中國電信" short-zh_TW="電信" alpha-bo_CN="གློག་འཕྲིན།" short-bo_CN="གློག་འཕྲིན།" alpha-ug_CN="تېلېگراف" short-ug_CN="تېلېگراف" />
-    <spn numeric="46013,46015" alpha="China Broadnet" short="CBN" alpha-zh="中国广电" short-zh="广电" alpha-zh_TW="中國廣電" short-zh_TW="廣電"/>
+    <spn numeric="46015" alpha="China Broadnet" short="CBN" alpha-zh="中国广电" short-zh="广电" alpha-zh_TW="中國廣電" short-zh_TW="廣電"/>
+    <spn numeric="46099" alpha="CNETS" short="CNETS" alpha-zh="国家应急通信" short-zh="国家应急通信" alpha-zh_TW="國家應急通信" short-zh_TW="國家應急通信"/>
 
     <!-- 卫星电信卡 -->
     <spn numeric="46004" condition="imsi:46004496xxxxxxx" alpha="China Telecom" short="CT" alpha-zh="中国电信" short-zh="电信" alpha-zh_TW="中國電信" short-zh_TW="電信" alpha-bo_CN="གློག་འཕྲིན།" short-bo_CN="གློག་འཕྲིན།" alpha-ug_CN="تېلېگراف" short-ug_CN="تېلېگراف" />
@@ -29,7 +30,6 @@
     <!-- Providers in HongKong -->
     <spn numeric="45404" alpha="3 (2G)" short="3 (2G)" />
     <spn numeric="45415,45417" alpha="SmarTone HK" short="SmarTone HK" />
-    <spn numeric="45412,45413" alpha="CMHK" short="CMHK" alpha-zh="中国移动香港" short-zh="移动香港" alpha-zh_TW="中國移動香港" short-zh_TW="移動香港" alpha-zh_HK="中國移動香港" short-zh_HK="移動香港"/>
     <spn numeric="45416" alpha="csl." short="csl." />
 
     <!-- Providers in Macau -->
@@ -102,9 +102,6 @@
     <spn numeric="23207" condition="imsi:232077990001000~232077990025999" alpha="LiwestMobil" short="LiwestMobil" mvno="true"/>
     <spn numeric="23207" condition="imsi:2320771809xxxxx" alpha="RAPID" short="RAPID" mvno="true"/>
     <spn numeric="29340" condition="imsi:293400130xxxxxx" alpha="Hot" short="Hot" mvno="true"/>
-
-    <!-- Providers in Cyprus -->
-    <spn numeric="28010" alpha="Epic" short="Epic" />
 
     <!-- H3G Virtual Providers -->
     <spn numeric="23420" condition="gid1:0305" alpha="iD" short="iD" mvno="true"/>

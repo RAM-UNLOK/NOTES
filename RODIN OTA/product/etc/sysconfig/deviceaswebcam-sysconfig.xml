@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <!-- Disable the receiver that defaults to true in this system APK -->
+    <component-override package="com.android.DeviceAsWebcam" >
+        <component class="com.android.deviceaswebcam.DeviceAsWebcamReceiverImpl" enabled="false" />
+    </component-override>
+</config>

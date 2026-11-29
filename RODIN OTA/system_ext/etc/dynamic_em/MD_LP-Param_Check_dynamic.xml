@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<settings>
+  <if condition="getModemVersion();&gt;NR17"/>
+  <ui>
+    <lifecycle>
+      <action type="onCreate">
+        <cmd name="onCreate" cmd_type="api" next_step="start_test|exit_activity"></cmd>
+      </action>
+      <action type="onBackPressed">
+        <cmd name="exit_activity" cmd_type="exit" next_step="none">exit</cmd>
+      </action>
+      <action type="onDestroy">
+        <cmd name="stop_test" cmd_type="urc">unregisterUrc</cmd>
+        <cmd name="stop_lp_urc" cmd_type="at_cmd">AT+EM_REG_IND;2</cmd>
+        <cmd name="exit_background" cmd_type="api">runInBackground(false,MD LP-Param Check)</cmd>
+      </action>
+    </lifecycle>
+	<element ui_type="GroupView">
+      <sub_element column="2"/>
+      <element ui_type="Button" label="Start">
+        <action>
+          <cmd name="start_test" cmd_type="api" fail_action="stop">runInBackground(true,MD LP-Param Check)</cmd>
+          <cmd name="register_lp_urc" cmd_type="urc">registerUrc();+ELPWRMEAS:3,lte_init_state,lte_max_sleep_dur;+ELPWRMEAS:4,nr_init_state,nr_max_sleep_dur</cmd>
+          <cmd name="request_lp_urc" cmd_type="at_cmd" next_step="stop_test">AT+EM_REG_IND;3</cmd>
+        </action>
+      </element>
+      <element ui_type="Button" label="Stop">
+        <action>
+        <cmd name="stop_test" cmd_type="urc">unregisterUrc</cmd>
+        <cmd name="stop_lp_urc" cmd_type="at_cmd">AT+EM_REG_IND;2</cmd>
+        <cmd name="exit_background" cmd_type="api" next_step="start_test|exit_activity">runInBackground(false,LPWR Measurement)</cmd>
+        </action>
+      </element>
+    </element>
+    <element ui_type="GroupView">
+    	<sub_element column="2"/>
+      <element ui_type="TextView">
+        <default>RAT:</default>
+      </element>
+      <element ui_type="TextView">
+      	<field>rat_lte</field>
+        <default>LTE</default>
+      </element>
+    </element>
+    <element ui_type="GroupView">
+    	<sub_element column="2"/>
+      <element ui_type="TextView">
+        <default>INIT_STATE:</default>
+      </element>
+      <element ui_type="TextView">
+      	<field>lte_init_state</field>
+        <default>1</default>
+      </element>
+    </element>
+    <element ui_type="GroupView">
+    	<sub_element column="2"/>
+      <element ui_type="TextView">
+        <default>MAX_SLEEP_DURATION:</default>
+      </element>
+      <element ui_type="TextView">
+      	<field>lte_max_sleep_dur</field>
+        <default>320</default>
+      </element>
+    </element>
+	<element ui_type="GroupView">
+    	<sub_element column="2"/>
+      <element ui_type="TextView">
+        <default>RAT:</default>
+      </element>
+      <element ui_type="TextView">
+      	<field>rat_nr</field>
+        <default>NR</default>
+      </element>
+    </element>
+    <element ui_type="GroupView">
+    	<sub_element column="2"/>
+      <element ui_type="TextView">
+        <default>INIT_STATE:</default>
+      </element>
+      <element ui_type="TextView">
+      	<field>nr_init_state</field>
+        <default>1</default>
+      </element>
+    </element>
+    <element ui_type="GroupView">
+    	<sub_element column="2"/>
+      <element ui_type="TextView">
+        <default>MAX_SLEEP_DURATION:</default>
+      </element>
+      <element ui_type="TextView">
+      	<field>nr_max_sleep_dur</field>
+        <default>320</default>
+      </element>
+    </element>
+  </ui>
+</settings>

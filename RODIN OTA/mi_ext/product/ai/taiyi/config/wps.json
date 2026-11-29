@@ -1,13 +1,16 @@
 {
   "api" : "wps",
   "name" : "wps",
-  "version" : 1,
+  "version" : 8,
   "plugin" : {
     "id" : "wps",
-    "version" : 1,
-    "entry" : "com.xiaomi.taiyi.plugin.wps.WpsPlugin"
+    "version" : 4,
+    "required" : true,
+    "entry" : "com.xiaomi.taiyi.plugin.wps.WpsPlugin",
+    "flag" : 0,
+    "subType" : "DEFAULT"
   },
-  "isLLM" : false,
   "disabled" : false,
-  "type" : 0
+  "type" : 0,
+  "isLLM" : false
 }

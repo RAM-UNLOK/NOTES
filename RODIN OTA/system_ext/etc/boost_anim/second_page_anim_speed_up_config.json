@@ -1,0 +1,92 @@
+{
+  "dataVersion": 202511281710,
+  "modules": "second_page_animation_starting_config",
+  "rules": {
+    "com.eg.android.AlipayGphone": {
+      "enable": 1,
+      "disableActivities": [],
+      "enableActivitiesConfig": {
+        "com.alipay.mobile.scan.as.main.MainCaptureActivity": 10,
+        "com.alipay.mobile.nebulax.xriver.activity.XRiverActivity": 10,
+        "com.alipay.android.phone.wallet.aptrip.ui.ApTripActivity": 10,
+        "com.alipay.mobile.beehive.cityselect.ui.CeilingHomeCitySelectActivity": 10,
+        "com.alipay.android.phone.wallet.taskmanager.ui.TaskManagerActivity": 10,
+        "com.alipay.mobile.nebulax.integration.mpaas.activity.NebulaActivity$Main": 10,
+        "com.alipay.android.phone.businesscommon.globalsearch.ui.MainSearchActivity": 10,
+        "com.alipay.android.widget.fh.categorymore.activity.CategoryMoreActivity": 10,
+        "com.alipay.android.phone.messageboxapp.ui.MsgBoxTabActivity": 10,
+        "com.alipay.mobile.group.view.activity.GroupBoxActivity": 10,
+        "com.alipay.mobile.socialcontactsdk.contact.ui.ContactMainPageActivity": 10,
+        "com.alipay.mobile.contactsapp.ui.AddFriendActivity_": 10,
+        "com.alipay.mobile.antcardsdk.cardapp.CSPushActivity": 10
+      }
+    },
+    "com.tencent.mobileqq": {
+      "enable": 1,
+      "disableActivities": [
+        "*.activity.JumpActivity*",
+        "com.tencent.biz.qqcircle.activity.QCircleFragmentActivity*"
+      ],
+      "enableActivitiesConfig": {
+        "*.qrscan.activity.ScannerActivity*": 40,
+        "*.olympic.activity.ScanTorchActivity*": 40,
+        "com.qzone.reborn.feedx.activity.QZoneFriendFeedXActivity": 10,
+        "*.activity.QPublicFragmentActivity*": 10,
+        "*.activity.contact.addcontact.AddContactsActivity*": 10,
+        "*.activity.QPublicFragmentActivityForTool*": 10,
+        "com.qzone.album.business.albumlist.activity.QZonePersonalAlbumActivity": 10,
+        "cooperation.qqfav.QfavPluginProxyActivity": 10,
+        "*.filemanager.activity.fileassistant.FileAssistantActivity*": 10,
+        "*.activity.AccountManageActivity*": 10,
+        "*.activity.PhoneUnityBindInfoActivity*": 10,
+        "*.activity.QZoneFriendFeedActivity*": 10,
+        "*.activity.PublicFragmentActivity*": 10,
+        "*.activity.GeneralSettingActivity*": 10,
+        "*.activity.QQBrowserActivity*": 10,
+        "*.profilecard.activity.FriendProfileCardActivity*": 10,
+        "*.newfriend.ui.activity.NewFriendActivity*": 10,
+        "*.matchfriend.reborn.activity.QQStrangerPublicFragmentActivity*": 10
+      }
+    },
+    "com.taobao.taobao": {
+      "enable": 1,
+      "disableActivities": [
+        "com.taobao.android.detail2.core.framework.NewDetailActivity*"
+      ],
+      "enableActivitiesConfig": {
+        "com.taobao.android.detail.wrapper.activity.DetailActivity": 0,
+        "com.taobao.android.purchase.aura.TBBuyActivity": 0,
+        "com.taobao.android.detail.alittdetail.TTDetailActivity": 0,
+        "com.taobao.search.searchdoor.SearchDoorActivity": 10,
+        "com.taobao.themis.container.app.TMSActivity": 10,
+        "com.alibaba.triver.container.TriverMainActivity": 10,
+        "com.taobao.taolivehome.TaoLiveHomepageActivity": 10,
+        "com.taobao.search.sf.MainSearchResultActivity": 10,
+        "com.taobao.message.activity.ChatActivityV2": 10,
+        "com.taobao.message.activity.ChatActivity": 10,
+        "com.taobao.weex.weexv2.page.WeexV2Activity": 10,
+        "com.taobao.message.group.GroupMemberEditorActivity": 10,
+        "com.taobao.android.order.bundle.TBOrderListActivity": 10,
+        "com.taobao.mytaobao.newsetting.NewTaobaoSettingActivity": 10
+      }
+    },
+    "tv.danmaku.bili": {
+      "enable": 1,
+      "disableActivities": [
+        "com.bilibili.socialize.share.core.ui.BiliShareDelegateActivity*"
+      ],
+      "enableActivitiesConfig": {
+        "com.bilibili.video.story.StoryVideoActivity": 40,
+        "com.mall.ui.page.base.MallWebFragmentLoaderActivity": 30,
+        "com.bilibili.ship.theseus.detail.UnitedBizDetailsActivity": 12,
+        "com.bilibili.search2.main.BiliMainSearchActivity": 10,
+        "com.bilibili.bplus.im.communication.HomeCommunicationActivity": 10,
+        "com.bilibili.videoshortcut.sidecenter.SideCenterActivity": 10,
+        "com.bilibili.app.authorspace.ui.AuthorSpaceActivity": 10,
+        "com.bilibili.lib.ui.GeneralActivity": 10,
+        "*.ui.videodownload.VideoDownloadListActivity*": 10,
+        "*.ui.favorites.FavoritesActivityV2*": 10
+      }
+    }
+  }
+}

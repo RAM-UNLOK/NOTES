@@ -335,7 +335,57 @@
     <family customizationType="new-named-family" name="miclock-silk-serif-regular">
         <font weight="400" style="normal" postScriptName="SilkSerif-Regular">SilkSerif-Regular.ttf</font>
     </family>
+    <family customizationType="new-named-family" name="miclock-mi-sans-rcf">
+        <font weight="400" style="normal" postScriptName="MiSansRCF">MiSansRCF.ttf</font>
+    </family>
+    <family customizationType="new-named-family" name="miclock-mi-haus">
+        <font weight="400" style="normal" postScriptName="MiHaus">MiHaus.ttf</font>
+    </family>
+    <family customizationType="new-named-family" name="miclock-mi-sans-squaref">
+        <font weight="400" style="normal" postScriptName="MiSansSquareF">MiSansSquareF.ttf</font>
+    </family>
+    <family customizationType="new-named-family" name="miclock-mi-sans-roundedf">
+        <font weight="400" style="normal" postScriptName="MiSansRoundedF">MiSansRoundedF.ttf</font>
+    </family>
+    <family customizationType="new-named-family" name="miclock-mi-serif">
+        <font weight="400" style="normal" postScriptName="MiSerif">MiSerif.ttf</font>
+    </family>
 
+    <family customizationType="new-named-family" name="misans-for-fallback">
+        <font weight="100" style="normal" postScriptName="MiSansLatinVF">MiSansLatinVF.ttf
+            <axis tag="wght" stylevalue="150"/>
+        </font>
+        <font weight="200" style="normal" postScriptName="MiSansLatinVF">MiSansLatinVF.ttf
+            <axis tag="wght" stylevalue="200"/>
+        </font>
+        <font weight="300" style="normal" postScriptName="MiSansLatinVF">MiSansLatinVF.ttf
+            <axis tag="wght" stylevalue="250"/>
+        </font>
+        <font weight="350" style="normal" postScriptName="MiSansLatinVF">MiSansLatinVF.ttf
+            <axis tag="wght" stylevalue="305"/>
+        </font>
+        <font weight="400" style="normal" postScriptName="MiSansLatinVF">MiSansLatinVF.ttf
+            <axis tag="wght" stylevalue="330"/>
+        </font>
+        <font weight="500" style="normal" postScriptName="MiSansLatinVF">MiSansLatinVF.ttf
+            <axis tag="wght" stylevalue="380"/>
+        </font>
+        <font weight="600" style="normal" postScriptName="MiSansLatinVF">MiSansLatinVF.ttf
+            <axis tag="wght" stylevalue="450"/>
+        </font>
+        <font weight="700" style="normal" postScriptName="MiSansLatinVF">MiSansLatinVF.ttf
+            <axis tag="wght" stylevalue="450"/>
+        </font>
+        <font weight="800" style="normal" postScriptName="MiSansLatinVF">MiSansLatinVF.ttf
+            <axis tag="wght" stylevalue="520"/>
+        </font>
+        <font weight="900" style="normal" postScriptName="MiSansLatinVF">MiSansLatinVF.ttf
+            <axis tag="wght" stylevalue="630"/>
+        </font>
+        <font weight="950" style="normal" postScriptName="MiSansLatinVF">MiSansLatinVF.ttf
+            <axis tag="wght" stylevalue="700"/>
+        </font>
+    </family>
 
     <family customizationType="new-locale-family" operation="prepend" lang="en">
         <font weight="100" style="normal" postScriptName="MiSansLatinVF">MiSansLatinVF.ttf
@@ -405,9 +455,6 @@
         </font>
         <font weight="950" style="normal" postScriptName="MiSansVF">MiSansVF.ttf
             <axis tag="wght" stylevalue="700"/>
-        </font>
-        <font weight="400" style="normal" postScriptName="MiSansLatinVF" fallbackFor="serif">MiSansLatinVF.ttf
-            <axis tag="wght" stylevalue="330"/>
         </font>
     </family>
     <family customizationType="new-locale-family" operation="prepend" lang="und-Arab">
@@ -619,9 +666,6 @@
         <font weight="950" style="normal" postScriptName="MiSansJapaneseVF">MiSansJapaneseVF.ttf
             <axis tag="wght" stylevalue="700"/>
         </font>
-        <font weight="400" style="normal" postScriptName="MiSansLatinVF" fallbackFor="serif">MiSansLatinVF.ttf
-            <axis tag="wght" stylevalue="330"/>
-        </font>
     </family>
     <family customizationType="new-locale-family" operation="prepend" lang="und-Knda">
         <font weight="100" style="normal" postScriptName="MiSansKannadaVF">MiSansKannadaVF.ttf
@@ -726,9 +770,6 @@
         </font>
         <font weight="950" style="normal" postScriptName="MiSansKoreanVF">MiSansKoreanVF.ttf
             <axis tag="wght" stylevalue="700"/>
-        </font>
-        <font weight="400" style="normal" postScriptName="MiSansLatinVF" fallbackFor="serif">MiSansLatinVF.ttf
-            <axis tag="wght" stylevalue="330"/>
         </font>
     </family>
     <family customizationType="new-locale-family" operation="prepend" lang="und-Laoo">
@@ -910,13 +951,13 @@
         <font weight="100" style="normal" postScriptName="MisansTCVF">MiSansTCVF.ttf
             <axis tag="wght" stylevalue="150"/>
         </font>
-        <font weight="200" style="normal" postScriptName="MiSansTCVF">MiSansTCVF.ttf
+        <font weight="200" style="normal" postScriptName="MisansTCVF">MiSansTCVF.ttf
             <axis tag="wght" stylevalue="200"/>
         </font>
         <font weight="300" style="normal" postScriptName="MisansTCVF">MiSansTCVF.ttf
             <axis tag="wght" stylevalue="250"/>
         </font>
-        <font weight="350" style="normal" postScriptName="MiSansTCVF">MiSansTCVF.ttf
+        <font weight="350" style="normal" postScriptName="MisansTCVF">MiSansTCVF.ttf
             <axis tag="wght" stylevalue="305"/>
         </font>
         <font weight="400" style="normal" postScriptName="MisansTCVF">MiSansTCVF.ttf
@@ -925,13 +966,13 @@
         <font weight="500" style="normal" postScriptName="MisansTCVF">MiSansTCVF.ttf
             <axis tag="wght" stylevalue="380"/>
         </font>
-        <font weight="600" style="normal" postScriptName="MiSansTCVF">MiSansTCVF.ttf
+        <font weight="600" style="normal" postScriptName="MisansTCVF">MiSansTCVF.ttf
             <axis tag="wght" stylevalue="450"/>
         </font>
         <font weight="700" style="normal" postScriptName="MisansTCVF">MiSansTCVF.ttf
             <axis tag="wght" stylevalue="450"/>
         </font>
-        <font weight="800" style="normal" postScriptName="MiSansTCVF">MiSansTCVF.ttf
+        <font weight="800" style="normal" postScriptName="MisansTCVF">MiSansTCVF.ttf
             <axis tag="wght" stylevalue="520"/>
         </font>
         <font weight="900" style="normal" postScriptName="MisansTCVF">MiSansTCVF.ttf
@@ -939,9 +980,6 @@
         </font>
         <font weight="950" style="normal" postScriptName="MisansTCVF">MiSansTCVF.ttf
             <axis tag="wght" stylevalue="700"/>
-        </font>
-        <font weight="400" style="normal" postScriptName="MiSansLatinVF" fallbackFor="serif">MiSansLatinVF.ttf
-            <axis tag="wght" stylevalue="330"/>
         </font>
     </family>
     <family customizationType="new-locale-family" operation="prepend" lang="und-Telu">

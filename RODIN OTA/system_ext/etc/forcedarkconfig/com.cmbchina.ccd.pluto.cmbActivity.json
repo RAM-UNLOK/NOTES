@@ -404,6 +404,36 @@
           ]
         }
       ]
+    },
+    {
+      "activityName": "com.cmbchina.ccd.pluto.shortcutmodule.widget.activity.cmbBPE99ZT",
+      "forceDark": true,
+      "forceDarkViewConfigList": [
+        {
+          "viewName": "com.cmbchina.ccd.widget.bottomsheet.CMBMaxLinearLayout",
+          "id": "cmbuikit_lly_bottom_sheet_content",
+          "forceDark": false,
+          "conditions": [
+            {
+              "parent": 0,
+              "viewName": "android.widget.LinearLayout",
+              "index": -1
+            },
+            {
+              "parent": 1,
+              "viewName": "android.widget.FrameLayout",
+              "index": -1,
+              "id": "design_bottom_sheet"
+            },
+            {
+              "parent": 2,
+              "viewName": "androidx.coordinatorlayout.widget.CoordinatorLayout",
+              "index": -1,
+              "id": "coordinator"
+            }
+          ]
+        }
+      ]
     }
   ],
   "forceDarkViewGlobalConfigList": [

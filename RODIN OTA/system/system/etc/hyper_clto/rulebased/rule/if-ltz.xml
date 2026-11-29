@@ -1,0 +1,25 @@
+<rule key="0x3a00041">
+    <bytecodes>
+        <!-- if-ltz x0 l1 -->
+        <bytecode hex="0x3a00041" />
+    </bytecodes>
+    <natives>
+        <!-- cmp32_i x0 #0 -->
+        <native hex="0x7100001f" />
+        <!-- b.lt l1 -->
+        <native hex="0x5400000b" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="5" />
+        </patch>
+        <patch width="19">
+            <location offset="37" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+    </constraints>
+    <stackmaps />
+</rule>

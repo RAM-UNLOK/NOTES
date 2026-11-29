@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- item内容以byte解析,大小不能超过255 , 16进制-->
+<resources>
+
+    <string-array name="led_high_light_moments" translatable="false">
+        <item>assist_led-true-0</item>    <!-- 助攻: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+        <item>first_blood_led-true-0</item>    <!-- 助攻: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+    </string-array>
+    <!-- 助攻 -->
+    <string-array name="assist_led" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>0F</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>09</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>1</item>      <!-- mode, 00:常亮, 01:呼吸 -->
+        <item>01</item>      <!-- colorH, 颜色高字节-->
+        <item>FF</item>      <!-- colorM, 颜色中字节-->
+        <item>AA</item>      <!-- colorL, 颜色低字节-->
+        <item>02</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>BC</item>    <!-- lightUpH, 亮灯时长低字节 -->
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长低字节 -->
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>1</item>      <!-- repeat, 重复次数 -->
+
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+    <!-- 一血 -->
+    <string-array name="first_blood_led" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>0F</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>09</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>01</item>      <!-- mode, 00:常亮, 11:呼吸 -->
+        <item>FF</item>      <!-- colorH, 颜色高字节-->
+        <item>55</item>      <!-- colorM, 颜色中字节-->
+        <item>00</item>      <!-- colorL, 颜色低字节-->
+        <item>02</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>BC</item>    <!-- lightUpH, 亮灯时长低字节 -->
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长低字节 -->
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>1</item>      <!-- repeat, 重复次数 -->
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+</resources>

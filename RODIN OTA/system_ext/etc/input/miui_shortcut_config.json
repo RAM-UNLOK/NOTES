@@ -93,6 +93,9 @@
           ]
         }
       ]
+    },
+    {
+      "primaryKey": 690
     }
   ],
   "combinationKeyRules": [
@@ -132,6 +135,11 @@
           "global": 2
         }
       ]
+    },
+    {
+      "primaryKey": 82,
+      "combinationKey": 4,
+      "action": "key_combination_menu_back"
     }
   ],
   "gestureRules": [

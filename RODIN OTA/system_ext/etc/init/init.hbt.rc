@@ -11,8 +11,10 @@ on property:sys.boot_completed=1 && property:ro.vendor.mtk.app32_boost_support=*
     mkdir /data/dalvik-cache/arm
 
 # HBT binfmt_misc for 64-bit only devices with 32bit cpu
+import /vendor/etc/init/hw/init.clear_abi32.rc
 on boot && property:ro.vendor.mtk.app32_boost_support=* && property:ro.vendor.mtk.hbt_binfmt_misc_support=1 && property:ro.vendor.mtk.hbt_allow32=1
     write /proc/sys/fs/binfmt_misc/hbt "0"
+    start zygote_secondary
 
 service surfaceflinger /system/bin/surfaceflinger
     override

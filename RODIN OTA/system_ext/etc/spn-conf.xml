@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<!-- TS.25 version: <Published TS.25 Databse 24 February 2025> -->
+<!-- TS.25 version: <Published TS.25 Database 06 October 2025> -->
 <spnOverrides version="1">
 <spnOverride numeric="20201" spn="GR COSMOTE"/>
 <spnOverride numeric="20205" spn="vodafone GR"/>
@@ -26,6 +26,7 @@
 <spnOverride numeric="21201" spn="vala"/>
 <spnOverride numeric="21210" spn="Monaco"/>
 <spnOverride numeric="21303" spn="AndorraTelecom"/>
+<spnOverride numeric="21401" spn="vodafone ES"/>
 <spnOverride numeric="21403" spn="Orange SP"/>
 <spnOverride numeric="21404" spn="YOIGO"/>
 <spnOverride numeric="21407" spn="Movistar"/>
@@ -55,6 +56,8 @@
 <spnOverride numeric="22801" spn="Swisscom"/>
 <spnOverride numeric="22802" spn="Sunrise"/>
 <spnOverride numeric="22803" spn="Salt"/>
+<spnOverride numeric="22872" spn="SolNet"/>
+<spnOverride numeric="22874" spn="net+"/>
 <spnOverride numeric="23001" spn="T-Mobile CZ"/>
 <spnOverride numeric="23002" spn="O2 - CZ"/>
 <spnOverride numeric="23003" spn="Vodafone CZ"/>
@@ -98,7 +101,9 @@
 <spnOverride numeric="24414" spn="FI AMT"/>
 <spnOverride numeric="24421" spn="FI Elisa"/>
 <spnOverride numeric="24436" spn="DNA - Telia FI"/>
-<spnOverride numeric="24445" spn="Erillisverkot"/>
+<spnOverride numeric="24445" spn="Erillisverkot Virve"/>
+<spnOverride numeric="24446" spn="Erillisverkot Testi"/>
+<spnOverride numeric="24447" spn="Erillisverkot Kupla"/>
 <spnOverride numeric="24491" spn="Telia FI"/>
 <spnOverride numeric="24601" spn="Telia LT"/>
 <spnOverride numeric="24602" spn="LT BITE GSM"/>
@@ -106,10 +111,13 @@
 <spnOverride numeric="24701" spn="LV LMT"/>
 <spnOverride numeric="24702" spn="Tele2 LV"/>
 <spnOverride numeric="24705" spn="BITE LV"/>
+<spnOverride numeric="24709" spn="XOmobile LV"/>
 <spnOverride numeric="24801" spn="Telia"/>
 <spnOverride numeric="24802" spn="Elisa EE"/>
 <spnOverride numeric="24803" spn="Tele2 EE"/>
 <spnOverride numeric="25001" spn="MTS RUS"/>
+<spnOverride numeric="25002" spn="MegaFon"/>
+<spnOverride numeric="25016" spn="MIATEL"/>
 <spnOverride numeric="25027" spn="LETAI"/>
 <spnOverride numeric="25062" spn="Tinkoff Mobile"/>
 <spnOverride numeric="25099" spn="beeline"/>
@@ -120,7 +128,7 @@
 <spnOverride numeric="25507" spn="TriMob"/>
 <spnOverride numeric="25701" spn="BY VELCOM"/>
 <spnOverride numeric="25702" spn="MTS BY"/>
-<spnOverride numeric="25704" spn="life:) BY"/>
+<spnOverride numeric="25704" spn="life:)"/>
 <spnOverride numeric="25901" spn="Orange MD"/>
 <spnOverride numeric="25902" spn="Moldcell"/>
 <spnOverride numeric="25905" spn="Moldtelecom"/>
@@ -128,15 +136,15 @@
 <spnOverride numeric="26002" spn="T-Mobile.pl"/>
 <spnOverride numeric="26003" spn="Orange PL"/>
 <spnOverride numeric="26006" spn="Play"/>
-<spnOverride numeric="26201" spn="Telekom Deutschland GER"/> <!-- Notice: CT case. Please check case before modify -->
+<spnOverride numeric="26201" spn="Telekom Deutschland"/> <!-- Notice: CT case. Please check case before modify -->
 <spnOverride numeric="26202" spn="vodafone.de"/>
-<spnOverride numeric="262023" spn="1&amp;1"/>
 <spnOverride numeric="26203" spn="o2 - de"/>
 <spnOverride numeric="26207" spn="o2 - de"/>
 <spnOverride numeric="26223" spn="1&amp;1"/>
+<spnOverride numeric="26226" spn="Simsalasim.de"/>
 <spnOverride numeric="26601" spn="GIBTEL"/>
-<spnOverride numeric="26603" spn="GIBFIBRE"/>
 <spnOverride numeric="26801" spn="vodafone P"/>
+<spnOverride numeric="26803" spn="NOS"/>
 <spnOverride numeric="26806" spn="MEO"/>
 <spnOverride numeric="27001" spn="POST"/>
 <spnOverride numeric="27002" spn="MTX Connect"/>
@@ -190,6 +198,7 @@
 <spnOverride numeric="302150" spn="Cogeco"/>
 <spnOverride numeric="302220" spn="TELUS"/>
 <spnOverride numeric="302270" spn="Eastlink"/>
+<spnOverride numeric="302330" spn="OPENMOBILE"/>
 <spnOverride numeric="302340" spn="Execulink Telecom"/>
 <spnOverride numeric="302370" spn="Fido"/>
 <spnOverride numeric="302380" spn="KNET"/>
@@ -231,6 +240,7 @@
 <spnOverride numeric="310370" spn="DOCOMO PACIFIC"/>
 <spnOverride numeric="310380" spn="AT&amp;T"/>
 <spnOverride numeric="310410" spn="AT&amp;T"/>
+<spnOverride numeric="310420" spn="USA World Mobile"/>
 <spnOverride numeric="310450" spn="Viaero Wireless"/>
 <spnOverride numeric="310460" spn="USA1L"/>
 <spnOverride numeric="310470" spn="DOCOMO PACIFIC"/>
@@ -280,51 +290,55 @@
 <spnOverride numeric="313380" spn="OptimERA"/>
 <spnOverride numeric="313450" spn="Spectrum Mobile"/>
 <spnOverride numeric="313460" spn="Mobi"/>
+<spnOverride numeric="313790" spn="Liberty"/>
 <spnOverride numeric="314440" spn="TGS"/>
 <spnOverride numeric="314590" spn="Lynk"/>
-<spnOverride numeric="314710" spn="Ringer"/>
+<spnOverride numeric="314710" spn="US Tribal Ready"/>
 <spnOverride numeric="314730" spn="TextNow USA"/>
+<spnOverride numeric="314740" spn="Ringer"/>
 <spnOverride numeric="330110" spn="PR Claro"/>
 <spnOverride numeric="334020" spn="TELCEL"/>
-<spnOverride numeric="33403" spn="Movistar"/>
+<spnOverride numeric="334030" spn="Movistar"/>
 <spnOverride numeric="334050" spn="AT&amp;T"/>
 <spnOverride numeric="334070" spn="AT&amp;T"/>
+<spnOverride numeric="334240" spn="Movistar"/>
 <spnOverride numeric="338050" spn="Digicel"/>
-<spnOverride numeric="338180" spn="FLOW"/>
+<spnOverride numeric="338180" spn="Flow"/>
 <spnOverride numeric="34001" spn="F-Orange"/>
 <spnOverride numeric="34002" spn="SFR"/>
 <spnOverride numeric="34009" spn="Free"/>
 <spnOverride numeric="34020" spn="Digicel"/>
-<spnOverride numeric="342600" spn="FLOW"/>
+<spnOverride numeric="342600" spn="Flow"/>
 <spnOverride numeric="342750" spn="DIGICEL"/>
 <spnOverride numeric="34403" spn="APUA inet"/>
-<spnOverride numeric="344920" spn="FLOW"/>
-<spnOverride numeric="346140" spn="FLOW"/>
-<spnOverride numeric="348170" spn="FLOW"/>
+<spnOverride numeric="344920" spn="Flow"/>
+<spnOverride numeric="346140" spn="Flow"/>
+<spnOverride numeric="348170" spn="Flow"/>
 <spnOverride numeric="348570" spn="CCT Boatphone"/>
 <spnOverride numeric="350000" spn="CELLONE"/>
-<spnOverride numeric="352110" spn="FLOW"/>
-<spnOverride numeric="354860" spn="FLOW"/>
-<spnOverride numeric="356110" spn="FLOW"/>
+<spnOverride numeric="352110" spn="Flow"/>
+<spnOverride numeric="354860" spn="Flow"/>
+<spnOverride numeric="356110" spn="Flow"/>
 <spnOverride numeric="358050" spn="DIGICEL"/>
-<spnOverride numeric="358110" spn="FLOW"/>
-<spnOverride numeric="360110" spn="FLOW"/>
+<spnOverride numeric="358110" spn="Flow"/>
+<spnOverride numeric="360110" spn="Flow"/>
 <spnOverride numeric="36251" spn="Telcell GSM"/>
 <spnOverride numeric="36269" spn="Digicel"/>
 <spnOverride numeric="36278" spn="Kla"/>
-<spnOverride numeric="36291" spn="Chippie"/>
+<spnOverride numeric="36291" spn="Flow"/>
 <spnOverride numeric="36301" spn="SETAR"/>
 <spnOverride numeric="36302" spn="AW Digicel"/>
+<spnOverride numeric="36439" spn="BTC"/>
 <spnOverride numeric="36449" spn="aliv"/>
-<spnOverride numeric="365840" spn="FLOW"/>
-<spnOverride numeric="366110" spn="FLOW"/>
+<spnOverride numeric="365840" spn="Flow"/>
+<spnOverride numeric="366110" spn="Flow"/>
 <spnOverride numeric="37001" spn="ALTICE"/>
 <spnOverride numeric="37002" spn="CLARO DOM"/>
 <spnOverride numeric="37004" spn="Viva DO"/>
 <spnOverride numeric="37203" spn="Natcom"/>
 <spnOverride numeric="37412" spn="TSTT"/>
 <spnOverride numeric="374130" spn="Digicel"/>
-<spnOverride numeric="376350" spn="FLOW"/>
+<spnOverride numeric="376350" spn="Flow"/>
 <spnOverride numeric="376360" spn="Digicel"/>
 <spnOverride numeric="40001" spn="AZEAC"/>
 <spnOverride numeric="40002" spn="BAKCELL AZ"/>
@@ -352,6 +366,7 @@
 <spnOverride numeric="40431" spn="IND airtel"/>
 <spnOverride numeric="40434" spn="CellOne"/>
 <spnOverride numeric="40438" spn="CellOne"/>
+<spnOverride numeric="40439" spn="BSNL MOBILE"/>
 <spnOverride numeric="40440" spn="IND airtel"/>
 <spnOverride numeric="40443" spn="Vi India"/>
 <spnOverride numeric="40445" spn="IND airtel"/>
@@ -367,6 +382,7 @@
 <spnOverride numeric="40460" spn="Vi India"/>
 <spnOverride numeric="40462" spn="CellOne"/>
 <spnOverride numeric="40464" spn="CellOne"/>
+<spnOverride numeric="40465" spn="BSNL MOBILE"/>
 <spnOverride numeric="40466" spn="CellOne"/>
 <spnOverride numeric="40470" spn="IND airtel"/>
 <spnOverride numeric="40471" spn="CellOne"/>
@@ -445,6 +461,7 @@
 <spnOverride numeric="41501" spn="alfa"/>
 <spnOverride numeric="41503" spn="touch"/>
 <spnOverride numeric="41601" spn="Zain JO"/>
+<spnOverride numeric="41603" spn="Umniah"/>
 <spnOverride numeric="41677" spn="Orange JO"/>
 <spnOverride numeric="41805" spn="ASIACELL"/>
 <spnOverride numeric="41820" spn="zain IQ"/>
@@ -474,6 +491,7 @@
 <spnOverride numeric="42701" spn="Ooredoo"/>
 <spnOverride numeric="42702" spn="vodafone"/>
 <spnOverride numeric="42801" spn="Skytel MN"/>
+<spnOverride numeric="42806" spn="gmobile 4G"/>
 <spnOverride numeric="42888" spn="MONGOLIA UNITEL LLC"/>
 <spnOverride numeric="42899" spn="MN MobiCom"/>
 <spnOverride numeric="42901" spn="Nepal Telecom"/>
@@ -517,7 +535,6 @@
 <spnOverride numeric="45418" spn="CSL"/>
 <spnOverride numeric="45419" spn="CSL"/>
 <spnOverride numeric="45420" spn="CSL"/>
-<spnOverride numeric="45500" spn="SmarTone MAC"/>
 <spnOverride numeric="45501" spn="CTM"/>
 <spnOverride numeric="45502" spn="CT Macau"/>
 <spnOverride numeric="45503" spn="3 Macau"/>
@@ -525,11 +542,13 @@
 <spnOverride numeric="45505" spn="3 Macau"/>
 <spnOverride numeric="45507" spn="China Telecom"/> <!-- Notice: CT case. Please check case before modify -->
 <spnOverride numeric="45601" spn="Cellcard"/>
+<spnOverride numeric="45602" spn="KH-SMART"/>
+<spnOverride numeric="45606" spn="KH-SMART"/>
 <spnOverride numeric="45608" spn="Metfone"/>
 <spnOverride numeric="45701" spn="LAO GSM"/>
-<spnOverride numeric="45702" spn="ETL MOBILE NETWORK"/>
+<spnOverride numeric="45702" spn="BEST TELECOM"/>
 <spnOverride numeric="45703" spn="Unitel"/>
-<spnOverride numeric="45707" spn="Best Telecom Laos"/>
+<spnOverride numeric="45707" spn="BEST TELECOM"/>
 <spnOverride numeric="46000" spn="CHINA MOBILE"/>
 <spnOverride numeric="46001" spn="CHN-UNICOM"/>
 <spnOverride numeric="46002" spn="CHINA MOBILE"/>
@@ -539,6 +558,7 @@
 <spnOverride numeric="46008" spn="CHINA MOBILE"/>
 <spnOverride numeric="46009" spn="CHN-UNICOM"/>
 <spnOverride numeric="46011" spn="CHN-CT"/>
+<spnOverride numeric="46015" spn="CHINA BROADNET"/>
 <spnOverride numeric="46601" spn="Far EasTone"/>
 <spnOverride numeric="46605" spn="TWN APT"/>
 <spnOverride numeric="46611" spn="Chunghwa Telecom"/>
@@ -559,11 +579,13 @@
 <spnOverride numeric="47201" spn="DHIRAAGU"/>
 <spnOverride numeric="47202" spn="Ooredoo Maldives PVT LTD"/>
 <spnOverride numeric="50212" spn="MY MAXIS"/>
-<spnOverride numeric="50213" spn="MY CELCOM"/>
+<spnOverride numeric="50213" spn="MY CelcomDigi"/>
+<spnOverride numeric="502150" spn="TT"/>
 <spnOverride numeric="502152" spn="YES"/>
 <spnOverride numeric="502153" spn="unifi"/>
+<spnOverride numeric="50216" spn="MY CelcomDigi"/>
 <spnOverride numeric="50218" spn="U MOBILE"/>
-<spnOverride numeric="50219" spn="MY CELCOM"/>
+<spnOverride numeric="50219" spn="MY CelcomDigi"/>
 <spnOverride numeric="50501" spn="Telstra Mobile"/>
 <spnOverride numeric="50502" spn="YES OPTUS"/>
 <spnOverride numeric="50503" spn="vodafone AU"/>
@@ -619,7 +641,7 @@
 <spnOverride numeric="54301" spn="Manuia"/>
 <spnOverride numeric="544110" spn="Bluesky Communications"/>
 <spnOverride numeric="54502" spn="OceanCell"/>
-<spnOverride numeric="54601" spn="NCL MOBILIS"/>
+<spnOverride numeric="54601" spn="Helia"/>
 <spnOverride numeric="54705" spn="VITI"/>
 <spnOverride numeric="54715" spn="VODAFONE"/>
 <spnOverride numeric="54720" spn="F-VINI"/>
@@ -627,7 +649,7 @@
 <spnOverride numeric="54900" spn="DIGICEL"/>
 <spnOverride numeric="54927" spn="Bluesky"/>
 <spnOverride numeric="55001" spn="FSM Telecom"/>
-<spnOverride numeric="55201" spn="PalauCel"/>
+<spnOverride numeric="55201" spn="PLW PNCC"/>
 <spnOverride numeric="55299" spn="PLW PMCI"/>
 <spnOverride numeric="55301" spn="TV TTC"/>
 <spnOverride numeric="60201" spn="Orange EG"/>
@@ -635,6 +657,7 @@
 <spnOverride numeric="60203" spn="Etisalat"/>
 <spnOverride numeric="60204" spn="EGYwe"/>
 <spnOverride numeric="60301" spn="ALG Mobilis"/>
+<spnOverride numeric="60302" spn="DJEZZY"/>
 <spnOverride numeric="60400" spn="Orange MA"/>
 <spnOverride numeric="60401" spn="MOR IAM"/>
 <spnOverride numeric="60402" spn="inwi"/>
@@ -642,7 +665,9 @@
 <spnOverride numeric="60503" spn="OOREDOO TN"/>
 <spnOverride numeric="60600" spn="Libyana"/>
 <spnOverride numeric="60702" spn="AFRICELL"/>
+<spnOverride numeric="60703" spn="Comium"/>
 <spnOverride numeric="60704" spn="Qcell"/>
+<spnOverride numeric="60801" spn="XXXXXXXXXXXX"/>
 <spnOverride numeric="60802" spn="SEN"/>
 <spnOverride numeric="60901" spn="MR MATTEL"/>
 <spnOverride numeric="61002" spn="ORANGE ML"/>
@@ -661,7 +686,10 @@
 <spnOverride numeric="62120" spn="Airtel"/>
 <spnOverride numeric="62150" spn="Glo NG"/>
 <spnOverride numeric="62402" spn="Orange CM"/>
+<spnOverride numeric="62403" spn="CAMTEL or blue"/>
+<spnOverride numeric="62405" spn="CAMTEL or blue"/>
 <spnOverride numeric="62501" spn="ALOU"/>
+<spnOverride numeric="62502" spn="Unitel T+"/>
 <spnOverride numeric="62701" spn="GETESA"/>
 <spnOverride numeric="62801" spn="LIBERTIS"/>
 <spnOverride numeric="62803" spn="Airtel"/>
@@ -682,12 +710,15 @@
 <spnOverride numeric="63790" spn="AMTEL LTD"/>
 <spnOverride numeric="63903" spn="Airtel"/>
 <spnOverride numeric="63910" spn="FAIBA"/>
-<spnOverride numeric="64002" spn="TIGO - TZ"/>
+<spnOverride numeric="64002" spn="Yas - TZ"/>
+<spnOverride numeric="64003" spn="Yas - TZ"/>
 <spnOverride numeric="64004" spn="VodaCom"/>
 <spnOverride numeric="64005" spn="Airtel"/>
-<spnOverride numeric="64104" spn="UG TANG"/>
+<spnOverride numeric="64104" spn="UG LMUG"/>
+<spnOverride numeric="64110" spn="MTN-UGANDA"/>
 <spnOverride numeric="64111" spn="Uganda Telecom"/>
 <spnOverride numeric="64301" spn="MOZ - mCel"/>
+<spnOverride numeric="64304" spn="Voda-MZ"/>
 <spnOverride numeric="64501" spn="Airtel"/>
 <spnOverride numeric="64601" spn="Airtel"/>
 <spnOverride numeric="64604" spn="TELMA"/>
@@ -726,9 +757,14 @@
 <spnOverride numeric="71202" spn="I.C.E."/>
 <spnOverride numeric="71203" spn="CLARO CR"/>
 <spnOverride numeric="71204" spn="LIBERTY"/>
+<spnOverride numeric="71401" spn="+movil"/>
+<spnOverride numeric="714020" spn="Tigo"/>
 <spnOverride numeric="71606" spn="Movistar"/>
 <spnOverride numeric="71610" spn="CLARO PER"/>
 <spnOverride numeric="71615" spn="Viettel Peru"/>
+<spnOverride numeric="722010" spn="Movistar"/>
+<spnOverride numeric="72207" spn="Movistar"/>
+<spnOverride numeric="722310" spn="CLARO ARGENTINA"/>
 <spnOverride numeric="72234" spn="AR PERSONAL"/>
 <spnOverride numeric="72236" spn="AR PERSONAL"/>
 <spnOverride numeric="72400" spn="Claro BRA"/>
@@ -744,6 +780,7 @@
 <spnOverride numeric="72432" spn="Algar Telecom"/>
 <spnOverride numeric="72433" spn="Algar Telecom"/>
 <spnOverride numeric="72434" spn="Algar Telecom"/>
+<spnOverride numeric="72472" spn="Airnity Brazil"/>
 <spnOverride numeric="73001" spn="ENTEL PCS"/>
 <spnOverride numeric="73002" spn="Movistar"/>
 <spnOverride numeric="73007" spn="Movistar"/>
@@ -756,11 +793,12 @@
 <spnOverride numeric="73404" spn="Movistar"/>
 <spnOverride numeric="73601" spn="VIVA"/>
 <spnOverride numeric="73602" spn="BOMOV"/>
-<spnOverride numeric="738002" spn="GUY GTT + Do More"/>
+<spnOverride numeric="738002" spn="One Communication"/>
 <spnOverride numeric="738040" spn="ENet"/>
 <spnOverride numeric="74000" spn="Movistar"/>
 <spnOverride numeric="74001" spn="CLARO"/>
 <spnOverride numeric="74002" spn="CNT"/>
+<spnOverride numeric="74402" spn="Claro Paraguay"/>
 <spnOverride numeric="74404" spn="TIGO PY"/>
 <spnOverride numeric="74405" spn="PY Personal"/>
 <spnOverride numeric="74602" spn="TELESUR"/>
@@ -769,10 +807,10 @@
 <spnOverride numeric="74807" spn="Movistar"/>
 <spnOverride numeric="74810" spn="CLARO URUGUAY"/>
 <spnOverride numeric="750001" spn="Sure FLK"/>
+<spnOverride numeric="90103" spn="Iridium"/>
 <spnOverride numeric="90111" spn="Inmarsat"/>
 <spnOverride numeric="90112" spn="Telenor Maritime"/>
 <spnOverride numeric="90114" spn="AeroMobile"/>
-<spnOverride numeric="90115" spn="OnAir"/>
 <spnOverride numeric="90119" spn="epic maritime"/>
 <spnOverride numeric="90126" spn="TIM@sea"/>
 <spnOverride numeric="90130" spn="OQ Technology"/>
@@ -783,7 +821,9 @@
 <spnOverride numeric="90149" spn="ZainGroup"/>
 <spnOverride numeric="90150" spn="EchoStar Mobile"/>
 <spnOverride numeric="90171" spn="Tampnet"/>
+<spnOverride numeric="90191" spn="AAM World Mobile Netwroks, LLC"/>
 <spnOverride numeric="90198" spn="Skylo Technologies"/>
+<spnOverride numeric="999353" spn="12"/>
 <!-- MTK items below -->
 <spnOverride numeric="20217" spn="NOVA GR"/>
 <spnOverride numeric="20402" spn="Tele2 NL"/>
@@ -838,7 +878,6 @@
 <spnOverride numeric="31031" spn="T-Mobile"/>
 <spnOverride numeric="31032" spn="T-Mobile"/>
 <spnOverride numeric="310330" spn="T-Mobile"/>
-<spnOverride numeric="310420" spn="Cinti Bell"/>
 <spnOverride numeric="310480" spn="iCONNECT ADVANCED"/>
 <spnOverride numeric="31050" spn="GCI"/>
 <spnOverride numeric="310530" spn="Iowa Wireless USA"/>
@@ -875,7 +914,6 @@
 <spnOverride numeric="313110" spn="FirstNet"/>
 <spnOverride numeric="313130" spn="FirstNet"/>
 <spnOverride numeric="313140" spn="FirstNet"/>
-<spnOverride numeric="334030" spn="Movistar"/>
 <spnOverride numeric="334090" spn="Nextel"/>
 <spnOverride numeric="33420" spn="TELCEL"/>
 <spnOverride numeric="33450" spn="AT&amp;T"/>
@@ -1045,7 +1083,6 @@
 <spnOverride numeric="41701" spn="SYRIATEL"/>
 <spnOverride numeric="41702" spn="MTN"/>
 <spnOverride numeric="42104" spn="Y-Telecom"/>
-<spnOverride numeric="42806" spn="GMOBILE_MN"/>
 <spnOverride numeric="43211" spn="IR-TCI"/>
 <spnOverride numeric="43214" spn="IR KISH"/>
 <spnOverride numeric="43220" spn="IRN 20"/>
@@ -1091,7 +1128,6 @@
 <spnOverride numeric="54509" spn="KL-Frigate"/>
 <spnOverride numeric="55101" spn="MH-NTA"/>
 <spnOverride numeric="55280" spn="PLWPMC"/>
-<spnOverride numeric="60703" spn="GM COMIUM"/>
 <spnOverride numeric="61003" spn="TELECEL ML"/>
 <spnOverride numeric="61102" spn="GN LAGUI"/>
 <spnOverride numeric="61602" spn="ETISALAT BENIN"/>

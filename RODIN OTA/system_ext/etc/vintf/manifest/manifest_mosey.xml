@@ -1,0 +1,11 @@
+<!--
+    Input:
+        vendor/google/service/QuickShareExtension/manifest_mosey.xml
+-->
+<manifest version="9.0" type="framework">
+    <hal format="aidl">
+        <name>com.google.android.moseyservice</name>
+        <version>3</version>
+        <fqname>IMoseyService/default</fqname>
+    </hal>
+</manifest>

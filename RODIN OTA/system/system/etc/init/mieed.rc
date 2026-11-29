@@ -1,0 +1,15 @@
+# MIUI ADD:BSPSecurity_EnhanceFBE
+service mieed /system/bin/mieed
+    class core
+    user root
+    group root reserved_disk
+    ioprio be 3
+    task_profiles ProcessCapacityHigh
+    oneshot
+    disabled
+    interface aidl xiaomi.system.mieed.IMieed/default
+
+on property:sys.boot_completed=1 && property:ro.crypto.type=file
+    mkdir /data/user_ee 0511 system system encryption=None
+    setprop vold.mieed.supported 1
+# END BSPSecurity_EnhanceFBE

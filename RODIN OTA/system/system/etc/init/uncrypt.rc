@@ -10,6 +10,7 @@ service cust_data_keeper /system/bin/uncrypt --cust-data-keeper
     class main
     disabled
     oneshot
+    user root
 # END Recovery_StabilityEnhance
 
 service setup-bcb /system/bin/uncrypt --setup-bcb

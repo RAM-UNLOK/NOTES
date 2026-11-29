@@ -1,17 +1,29 @@
 on post-fs-data
     mkdir /data/log_temp 0755 system system encryption=DeleteIfNecessary
     mkdir /data/log_wifi_temp 0770 system system encryption=DeleteIfNecessary
+    mkdir /data/log 0770 system system encryption=DeleteIfNecessary
+    mkdir /data/log/wifi 0770 system system
 #   mkdir /data/log_test 0755 system system encryption=DeleteIfNecessary
     mkdir /data/misc/mblog 0755 system system
     mkdir /data/debuglogger 0770 shell log encryption=DeleteIfNecessary
+    restorecon /data/debuglogger
     copy /sys/fs/pstore/console-ramoops-0 /data/debuglogger/console-ramoops-0
     chown shell log /data/debuglogger/console-ramoops-0
     chmod 0440 /data/debuglogger/console-ramoops-0
-    chmod 0640 /dev/kmsg
+    # MIUI MOD: CUTTLEFISH_MiuiCuttlefishFrame
+    # chmod 0640 /dev/kmsg
+    chmod 0662 /dev/kmsg
+    # END CUTTLEFISH_MiuiCuttlefishFrame
 
 service mobile_log_d /system_ext/bin/mobile_log_d
     class main
     user root
+
+on property:vendor.mtklog.enabled.mobile_log_d=1
+    start mobile_log_d
+
+on property:vendor.mtklog.enabled.mobile_log_d=0
+    stop mobile_log_d
 
 service bsplogstart /system_ext/bin/mobile_log_d --ftrace bsp
     oneshot
@@ -61,3 +73,12 @@ on property:vendor.MB.prdebug=1
     write /proc/mtprintk "3"
 on property:vendor.MB.prdebug=0
     write /proc/dynamic_debug/control "file *mediatek* -p"
+
+on property:ro.build.type=userdebug
+    insmod /vendor_dlkm/lib/modules/atf_logger.ko
+
+on property:ro.build.type=eng
+    insmod /vendor_dlkm/lib/modules/atf_logger.ko
+
+on property:vendor.MB.prepare=1
+    insmod /vendor_dlkm/lib/modules/atf_logger.ko

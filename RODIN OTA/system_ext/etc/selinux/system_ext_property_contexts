@@ -1,26 +1,4 @@
-#line 1 "system/sepolicy/flagging/flagging_macros"
-####################################
-# is_flag_enabled(flag, rules)
-# SELinux rules which apply only if given feature is turned on
-
-
-####################################
-# is_flag_disabled(flag, rules)
-# SELinux rules which apply only if given feature is turned off
-
-
-####################################
-# starting_at_board_api(api_level, rules_if_api_level)
-#
-# This macro conditionally exposes SELinux rules ensuring they are available
-# only when the board API level is at or above the specified 'api_level'.
-
-
-####################################
-# until_board_api(api_level, rules_if_lower_api_level)
-#
-# This macro conditionally exposes SELinux rules ensuring they are available
-# only when the board API level is below the specified 'api_level'.
+#line 50 "system/sepolicy/flagging/flagging_macros"
 
 #line 1 "out_sys/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts/android_common/missi/newline"
 
@@ -148,6 +126,7 @@ persist.sys.cota.partition  u:object_r:exported_system_prop:s0
 
 # persist prop for updater
 persist.sys.xms.version  u:object_r:xms_prop:s0
+persist.sys.release.stage u:object_r:release_stage_prop:s0
 
 #support set prop for COTA
 persist.sys.facebook.partnerid  u:object_r:exported_system_prop:s0
@@ -207,6 +186,8 @@ persist.vendor.smart.bypass.plus      u:object_r:exported_system_prop:s0
 
 #persist prop for notifications if rx of wireless charger in bad position
 persist.vendor.wlschg.rxoffset     u:object_r:exported_system_prop:s0
+
+persist.vendor.battery.save.sn     u:object_r:exported_system_prop:s0
 
 #persist prop for battery.
 persist.vendor.battery.       u:object_r:exported_system_prop:s0
@@ -308,8 +289,8 @@ persist.miui.extm.daily_flush_count   u:object_r:system_perf_init_prop:s0
 persist.miui.extm.dm_opt.enable       u:object_r:system_perf_init_prop:s0
 miui.extm.low_data                    u:object_r:system_perf_init_prop:s0
 
-#persist prop for scale factor set
-persist.vendor.watermark_scale_factor   u:object_r:vendor_wmark_prop:s0
+#non-persist prop for scale factor set (runtime hot state, no /data writeback)
+vendor.watermark_scale_factor           u:object_r:vendor_wmark_prop:s0
 
 #Add privacy test mode for CTA
 persist.miui.cta.privacy_test_mode    u:object_r:system_cta_prop:s0
@@ -365,6 +346,10 @@ persist.sys.stability.abreuse_status        u:object_r:abreuse_prop:s0
 # persist prop for swapbooster
 persist.vendor.swap_hal.enable      u:object_r:vendor_swap_hal_prop:s0
 
+# MIUI ADD: Performance_TurboSched
+sys.scx_daemon.enable               u:object_r:scx_daemon_prop:s0
+# END Performance_TurboSched
+
 # xiaomi add start
 # Data 2023/08/17
 # Purpose : allow cameraserver set nfc_prop (1/2)
@@ -385,6 +370,9 @@ persist.miui.cit.satellite_mode    u:object_r:system_cit_prop:s0
 
 # persist prop for livephoto
 ro.product.camera.livephoto.support   u:object_r:exported_system_prop:s0
+
+# persist prop for findspot
+ro.product.findspot.supported   u:object_r:exported_system_prop:s0
 
 # enable gesture emoji properties
 persist.vendor.camera.gesture.emoji.enable u:object_r:exported_system_prop:s0 exact int
@@ -428,6 +416,10 @@ persist.vendor.mi_sf.dynamic.log u:object_r:sf_dynamic_log_prop:s0 exact int
 persist.vendor.audio.wanos.  u:object_r:vendor_audio_wanos_prop:s0
 # END Audio_PerformanceEnhance
 
+# MIUI ADD: Audio_PowerSave
+persist.vendor.audio.power.save.enable  u:object_r:vendor_audio_powersave_prop:s0 exact bool
+# END Audio_PowerSave
+
 # MIUI ADD: Theme
 persist.sys.theme.ai_hd_icon.status  u:object_r:exported_system_prop:s0
 # END Theme
@@ -441,8 +433,50 @@ sys.miface.auth.package    u:object_r:exported_system_prop:s0 exact string
 # systemui set persist.sys.feature.island prop
 persist.sys.feature.island   u:object_r:exported_system_prop:s0
 
+# mi_ext private_build
+ro.mi.development         u:object_r:build_prop:s0 exact bool
+
 # wifi set sys.wifi.island_notification_reason prop
 sys.wifi.island_notification_reason   u:object_r:exported_system_prop:s0
+
+# MIUI ADD: Stability_StabilityEnhance
+ctl.interface_trace$    u:object_r:ctl_interface_trace_prop:s0
+# END Stability_StabilityEnhance
+
+# For EUICC
+persist.miui.euicc.binding_result    u:object_r:system_euicc_prop:s0
+persist.miui.euicc.auth_result    u:object_r:system_euicc_prop:s0
+
+# MiPatch Engine
+ro.build.patch_version       u:object_r:mipatch_prop:s0
+ro.build.patch_status        u:object_r:mipatch_prop:s0
+ro.build.patch_load_time     u:object_r:mipatch_prop:s0
+sys.mipatch.install_status     u:object_r:mipatch_prop:s0
+persist.sys.mipatch.package    u:object_r:mipatch_prop:s0
+ctl.mipatch_installer          u:object_r:ctl_mipatch_engine_prop:s0
+
+#prop for cameramind enabledfx
+persist.sys.miui.camera.cameramind.enabledfx u:object_r:exported_system_prop:s0 exact bool
+
+# MIUI ADD: OTA_StabilityEnhance
+persist.sys.update_engine.mem_opt_disable    u:object_r:update_engine_memopt_prop:s0
+# END OTA_StabilityEnhance
+
+# PowerInsight properties
+persist.sys.powerinsight.    u:object_r:powerinsight_prop:s0
+
+# MIUI ADD: WMS_MiuiAnimationEffectSecondPageSpeed
+# system_server 在 systemReady 中写入,供应用进程/SystemUI 读取二级页动画开关
+persist.secondpageanim.enable         u:object_r:system_prop:s0
+persist.secondpageanim.enabledebug    u:object_r:system_prop:s0
+# END WMS_MiuiAnimationEffectSecondPageSpeed
+
+# MIUI ADD: FpsLimitService
+persist.fpslimit.                 u:object_r:exported_system_prop:s0
+# END FpsLimitService
+
+# DFC service properties
+sys.dfcservice.                u:object_r:dfcservice_prop:s0
 #line 1 "out_sys/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts/android_common/missi/newline"
 
 #line 1 "miui/system/sepolicy/mediatek/private/property_contexts"
@@ -451,9 +485,13 @@ persist.sys.debug.app.clipdata     u:object_r:exported_system_prop:s0
 
 #line 1 "out_sys/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts/android_common/missi/newline"
 
-#line 1 "vendor/xiaomi/proprietary/cameraopt_release/sepolicy/miui/common/private/property_contexts"
+#line 1 "vendor/xiaomi/proprietary/cameraopt_system/sepolicy/miui/common/private/property_contexts"
 # xiaomi  loglevel
 persist.vendor.cameraopt.loglevel u:object_r:exported_system_prop:s0
+# MIUI camera shared prop (system_server writes, vendor camera HAL reads)
+persist.sys.miui.camera.gallery.active u:object_r:exported_system_prop:s0
+#line 1 "out_sys/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts/android_common/missi/newline"
+
 #line 1 "device/mediatek/sepolicy/base/private/property_contexts"
 # ==============================================
 # MTK Policy Rule
@@ -485,7 +523,8 @@ ro.vendor.dex2oat-aggressive-cpu-set u:object_r:system_mtk_aggressive_prop:s0
 ro.vendor.dex2oat-aggressive-threads u:object_r:system_mtk_aggressive_prop:s0
 
 # mobile log property
-vendor.MB. u:object_r:system_mtk_mobile_log_prop:s0
+vendor.MB.                           u:object_r:system_mtk_mobile_log_prop:s0
+persist.vendor.MB.                   u:object_r:system_mtk_mobile_log_prop:s0
 
 persist.vendor.radio.bgdata.disabled u:object_r:system_mtk_bgdata_disabled_prop:s0
 
@@ -505,6 +544,10 @@ vendor.bthcisnoop u:object_r:system_mtk_vendor_bluetooth_prop:s0
 
 # bluetooth ums codec
 bluetooth.ums_offload.cap     u:object_r:bluetooth_config_prop:s0
+
+# bluetooth hfp swb supported: declare context only (no value) so a per-project
+# value can be set from vendor build.prop; value lives in device/mediatek/mt6995/device-vext.mk
+bluetooth.hfp.swb.supported   u:object_r:bluetooth_config_prop:s0
 
 # xcap rawurl config
 persist.vendor.mtk.xcap.rawurl u:object_r:system_mtk_persist_xcap_rawurl_prop:s0
@@ -594,6 +637,7 @@ persist.vendor.update_finished u:object_r:system_mtk_update_prop:s0
 vendor.media.wfd.             u:object_r:system_mtk_media_wfd_prop:s0
 vendor.media.wfd.portrait     u:object_r:system_mtk_media_wfd_prop:s0
 vendor.media.wfd.video-format u:object_r:system_mtk_media_wfd_prop:s0
+vendor.media.wfd.ll.          u:object_r:system_mtk_media_wfd_ll_prop:s0
 
 vendor.gsm.disable.sim.dialog u:object_r:system_mtk_vsim_sys_prop:s0
 
@@ -822,6 +866,8 @@ persist.vendor.media.c2.frameworks   u:object_r:system_video_framework_debug_log
 vendor.media.playback.option         u:object_r:system_video_framework_debug_log_prop:s0
 vendor.media.wfd.debug.              u:object_r:system_video_framework_debug_log_prop:s0
 
+# customize property
+ro.vendor.mdlog_customize  u:object_r:system_mdlog_customize_prop:s0
 #line 1 "out_sys/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts/android_common/missi/newline"
 
 #line 1 "device/mediatek/sepolicy/third_party/private/property_contexts"
@@ -838,6 +884,20 @@ persist.sys.traced.default_bpf_trace_on u:object_r:traced_bpf_trace_prop:s0
 #MIUI ADD: FaceCenter
 persist.vendor.camera.facetracker.support  u:object_r:camera_config_prop:s0 exact int
 #END FaceCenter
+
+# persist prop for bluetooth_restricte_state
+persist.sys.bluetooth_restricte_state u:object_r:exported_system_prop:s0
+
+
+# MIUI MOD: OTA_StabilityEnhance
+persist.sys.ota.status   u:object_r:ota_prop:s0
+persist.sys.ota.result   u:object_r:ota_prop:s0
+# END OTA_StabilityEnhance
+
+# MIUI ADD: Media_MiPerception
+vendor.mm.meeting.loading.state  u:object_r:vendor_mm_mi_prop:s0
+vendor.mm.videoload.state        u:object_r:vendor_mm_mi_prop:s0
+# END Media_MiPerception
 #line 1 "out_sys/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts/android_common/missi/newline"
 
 #line 1 "device/xiaomi/sepolicy/mediatek/private/property_contexts"
@@ -868,6 +928,10 @@ vendor.audio.usb_cctoggle                  u:object_r:audio_prop:s0 exact string
 # MIUI ADD: Camera_PerformanceEnhance
 persist.vendor.camera.cameramind.supported  u:object_r:camera_config_prop:s0 exact bool
 # END Camera_PerformanceEnhance
+
+# MIUI ADD: Bluetooth
+persist.vendor.bt.a2dp.   u:object_r:bluetooth_prop:s0
+# END Bluetooth
 #line 1 "out_sys/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts/android_common/missi/newline"
 
 #line 1 "vendor/xiaomi/proprietary/offline_log/sepolicy_mtk/property_contexts"
@@ -879,14 +943,25 @@ service.offlinelog.bootloader u:object_r:log_prop:s0
 #line 1 "vendor/xiaomi/proprietary/misys/hypsys/hypsys_ssi/aidl/common/default/sepolicy/private/common/modules_policy/property_contexts"
 # Log Manager
 persist.bsp.logmgr.disable     u:object_r:log_manager_prop:s0
-
-# WAE
-sys.wae.                       u:object_r:wae_prop:s0
 #line 1 "out_sys/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts/android_common/missi/newline"
 
 #line 1 "vendor/xiaomi/proprietary/misys/hypsys/hypsys_ssi/aidl/common/default/sepolicy/private/mtk/modules_policy/property_contexts"
 vendor.blackbox.write.status       u:object_r:system_mtk_debug_mtk_aee_prop:s0
 persist.mtk.fw.minidump.existed  u:object_r:mtk_blackbox_persist_fw_minidump_prop:s0
+#line 1 "out_sys/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts/android_common/missi/newline"
+
+#line 1 "vendor/xiaomi/frameworks/native/services/perfobserve/default/sepolicy/private/property_contexts"
+
+# PerfObserve enable/disable switch + internal system properties (sys.perfobserve.*)
+# sys.perfobserve. prefix 覆盖 sys.perfobserve.enable（手动开关）及未来所有 sys.perfobserve.* 内部属性
+sys.perfobserve.    u:object_r:perfobserve_prop:s0 prefix
+sys.po.             u:object_r:perfobserve_prop:s0 prefix
+
+# Cloud control persistent anchors (S2 monotonic lower bound, last accepted cloud_version).
+# 'sys.po.' prefix above already covers sys.po.cloud_ver / sys.po.cloud_enabled /
+# sys.po.lab_mode; the 'persist.sys.po.' prefix below covers persistent state
+# (cloud_seen_max_ts, last_accepted_cloud_ver).
+persist.sys.po.     u:object_r:perfobserve_prop:s0 prefix
 #line 1 "out_sys/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts/android_common/missi/newline"
 
 #line 1 "vendor/xiaomi/proprietary/mslg/keeper_gl/1.0/default/sepolicy/ssi/private/property_contexts"

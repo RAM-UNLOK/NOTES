@@ -1,0 +1,31 @@
+<rule key="0x9f00111">
+    <bytecodes>
+        <!-- rem-long x0 x1 x2 -->
+        <bytecode hex="0x9f00111" />
+    </bytecodes>
+    <natives>
+        <!-- sdiv64 ip0 x1 x2 -->
+        <native hex="0x9ac00c10" />
+        <!-- msub64 x0 ip0 x2 x1 -->
+        <native hex="0x9b008200" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="32" />
+        </patch>
+        <patch width="5">
+            <location offset="5" />
+            <location offset="42" />
+        </patch>
+        <patch width="5">
+            <location offset="16" />
+            <location offset="48" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+        <constraint type="0" value="2" indexes="0x00000004" />
+    </constraints>
+    <stackmaps />
+</rule>

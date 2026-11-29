@@ -5,6 +5,7 @@ on post-fs-data
 service mi_ic /vendor/bin/MI_IC
 	class main
 	disabled
+	user root
 	oneshot
 	seclabel u:r:mi_ic:s0
 

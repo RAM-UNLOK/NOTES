@@ -5,7 +5,8 @@
         splitPairRule="com.tencent.qqmusic.activity.AppStarterActivity:*"
         relaunchRule="ProjectionDisplaySwitch:*:false:com.tme.mlive.framework.ui.LivePagerActivity"
         transitionRules="com.tencent.qqmusic.activity.baseactivity.StartUpPrivacyPolicyActivity,com.tencent.qqmusic.activity.baseactivity.StartConfigActivity,com.tme.mlive.framework.ui.LivePagerActivity,com.tencent.qqmusic.business.ad.splash.hotlaunch.HotLaunchLargeScreenSplashActivity"
-        flags="ignoreActivityBelowWhenJudgeMiddle:com.tme.mlive.framework.ui.LivePagerActivity" />
+        flags="ignoreActivityBelowWhenJudgeMiddle:com.tme.mlive.framework.ui.LivePagerActivity"
+        forceKillWhenSwitch="true"/>
     <package name="cmccwm.mobilemusic"
         defaultSettings="true"
         source="1"
@@ -55,7 +56,8 @@
         flags="reusePreContainer:TeenagersModeDialogActivity,com.bilibili.app.qrcode.QRcodeCaptureActivity"
         disableCameraPreview="tv.danmaku.bili/com.bilibili.app.qrcode.QRcodeCaptureActivity"
         transitionRules="SmsLoginDialogActivityV2,TeenagersModeDialogActivity,AnswerDialogTransferActivity,BlinkModResourceLoadingActivity,BlinkRoomActivityV2,SADispatcherActivity,GameContainerActivity0"
-        disableSensor="true" />
+        disableSensor="true"
+        forceKillWhenSwitch="true"/>
     <package name="com.cmcc.cmvideo"
         defaultSettings="true"
         activityRule="com.cmvideo.mgvui.PersonalElderModeActivity, com.cmcc.cmvideo.main.teeny.TeenModeOpenActivity"
@@ -71,6 +73,7 @@
         supportCameraPreview="false" />
     <package name="air.tv.douyu.android"
         defaultSettings="true"
+        skipSelfAdaptive="true"
         activityRule="com.douyu.ybimage.module_image_picker.views.ImagePickerActivity"
         relaunchRule="ProjectionDisplaySwitch:*:false:com.douyu.module.list.view.activity.CustomHomeSetupBActivity"
         disableCameraPreview="air.tv.douyu.android/air.tv.douyu.android.loader.a.ActivityN1STPNTS1" />
@@ -700,12 +703,5 @@
     <package name="com.tencent.qqlive"
         defaultSettings="true"
         splitPairRule="com.tencent.qqlive.ona.activity.SplashHomeActivity:*"
-        forceKillWhenSwitch="true"
-        source="2" />
-    <package name="com.youku.phone"
-        defaultSettings="true"
-        transitionRules="com.youku.usercenter.passport.activity.LoginActivity,com.youku.usercenter.passport.activity.MiscLoginActivity"
-        splitPairRule="com.youku.v2.HomePageEntry:*,com.youku.discover.presentation.sub.newdiscover.onearch.NewDiscoverActivity:*,com.youku.vip.wrapper.VipHomeActivity:*,com.youku.hotspot.activity.HotSpotActivity:*,com.youku.usercenter.activity.UserCenterActivity:*"
-        flags="forcePrimary:com.youku.v2.HomePageEntry,com.youku.discover.presentation.sub.newdiscover.onearch.NewDiscoverActivity,com.youku.vip.wrapper.VipHomeActivity,com.youku.hotspot.activity.HotSpotActivity,com.youku.usercenter.activity.UserCenterActivity"
-        relaunchRule="ProjectionDisplaySwitch:*:false:com.youku.phone.ActivityWelcome" />
+        forceKillWhenSwitch="true" />
 </package_config>

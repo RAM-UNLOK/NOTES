@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<settings>
+  <ui>
+    <lifecycle>
+      <action type="onCreate">
+      	<cmd name="query_rx" cmd_type="at_cmd">AT+ERXPATH?;+ERXPATH:nr_rx,wcdma_rx,gsm_rx</cmd>
+      	<if condition="isLteFdd();=true|isLteTdd();=true">
+          <cmd name="lte_get_rx" cmd_type="at_cmd">AT+EGMC=0,"rx_path";+EGMC:"rx_path",lte_force_rx,lte_scc_follow_pcc,lte_pcell_2rx,lte_pcell_4rx,lte_scell_2rx,lte_scell_4rx</cmd>
+        </if>
+        <if condition="isNr();=true">
+          <cmd name="nr_get_rx" cmd_type="at_cmd">AT+EGMC=0,"nr_rx_path";+EGMC:"nr_rx_path",nr_force_rx,nr_scc_follow_pcc,nr_pcell_2rx,nr_pcell_4rx,nr_scell_2rx,nr_scell_4rx,sim,nr_pcell_3rx,nr_scell_3rx</cmd>
+        </if>
+      </action>
+    </lifecycle>
+    <element ui_type="TextView">
+      <default>HINT: Use when NR 3RX is needed; otherwise, select 'Antenna RX Test (Legacy)' menu.</default>
+    </element>
+    <element ui_type="GroupView" label="Antenna Test(NR)">
+    	<grid>outside</grid>
+    	<if condition="isNr();=true"/>
+      <sub_element column="1"/>
+      <element ui_type="CheckBox" label="Force RX">
+        <field>nr_force_rx</field>
+        <options>
+          <option state="true" value="1"/>
+          <option state="false" value="0"/>
+        </options>
+        <action>
+          <if condition="nr_force_rx=0">
+            <cmd cmd_type="set_field" name="clear all rx">nr_scc_follow_pcc=0</cmd>
+            <cmd cmd_type="set_field" name="clear all rx">nr_pcell_2rx=0</cmd>
+            <cmd cmd_type="set_field" name="clear all rx">nr_pcell_3rx=0</cmd>
+            <cmd cmd_type="set_field" name="clear all rx">nr_pcell_4rx=0</cmd>
+            <cmd cmd_type="set_field" name="clear all rx">nr_scell_2rx=0</cmd>
+            <cmd cmd_type="set_field" name="clear all rx">nr_scell_3rx=0</cmd>
+            <cmd cmd_type="set_field" name="clear all rx">nr_scell_4rx=0</cmd>
+          </if>
+        </action>
+      </element>
+      <element ui_type="CheckBox" label="SCC Follow PCC" >
+        <field>nr_scc_follow_pcc</field>
+        <options>
+          <option state="true" value="1"/>
+          <option state="false" value="0"/>
+        </options>
+      </element>
+      <element ui_type="GroupView">
+        <sub_element column="6"/>
+        <element ui_type="TextView" label="pcell 2rx"/>
+        <element ui_type="TextView">
+          <field>nr_pcell_2rx</field>
+          <children_field operation="bitwise" format="%d">nr_pcell_2rx1,nr_pcell_2rx2</children_field>
+        </element>
+        <sub_element ui_type="CheckBox" batch_field="nr_pcell_2rx1,nr_pcell_2rx2" batch_label="rx1,rx2" batch_bit="0,1" parent="nr_pcell_2rx" batch_default="false"/>
+        <element ui_type="TextView"/>
+        <element ui_type="TextView"/>
+        <element ui_type="TextView" label="pcell 3rx"/>
+        <element ui_type="TextView">
+          <field>nr_pcell_3rx</field>
+          <children_field operation="bitwise" format="%d">nr_pcell_3rx1,nr_pcell_3rx2,nr_pcell_3rx3</children_field>
+        </element>
+        <sub_element ui_type="CheckBox" batch_field="nr_pcell_3rx1,nr_pcell_3rx2,nr_pcell_3rx3" batch_label="rx1,rx2,rx3" batch_bit="0,1,2" parent="nr_pcell_3rx" batch_default="false"/>
+        <element ui_type="TextView"/>
+        <element ui_type="TextView" label="pcell 4rx"/>
+        <element ui_type="TextView">
+          <field>nr_pcell_4rx</field>
+          <children_field operation="bitwise" format="%d">nr_pcell_4rx1,nr_pcell_4rx2,nr_pcell_4rx3,nr_pcell_4rx4</children_field>
+        </element>
+        <sub_element ui_type="CheckBox" batch_field="nr_pcell_4rx1,nr_pcell_4rx2,nr_pcell_4rx3,nr_pcell_4rx4" batch_label="rx1,rx2,rx3,rx4" batch_bit="0,1,2,3" parent="nr_pcell_4rx" batch_default="false"/>
+        <element ui_type="TextView" label="scell 2rx"/>
+        <element ui_type="TextView">
+          <field>nr_scell_2rx</field>
+          <children_field operation="bitwise" format="%d">nr_scell_2rx1,nr_scell_2rx2</children_field>
+        </element>
+        <sub_element ui_type="CheckBox" batch_field="nr_scell_2rx1,nr_scell_2rx2" batch_label="rx1,rx2" batch_bit="0,1" parent="nr_scell_2rx" batch_default="false"/>
+        <element ui_type="TextView"/>
+        <element ui_type="TextView"/>
+        <element ui_type="TextView" label="scell 3rx"/>
+        <element ui_type="TextView">
+          <field>nr_scell_3rx</field>
+          <children_field operation="bitwise" format="%d">nr_scell_3rx1,nr_scell_3rx2,nr_scell_3rx3</children_field>
+        </element>
+        <sub_element ui_type="CheckBox" batch_field="nr_scell_3rx1,nr_scell_3rx2,nr_scell_3rx3" batch_label="rx1,rx2,rx3" batch_bit="0,1,2" parent="nr_scell_3rx" batch_default="false"/>
+        <element ui_type="TextView"/>
+        <element ui_type="TextView" label="scell 4rx"/>
+        <element ui_type="TextView">
+          <field>nr_scell_4rx</field>
+          <children_field operation="bitwise" format="%d">nr_scell_4rx1,nr_scell_4rx2,nr_scell_4rx3,nr_scell_4rx4</children_field>
+        </element>
+        <sub_element ui_type="CheckBox" batch_field="nr_scell_4rx1,nr_scell_4rx2,nr_scell_4rx3,nr_scell_4rx4" batch_label="rx1,rx2,rx3,rx4" batch_bit="0,1,2,3" parent="nr_scell_4rx" batch_default="false"/>
+      </element>
+      <element ui_type="Spinner" label="SIM">
+        <field>sim</field>
+        <default>0</default>
+        <options>
+          <option index="0" label="SIM1" value="0" />
+          <option index="1" label="SIM2" value="1" condition="getSimCount();>1" />
+        </options>
+      </element>
+      <element ui_type="GroupView">
+        <sub_element column="2"/>
+        <element ui_type="Button" label="Query">
+          <action>
+            <cmd name="nr_get_rx" cmd_type="at_cmd">AT+EGMC=0,"nr_rx_path";+EGMC:"nr_rx_path",nr_force_rx,nr_scc_follow_pcc,nr_pcell_2rx,nr_pcell_4rx,nr_scell_2rx,nr_scell_4rx,sim,nr_pcell_3rx,nr_scell_3rx</cmd>
+          </action>
+        </element>
+        <element ui_type="Button" label="Set">
+          <action>
+            <cmd name="nr_set_rx" cmd_type="at_cmd">AT+EGMC=1,"nr_rx_path",nr_force_rx,nr_scc_follow_pcc,nr_pcell_2rx,nr_pcell_4rx,nr_scell_2rx,nr_scell_4rx,sim,nr_pcell_3rx,nr_scell_3rx</cmd>
+          </action>
+        </element>
+      </element>
+    </element>
+    <element ui_type="GroupView" label="Antenna Test(4G)">
+      <if condition="isLteFdd();=true|isLteTdd();=true"/>
+      <grid>outside</grid>
+      <sub_element column="1"/>
+      <element ui_type="CheckBox" label="Force RX">
+        <field>lte_force_rx</field>
+        <options>
+          <option state="true" value="1"/>
+          <option state="false" value="0"/>
+        </options>
+        <action>
+          <if condition="lte_force_rx=0">
+            <cmd cmd_type="set_field" name="clear all rx">lte_scc_follow_pcc=0</cmd>
+            <cmd cmd_type="set_field" name="clear all rx">lte_pcell_2rx=0</cmd>
+            <cmd cmd_type="set_field" name="clear all rx">lte_pcell_3rx=0</cmd>
+            <cmd cmd_type="set_field" name="clear all rx">lte_pcell_4rx=0</cmd>
+            <cmd cmd_type="set_field" name="clear all rx">lte_scell_2rx=0</cmd>
+            <cmd cmd_type="set_field" name="clear all rx">lte_scell_3rx=0</cmd>
+            <cmd cmd_type="set_field" name="clear all rx">lte_scell_4rx=0</cmd>
+          </if>
+        </action>
+      </element>
+      <element ui_type="CheckBox" label="SCC Follow PCC" >
+        <field>lte_scc_follow_pcc</field>
+        <options>
+          <option state="true" value="1"/>
+          <option state="false" value="0"/>
+        </options>
+      </element>
+      <element ui_type="GroupView">
+        <sub_element column="6"/>
+        <element ui_type="TextView" label="pcell 2rx"/>
+        <element ui_type="TextView">
+          <field>lte_pcell_2rx</field>
+          <children_field operation="bitwise" format="%d">lte_pcell_2rx1,lte_pcell_2rx2</children_field>
+        </element>
+        <sub_element ui_type="CheckBox" batch_field="lte_pcell_2rx1,lte_pcell_2rx2" batch_label="rx1,rx2" batch_bit="0,1" parent="lte_pcell_2rx" batch_default="false"/>
+        <element ui_type="TextView"/>
+        <element ui_type="TextView"/>
+        <element ui_type="TextView" label="pcell 4rx"/>
+        <element ui_type="TextView">
+          <field>lte_pcell_4rx</field>
+          <children_field operation="bitwise" format="%d">lte_pcell_4rx1,lte_pcell_4rx2,lte_pcell_4rx3,lte_pcell_4rx4</children_field>
+        </element>
+        <sub_element ui_type="CheckBox" batch_field="lte_pcell_4rx1,lte_pcell_4rx2,lte_pcell_4rx3,lte_pcell_4rx4" batch_label="rx1,rx2,rx3,rx4" batch_bit="0,1,2,3" parent="lte_pcell_4rx" batch_default="false"/>
+        <element ui_type="TextView" label="scell 2rx"/>
+        <element ui_type="TextView">
+          <field>lte_scell_2rx</field>
+          <children_field operation="bitwise" format="%d">lte_scell_2rx1,lte_scell_2rx2</children_field>
+        </element>
+        <sub_element ui_type="CheckBox" batch_field="lte_scell_2rx1,lte_scell_2rx2" batch_label="rx1,rx2" batch_bit="0,1" parent="lte_scell_2rx" batch_default="false"/>
+        <element ui_type="TextView"/>
+        <element ui_type="TextView"/>
+       <element ui_type="TextView" label="scell 4rx"/>
+        <element ui_type="TextView">
+          <field>lte_scell_4rx</field>
+          <children_field operation="bitwise" format="%d">lte_scell_4rx1,lte_scell_4rx2,lte_scell_4rx3,lte_scell_4rx4</children_field>
+        </element>
+        <sub_element ui_type="CheckBox" batch_field="lte_scell_4rx1,lte_scell_4rx2,lte_scell_4rx3,lte_scell_4rx4" batch_label="rx1,rx2,rx3,rx4" batch_bit="0,1,2,3" parent="lte_scell_4rx" batch_default="false"/>
+      </element>
+      <element ui_type="GroupView">
+        <sub_element column="2"/>
+        <element ui_type="Button" label="Query">
+          <action>
+            <cmd name="lte_get_rx" cmd_type="at_cmd">AT+EGMC=0,"rx_path";+EGMC:"rx_path",lte_force_rx,lte_scc_follow_pcc,lte_pcell_2rx,lte_pcell_4rx,lte_scell_2rx,lte_scell_4rx</cmd>
+          </action>
+        </element>
+        <element ui_type="Button" label="Set">
+          <action>
+            <cmd name="lte_init_rx" cmd_type="at_cmd">AT+EGMC=1,"rx_path",1,0,3,15,3,15</cmd>
+            <cmd name="lte_set_rx" cmd_type="at_cmd">AT+EGMC=1,"rx_path",lte_force_rx,lte_scc_follow_pcc,lte_pcell_2rx,lte_pcell_4rx,lte_scell_2rx,lte_scell_4rx</cmd>
+          </action>
+        </element>
+      </element>
+    </element>
+    <element ui_type="Spinner" label="Antenna Test(3G FDD)" >
+      <if condition="isWcdma();=true"/>
+      <field>wcdma_rx</field>
+      <options>
+        <option index="0" label="Please select a mode" value="-1" />
+        <option index="1" label="RX1" value="10" />
+        <option index="2" label="RX2" value="11" />
+        <option index="3" label="RX1 &amp; RX2" value="12" />
+        <option index="4" label="RX OFF" value="13" />
+      </options>
+      <action>
+        <if condition="wcdma_rx!=-1">
+        <cmd name="wcdma_set_rx" cmd_type="at_cmd">AT+ERXPATH=wcdma_rx</cmd>
+        </if>
+      </action>
+    </element>
+    <element ui_type="Spinner" label="Antenna Test(2G)">
+      <if condition="isGsm();=true"/>
+      <field>gsm_rx</field>
+      <options>
+        <option index="0" label="Please select a mode" value="-1" />
+        <option index="1" label="RX" value="20" />
+        <option index="2" label="RXD" value="21" />
+        <option index="3" label="RX &amp; RXD" value="22" />
+        <option index="4" label="RX OFF" value="23" />
+      </options>
+      <action>
+        <if condition="gsm_rx!=-1">
+          <cmd name="gsm_set_rx" cmd_type="at_cmd">AT+ERXPATH=gsm_rx</cmd>
+        </if>
+      </action>
+    </element>
+    <element ui_type="Button" label="Query">
+      <action>
+        <cmd name="query_rx" cmd_type="at_cmd">AT+ERXPATH?;+ERXPATH:nr_rx,wcdma_rx,gsm_rx</cmd>
+      </action>
+    </element>
+    <element ui_type="TextView">
+      <field>result</field>
+      <textmode>append</textmode>
+      <default>Result:</default>
+    </element>
+  </ui>
+</settings>

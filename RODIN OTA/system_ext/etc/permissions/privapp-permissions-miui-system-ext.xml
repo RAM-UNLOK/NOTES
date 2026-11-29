@@ -93,6 +93,7 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. -->
         <permission name="android.permission.READ_COMPAT_CHANGE_CONFIG" />
         <permission name="android.permission.LOG_COMPAT_CHANGE" />
         <permission name="android.permission.OVERRIDE_WIFI_CONFIG" />
+        <permission name="android.permission.START_FOREGROUND_SERVICES_FROM_BACKGROUND" />
     </privapp-permissions>
 
     <privapp-permissions package="com.xiaomi.bluetooth">

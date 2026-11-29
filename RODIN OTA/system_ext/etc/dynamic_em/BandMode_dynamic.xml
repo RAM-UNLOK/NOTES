@@ -177,23 +177,17 @@
       <field>cdma_band</field>
       <children_field operation="bitwise" format="%d">cdma_band0~15</children_field>
     </element>
+    <element ui_type="TextView">
+      <ui_attribute textsize="10"/>
+      <default>Warning: It is prohibited to deselect all bands for GSM/UMTS/LTE/NR settings. Please go to EngineerMode -> Network Selecting to disable the corresponding RAT.</default>
+    </element>
     <element ui_type="Button" label="SET">
       <ui_attribute textsize="24"/>
       <action>
-        <if condition="gsm_band=0|umts_band=0|lte_band=0|nr_band=0">
-          <cmd name="warning" cmd_type="show_dialog">The GSM/UMTS/LTE/NR band settings are prohibited.To Deselect All bands for a specific RAT, please navigate to EngineerMode -> Network Selecting and disable the corresponding RAT.</cmd>
-        </if>
-        <else>
-          <cmd cmd_type="at_cmd" name="set_band">AT+EPBSEH="gsm_band","umts_band","lte_band","nr_band"</cmd>
-        </else>
+        <cmd cmd_type="at_cmd" name="set_band">AT+EPBSEH="gsm_band","umts_band","lte_band","nr_band"</cmd>
         <if condition="isCdma();=true">
-          <if condition="cdma_band=0">
-            <cmd name="warning_cdma" cmd_type="show_dialog">The CDMA band settings are prohibited.</cmd>
-          </if>
-          <else>
-            <cmd name="set_cdma_band" cmd_type="at_cmd">AT+ECBANDCFG=cdma_band</cmd>
-            <cmd name="reboot modem" cmd_type="api_async">rebootModem()</cmd>
-          </else>
+          <cmd name="set_cdma_band" cmd_type="at_cmd">AT+ECBANDCFG=cdma_band</cmd>
+          <cmd name="reboot modem" cmd_type="api_async">rebootModem()</cmd>
         </if>
       </action>
     </element>

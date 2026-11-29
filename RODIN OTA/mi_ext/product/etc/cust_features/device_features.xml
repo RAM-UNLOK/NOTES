@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <cust_features>
     <cust_feature>
+        <bool name="settings_backstrap_use_small_image">true</bool>
         <bool name="config_modem_call_fail_info_support">true</bool>
         <bool name="persist.vendor.bluetooth.voip.hangup.disabled">true</bool>
         <bool name="support_tp_mqs_report_once_a_day">true</bool>
@@ -11,6 +12,7 @@
         <bool name="support_virtual_call">true</bool>
         <integer name="config_wifi_sar_pattern">8</integer>
         <bool name="config_supported_aon_devices">true</bool>
+        <bool name="is_game_eye_care">true</bool>
         <string-array name="miui_mtk_perf_boost_config">
             <item>0x00400000</item>
             <item>1000000</item>

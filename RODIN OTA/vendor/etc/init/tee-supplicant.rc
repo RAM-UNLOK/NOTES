@@ -1,6 +1,7 @@
 # For MTK DRM integration:
 service tee-supplicant /vendor/bin/tee-supplicant
     class core
+    shutdown critical
     user system
     group system secure_element nfc
     capabilities SYS_RAWIO

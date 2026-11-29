@@ -1,0 +1,47 @@
+<rule key="0x2000311">
+    <bytecodes>
+        <!-- instance-of x0 x1 i2 -->
+        <bytecode hex="0x2000311" />
+    </bytecodes>
+    <natives>
+        <!-- cbz32 x1 #8 -->
+        <native hex="0x34000100" />
+        <!-- mov32 tmp X0 -->
+        <native hex="0x2a0003e8" />
+        <!-- mov32 X0 x1 -->
+        <native hex="0x2a0003e0" />
+        <!-- mov32 X1 tmp -->
+        <native hex="0x2a0803e1" />
+        <!-- ldr64 lr tr i2 -->
+        <native hex="0xf940027e" />
+        <!-- blr lr -->
+        <native hex="0xd63f03c0" />
+        <!-- mov32 x0 X0 -->
+        <native hex="0x2a0003e0" />
+        <!-- b #2 -->
+        <native hex="0x14000002" />
+        <!-- movz32 x0 #0 -->
+        <native hex="0x52800000" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="192" />
+            <location offset="256" />
+        </patch>
+        <patch width="5">
+            <location offset="0" />
+            <location offset="80" />
+        </patch>
+        <patch width="12">
+            <location offset="138" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+        <constraint type="0" value="2" indexes="0x00000004" />
+    </constraints>
+    <stackmaps>
+        <stackmap dex="0" offset="36" />
+    </stackmaps>
+</rule>

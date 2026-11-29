@@ -241,7 +241,7 @@
     <!-- whether support double tap to wake up device -->
     <bool name="support_gesture_wakeup">true</bool>
     <!-- whether support aov orientation -->
-    <bool name="config_aov_orientation_available">true</bool>
+    <bool name="config_aov_orientation_available">false</bool>
     <!-- whether support always on -->
     <bool name="support_aod">true</bool>
     <!-- The type of check attention-->
@@ -422,6 +422,8 @@
     <string name="support_audio_share_ui">rodin</string>
     <!-- whether support virtual call-->
     <string name="support_virtual_call">rodin</string>
+    <!-- whether disable lea compatibility-->
+    <bool name="disable_lea_compatibility">true</bool>
     <!-- 2DFA support -->
     <integer name="ifaa_2dfa_support">0</integer>
     <!-- whether support hangup while screen turnning off -->
@@ -572,6 +574,14 @@
     <bool name="support_gallery_hdr">true</bool>
     <!-- Whether support manual brightness boost -->
     <bool name="support_manual_brightness_boost">true</bool>
+    <!-- Whether support limit QRCode brightness -->
+    <bool name="support_limit_QRCode_brightness">true</bool>
+    <!--  whether support night wakeup mode  -->
+    <bool name="support_night_wakeup_mode">true</bool>
+    <!--  whether support night wakeup mode setting  -->
+    <bool name="support_night_wakeup_mode_setting">true</bool>
+    <!--whether support travel_comfort in setting (false by default)-->
+    <bool name="support_travel_comfort_solution">true</bool>
 
     <string-array name="dynamic_partition_list">
         <item>/system</item>
@@ -604,6 +614,8 @@
     <!-- BSP-Power: whether the device supports UnionPower features -->
     <bool name="support_cpu_doze">true</bool>
     <bool name="support_video_idle_dim">true</bool>
+    <bool name="support_power_seg_bpf_track">true</bool>
+    <bool name="support_power_seg_thermal_log_track">true</bool>
 
     <!-- Whether support PowerSaveMode 2.0 -->
     <bool name="support_power_save_new">true</bool>

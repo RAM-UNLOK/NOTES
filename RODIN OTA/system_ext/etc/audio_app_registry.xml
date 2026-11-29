@@ -1,0 +1,1099 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Audio App Registry
+
+  Single source of truth for "is this package in category X?" lookups across
+  the Xiaomi audio overlay. Consumed by libaudio_app_registry.
+
+  Ordering / semantics:
+    * Categories are identified by the @name attribute. Unknown categories
+      are silently ignored for forward compatibility.
+    * Packages within a known category are union-set membership (order
+      within a category does not matter).
+    * An optional @value attribute on <App> is only used by value-bearing
+      categories (currently: music_led).
+
+  Lookup precedence:
+    Tier 1  libaudiocloudctrl runtime data (HAL-pushed, overrides this file)
+    Tier 2  this file (sole data source when CloudCtrl has no answer)
+-->
+<AudioAppRegistry version="1">
+
+    <Category name="navigate">
+        <App package="com.baidu.BaiduMap"/>
+        <App package="com.autonavi.minimap"/>
+        <App package="com.tencent.map"/>
+        <App package="com.mi.health"/>
+        <App package="com.xiaomi.aiasst.vision"/>
+        <App package="com.miui.accessibility"/>
+        <App package="com.baidu.carlife"/>
+    </Category>
+
+    <Category name="navigate_mtk_only">
+        <App package="com.baidu.BaiduMap"/>
+        <App package="com.autonavi.minimap"/>
+    </Category>
+
+    <Category name="voice_assist">
+        <App package="com.miui.voiceassist"/>
+    </Category>
+
+    <Category name="voice_trigger">
+        <App package="com.miui.voicetrigger"/>
+    </Category>
+
+    <Category name="sva">
+        <App package="com.miui.voicetrigger"/>
+        <App package="com.miui.voiceassist"/>
+    </Category>
+
+    <Category name="voip">
+        <App package="com.tencent.mm"/>
+        <App package="com.tencent.mobileqq"/>
+        <App package="com.whatsapp"/>
+        <App package="com.ss.android.lark.kami"/>
+        <App package="com.ss.android.lark"/>
+    </Category>
+
+    <Category name="adjust_framecount_voip">
+        <App package="com.tencent.mm"/>
+    </Category>
+
+    <Category name="uncompress_recording">
+        <App package="com.skype.raider"/>
+    </Category>
+
+    <Category name="shoot_type_game">
+        <App package="com.tencent.tmgp.pubgmhd"/>
+        <App package="com.tencent.tmgp.pubgm"/>
+        <App package="com.tencent.tmgp.sgame"/>
+    </Category>
+
+    <Category name="small_game">
+        <App package="com.bubble.free.bubblestory"/>
+        <App package="com.amanotes.beathopper"/>
+        <App package="com.king.candycrushsaga"/>
+        <App package="com.fingersoft.hillclimb"/>
+        <App package="com.miniclip.eightballpool"/>
+        <App package="com.wb.goog.mkx"/>
+    </Category>
+
+    <Category name="special_scenario_game">
+        <App package="com.tencent.tmgp.sgame"/>
+    </Category>
+
+    <Category name="ok_google">
+        <App package="com.google.android.googlequicksearchbox"/>
+    </Category>
+
+    <Category name="system_block_recorder">
+        <App package="com.miui.screenrecorder"/>
+    </Category>
+
+    <Category name="nosystem_block_recorder">
+        <App package="com.miui.screenrecorder"/>
+        <App package="com.xiaomi.xmsf"/>
+    </Category>
+
+    <Category name="screen_recorder">
+        <App package="com.miui.screenrecorder"/>
+        <App package="com.xiaomi.xmsf"/>
+    </Category>
+
+    <Category name="sound_recorder">
+        <App package="com.android.soundrecorder"/>
+    </Category>
+
+    <Category name="support_audiozoom">
+        <App package="com.android.camera"/>
+    </Category>
+
+    <Category name="camera">
+        <App package="com.android.camera"/>
+    </Category>
+
+    <Category name="car_app">
+        <App package="com.miui.carlink"/>
+    </Category>
+
+    <Category name="cts_audio_pro">
+        <App package="org.drrickorang.loopback"/>
+        <App package="com.android.cts.verifier"/>
+    </Category>
+
+    <Category name="cts_audio">
+        <App package="com.android.cts.verifier"/>
+    </Category>
+
+    <Category name="cts_media">
+        <App package="android.media.player.cts"/>
+    </Category>
+
+    <Category name="karaoke_input_source">
+        <App package="com.tencent.karaoke"/>
+        <App package="com.changba"/>
+        <App package="com.smule.singandroid"/>
+    </Category>
+
+    <Category name="karaoke_output_deepbuff">
+        <App package="com.tencent.karaoke"/>
+        <App package="com.changba"/>
+    </Category>
+
+    <Category name="not_allow_fast_flag_app">
+        <App package="com.netease.cloudmusic"/>
+    </Category>
+
+    <Category name="record_unsilence">
+        <App package="com.android.camera"/>
+        <App package="com.miui.voiceassist"/>
+        <App package="com.miui.voicetrigger"/>
+        <App package="com.miui.audiomonitor"/>
+        <App package="com.xiaomi.aiasst.service"/>
+        <App package="com.xiaomi.ep"/>
+        <App package="com.xiaomi.mibrain.speech"/>
+        <App package="com.tencent.mm"/>
+        <App package="com.tencent.mobileqq"/>
+        <App package="com.quicinc.voice.activation"/>
+        <App package="com.baidu.input_mi"/>
+        <App package="com.iflytek.inputmethod.miui"/>
+        <App package="com.sohu.inputmethod.sogou.xiaomi"/>
+        <App package="com.android.incallui"/>
+        <App package="com.miui.carlink"/>
+        <App package="com.miui.screenrecorder"/>
+        <App package="com.whatsapp"/>
+        <App package="org.telegram.messenger"/>
+        <App package="jp.naver.line.android"/>
+        <App package="com.instagram.android"/>
+        <App package="com.facebook.orca"/>
+        <App package="com.ss.android.lark.kami"/>
+        <App package="com.skype.raider"/>
+        <App package="com.google.android.googlequicksearchbox"/>
+        <App package="com.miui.securitycenter"/>
+        <App package="com.microsoft.teams"/>
+        <App package="com.xiaomi.aiasst.vision"/>
+        <App package="com.miui.accessibility"/>
+        <App package="com.tencent.wemeet.app"/>
+        <App package="com.ss.android.ugc.aweme"/>
+        <App package="com.android.soundrecorder"/>
+        <App package="com.miui.guardprovider"/>
+        <App package="com.aios.osbot"/>
+        <App package="com.miui.notes"/>
+    </Category>
+
+    <Category name="allow_capture_playback">
+        <App package="com.ss.android.ugc.aweme"/>
+        <App package="com.ss.android.ugc.aweme.lite"/>
+        <App package="com.tencent.mobileqq"/>
+        <App package="com.xingin.xhs"/>
+        <App package="com.duowan.live"/>
+        <App package="com.miui.notes"/>
+        <App package="com.android.soundrecorder"/>
+        <App package="com.miui.guardprovider"/>
+    </Category>
+
+    <Category name="meeting_power_bypass_algo_voip_tx_target">
+        <App package="com.tencent.wemeet.app"/>
+        <App package="com.tencent.wework"/>
+    </Category>
+
+    <Category name="voip_rx_silence_lowpower_target">
+        <App package="com.tencent.wemeet.app"/>
+        <App package="com.tencent.wework"/>
+        <App package="com.alibaba.android.rimet"/>
+        <App package="com.ss.android.lark"/>
+        <App package="com.tencent.mm"/>
+        <App package="com.tencent.mobileqq"/>
+    </Category>
+
+    <Category name="fast_rx_silence_lowpower_target">
+        <App package="com.tencent.tmgp.sgame"/>
+        <App package="com.tencent.tmgp.pubgmhd"/>
+        <App package="com.tencent.tmgp.dfm"/>
+        <App package="com.tencent.jkchess"/>
+        <App package="com.tencent.KiHan"/>
+    </Category>
+
+    <!-- music_led is a key->value category; every entry MUST carry @value. -->
+    <Category name="music_led">
+        <App package="com.tencent.qqmusic"       value="false"/>
+        <App package="com.netease.cloudmusic"    value="false"/>
+        <App package="com.kugou.android"         value="false"/>
+        <App package="com.miui.player"           value="false"/>
+        <App package="com.luma.music"            value="false"/>
+        <App package="com.xs.fm.lite"            value="false"/>
+        <App package="com.kugou.android.lite"    value="false"/>
+        <App package="cn.kuwo.player"            value="false"/>
+        <App package="cn.wenyu.bodian"           value="false"/>
+    </Category>
+
+    <Category name="dolby_video">
+        <App package="com.miui.video"/>
+        <App package="com.miui.videoplayer"/>
+        <App package="com.smile.gifmaker"/>
+        <App package="com.youku.phone"/>
+        <App package="com.qiyi.video"/>
+        <App package="com.ss.android.ugc.aweme"/>
+        <App package="com.ss.android.ugc.live"/>
+        <App package="com.ss.android.article.video"/>
+        <App package="com.yixia.videoeditor"/>
+        <App package="com.tencent.qqlive"/>
+        <App package="tv.danmaku.bili"/>
+        <App package="com.kuaishou.nebula"/>
+        <App package="com.baidu.haokan"/>
+        <App package="org.videolan.vlc"/>
+        <App package="com.hunantv.imgo.activity"/>
+        <App package="com.storm.smart"/>
+        <App package="com.ss.android.ugc.trill"/>
+        <App package="com.google.process.gapps"/>
+        <App package="com.amazon.avod.thirdpartyclient"/>
+        <App package="com.tubitv"/>
+        <App package="com.justwatch.justwatch"/>
+        <App package="com.mxtech.videoplayer.ad"/>
+        <App package="com.mxtech.ffmpeg.v7_neon"/>
+        <App package="com.google.android.videos"/>
+        <App package="com.google.android.youtube"/>
+        <App package="com.playit.videoplayer"/>
+        <App package="com.vidmix.app"/>
+    </Category>
+
+    <Category name="bt_low_latency_game">
+        <App package="com.miHoYo.Yuanshen"/>
+        <App package="com.miHoYo.ys.mi"/>
+        <App package="com.ikmultimediaus.android.igrandpianofree"/>
+        <App package="org.kamrik.latency.walt"/>
+        <App package="com.ikmultimediaus.android.igrandpianofreechina"/>
+        <App package="org.chromium.latency.walt"/>
+        <App package="com.tencent.tmgp.sgame"/>
+        <App package="com.tencent.tmgp.pubgmhd"/>
+        <App package="com.tencent.ig"/>
+        <App package="com.happyelements.AndroidAnimal"/>
+        <App package="com.kiloo.subwaysurf"/>
+        <App package="com.qqgame.hlddz"/>
+        <App package="com.minitech.miniworld.TMobile.mi"/>
+        <App package="com.tencent.tmgp.speedmobile"/>
+        <App package="com.yy.hiyo"/>
+        <App package="com.tencent.tmgp.cf"/>
+        <App package="cn.jj"/>
+        <App package="com.outfit7.mytalkingangelafree"/>
+        <App package="com.outfit7.mytalkingtomfree"/>
+        <App package="com.outfit7.talkingtomgoldrun.mi"/>
+        <App package="com.imangi.templerun2"/>
+        <App package="com.qqgame.happymj"/>
+        <App package="com.netease.mc.mi"/>
+        <App package="com.firsttouchgames.dls3"/>
+        <App package="com.wepie.snake.new.mi"/>
+        <App package="com.ztgame.bob"/>
+        <App package="com.hippogames.ludosaga"/>
+        <App package="com.blizzard.wtcg.hearthstone"/>
+        <App package="com.tencent.peng"/>
+        <App package="com.outfit7.mytalkingtom2.mi"/>
+        <App package="com.mfp.jelly.xiaomi"/>
+        <App package="com.tencent.tmgp.pubgm"/>
+        <App package="com.tencent.qqgame.xq"/>
+        <App package="com.roblox.client"/>
+        <App package="com.outfit7.talkingtom"/>
+        <App package="com.tencent.KiHan"/>
+        <App package="com.knight.union.mi"/>
+        <App package="com.netease.mrzh.mi"/>
+        <App package="com.supercell.clashofclans.mi"/>
+        <App package="com.supercell.hayday"/>
+        <App package="com.netease.dwrg.mi"/>
+        <App package="com.cmplay.tiles2_cn.mi"/>
+        <App package="net.wargaming.wot.blitz"/>
+        <App package="net.mobigame.zombietsunami"/>
+        <App package="com.supercell.clashroyale.mi"/>
+        <App package="com.turbochilli.rollingsky_cn.mi"/>
+        <App package="com.firsttouchgames.story"/>
+        <App package="com.bairimeng.dmmdzz.mi"/>
+        <App package="com.happyelements.AndroidAnimal.mi"/>
+        <App package="com.cmcm.arrowio_cn.mi"/>
+        <App package="com.tencent.pao"/>
+        <App package="com.NikSanTech.FireDots3D"/>
+        <App package="com.doudz.mi"/>
+        <App package="com.netease.onmyoji.mi"/>
+        <App package="com.brianbaek.popstar"/>
+        <App package="com.tencent.game.rhythmmaster"/>
+        <App package="com.pvz.nb"/>
+        <App package="com.happyelements.AndroidClover.mob"/>
+        <App package="com.supercell.boombeach.mi"/>
+        <App package="com.tencent.tmgp.qjnn"/>
+        <App package="com.yodo1.rodeo.mi"/>
+        <App package="com.popcap.pvz2cthdxm"/>
+        <App package="com.miniclip.bowmasters"/>
+        <App package="com.outfit7.talkingtom2free"/>
+        <App package="com.skgames.trafficrider"/>
+        <App package="com.dodreams.driveahead"/>
+        <App package="com.xm.ddz.xiaomi.mi"/>
+        <App package="com.ledou.mhhy.mi"/>
+        <App package="com.pandadastudio.ninjamustdie3.mi"/>
+        <App package="com.tuyou.doudizhu.mi"/>
+        <App package="com.mgc.stickman.rope.hero.two.xc"/>
+        <App package="com.ea.games.r3_row"/>
+        <App package="com.fungames.blockcraft"/>
+        <App package="com.bf.sgs.hdexp.mi"/>
+        <App package="com.joym.legendhero.mi"/>
+        <App package="com.qqgame.mic"/>
+        <App package="com.notoutgames.crowdcity.mt"/>
+        <App package="com.tencent.shootgame"/>
+        <App package="com.JindoBlu.Antistress.mt"/>
+        <App package="io.voodoo.holeio.mt"/>
+        <App package="com.miHoYo.bh3.mi"/>
+        <App package="com.dvloper.granny.fhp"/>
+        <App package="com.cmplay.dancingline.mi"/>
+        <App package="com.nazara.tinylabproductions.chhotabheem"/>
+        <App package="com.tencent.feiji"/>
+        <App package="com.linkdesks.jewellegend"/>
+        <App package="com.outfit7.talkingtomjetski.mi"/>
+        <App package="com.outfit7.mytalkinghank.mi"/>
+        <App package="com.tencent.tmgp.hjol"/>
+        <App package="com.tencent.tmgp.qqx5"/>
+        <App package="net.uuapps.play.ddmj.yx"/>
+        <App package="com.t2ksports.nba2k19and"/>
+        <App package="com.netease.hyxd.mi"/>
+        <App package="com.joym.combatman.mi"/>
+        <App package="com.tencent.qqgame.qqhlupwvga"/>
+        <App package="com.tencent.nntg.linekong"/>
+        <App package="com.yingxiong.hero.mi"/>
+        <App package="com.fingertip.tyt.mi"/>
+        <App package="com.mailin.ddz.mi"/>
+        <App package="com.mgc.stickman.rope.hero.xc"/>
+        <App package="com.csdj.hcrYC.mi"/>
+        <App package="com.tencent.tmgp.ttmj"/>
+        <App package="com.puppetsgame.miracing.mi"/>
+        <App package="com.lywl.xbxxz.mi"/>
+        <App package="com.pdragon.HD1010"/>
+        <App package="com.fgol.hsw.mi"/>
+        <App package="com.xm.cn.qmddz.mi"/>
+        <App package="com.vng.g6.a.zombie"/>
+        <App package="com.tencent.shihun.android"/>
+        <App package="com.block.puzzle.game.hippo.uc"/>
+        <App package="com.mailin.ddzz.mi"/>
+        <App package="com.nd.he.mi"/>
+        <App package="com.imangi.templerun.xf"/>
+        <App package="com.pixonic.wwr"/>
+        <App package="com.netease.moba.mi"/>
+        <App package="com.wooduan.ssjj.mi"/>
+        <App package="air.com.tencent.qqfarmios"/>
+        <App package="com.example.gcloudu3ddemo.mi"/>
+        <App package="com.ozo.good.ddz"/>
+        <App package="com.i3game.ddzdj.mi"/>
+        <App package="com.game5mobile.popular"/>
+        <App package="com.mobirix.fishinghook"/>
+        <App package="com.tencent.tmgp.NBA"/>
+        <App package="com.og.danjiddz.mi"/>
+        <App package="com.tencent.hyrzol"/>
+        <App package="com.mgc.stickman.rope.hero.dbzq.m"/>
+        <App package="com.tencent.pocket"/>
+        <App package="com.og.danjiddz"/>
+        <App package="com.joym.xiongdakuaipao"/>
+        <App package="com.game5mobile.lineandwater.mt"/>
+        <App package="com.outfit7.talkingtomcandyrun.mi"/>
+        <App package="com.h5gamecenter.h2mgc"/>
+        <App package="com.hgamesart.ropeboy.dbzq.m"/>
+        <App package="br.blockworld.junio.tm"/>
+        <App package="com.fingersoft.hillclimb.noncmcc"/>
+        <App package="com.mygamemf.wlddz.mi"/>
+        <App package="com.xcpsp.atmgdjh0.xc"/>
+        <App package="com.bloop.ballsvslasers.dbzq.m"/>
+        <App package="com.mobilelegends.bp"/>
+        <App package="qiche.jiashi.moni"/>
+        <App package="com.wedobest.xiangqi.mi"/>
+        <App package="com.netease.pes.mi"/>
+        <App package="com.carrot.iceworld"/>
+        <App package="com.playrix.township.chukong.mi"/>
+        <App package="com.igg.android.lordsmobile_cn"/>
+        <App package="cn.ultralisk.gameapp.game23.wali"/>
+        <App package="com.topfreegames.bikeracefreeworld"/>
+        <App package="com.Neurononfire.SupremeDuelist.mt"/>
+        <App package="com.tencent.tmgp.sskgame"/>
+        <App package="com.djddz.km"/>
+        <App package="com.epicgames.portal"/>
+        <App package="com.happyelements.AndroidAnimal.mitalk"/>
+        <App package="com.netease.stzb.mi"/>
+        <App package="com.fingersoft.hcr2.cn.noncmcc.mi"/>
+        <App package="com.zplay.migupopstar.mi"/>
+        <App package="com.tencent.tmgp.wec"/>
+        <App package="com.outfit7.talkingtompool.mi"/>
+        <App package="com.netease.my.mi"/>
+        <App package="com.soulgame.slithersg.mi"/>
+        <App package="com.pvzHD.uuzw"/>
+        <App package="com.yinhan.skzh.mi"/>
+        <App package="com.secondarm.taptapdash"/>
+        <App package="com.zengame.ttddzrb.p365you"/>
+        <App package="com.fgol.xiaomi"/>
+        <App package="com.mewe.wolf"/>
+        <App package="com.lemon.play.doudizhu"/>
+        <App package="com.zengame.djddz.mi"/>
+        <App package="com.ak.mi"/>
+        <App package="com.tuyoo.tudoudizhu.mi"/>
+        <App package="com.binghuo.ok"/>
+        <App package="com.m37.dldl.mi"/>
+        <App package="com.cats.idreamsky.mi"/>
+        <App package="com.tencent.clover"/>
+        <App package="com.pokercity.bydrqp.mi"/>
+        <App package="com.raftsurvival.raft.xc"/>
+        <App package="com.flyfish.supermario"/>
+        <App package="com.outfit7.talkingtomcamp.mi"/>
+        <App package="com.bairimeng.snake.mi"/>
+        <App package="com.tencent.tmgp.tstl"/>
+        <App package="com.disney.WMW.elm"/>
+        <App package="com.mojang.minecraftpe.sd"/>
+        <App package="com.papegames.evol.mi"/>
+        <App package="com.tencent.fifamobile"/>
+        <App package="com.netease.wyclx.mi"/>
+        <App package="com.yifeng.xiaoji.mi"/>
+        <App package="com.ea.game.easportsufc_row"/>
+        <App package="com.playgendary.kickthebuddy.mt"/>
+        <App package="com.peppapig.holiday.dbzq.m"/>
+        <App package="com.outfit7.talkingangelafree"/>
+        <App package="com.tencent.tmgp.carrot3"/>
+        <App package="com.coffeestainstudios.goatsimulator.elm"/>
+        <App package="com.fungames.sniper3d.mi"/>
+        <App package="com.ea.simcitymobile.mi"/>
+        <App package="com.netease.lrs.mi"/>
+        <App package="com.tencent.game.VXDGame"/>
+        <App package="com.tgg.kidscooking.dbzq.m"/>
+        <App package="com.joygame.atm.mi"/>
+        <App package="com.fuyun.longzhu.fish.mi"/>
+        <App package="com.hero.sm.mi"/>
+        <App package="com.huoshe.mndwdzz.mi"/>
+        <App package="com.popcap.pvz2xm"/>
+        <App package="com.sofunny.Chicken"/>
+        <App package="com.moli.minigame.hole.mi"/>
+        <App package="com.MadOut.BIG"/>
+        <App package="com.tencent.Qfarm"/>
+        <App package="com.mf.monsterblast.mi"/>
+        <App package="com.tencent.karaoke"/>
+        <App package="com.phonetest.stresstest"/>
+    </Category>
+
+    <Category name="allow_playback_be_captured">
+        <App package="com.netflix.mediaclient"/>
+        <App package="com.hulu.plus"/>
+        <App package="com.amazon.avod.thirdpartyclient"/>
+        <App package="com.tubitv"/>
+        <App package="com.hbo.hbonow"/>
+        <App package="com.gotv.crackle.handset"/>
+        <App package="tv.twitch.android.app"/>
+        <App package="com.disney.disneyplus"/>
+        <App package="com.imdb.mobile"/>
+        <App package="com.cbs.app"/>
+        <App package="com.microsoft.xboxone.smartglass"/>
+        <App package="com.cw.fullepisodes.android"/>
+        <App package="com.TWCableTV"/>
+        <App package="com.fox.now"/>
+        <App package="com.nbcuni.nbc"/>
+        <App package="com.disney.datg.videoplatforms.android.abc"/>
+        <App package="com.disney.datg.videoplatforms.android.watchdc"/>
+        <App package="com.peacocktv.peacockandroid"/>
+        <App package="com.hulu.livingroomplus"/>
+        <App package="com.cbs.ott"/>
+        <App package="com.google.android.youtube"/>
+        <App package="com.mxtech.videoplayer.ad"/>
+        <App package="com.facebook.orca"/>
+        <App package="com.facebook.katana"/>
+        <App package="com.instagram.android"/>
+        <App package="com.snapchat.android"/>
+        <App package="com.whatsapp"/>
+        <App package="com.skype.raider"/>
+        <App package="com.twitter.android"/>
+        <App package="com.zhiliaoapp.musically"/>
+        <App package="kik.android"/>
+        <App package="com.jb.gosms"/>
+        <App package="com.tumblr"/>
+        <App package="com.viber.voip"/>
+        <App package="jp.naver.line.android"/>
+        <App package="com.android.chrome"/>
+        <App package="com.myyearbook.m"/>
+        <App package="com.reddit.frontpage"/>
+        <App package="com.facebook.mlite"/>
+        <App package="com.textmeinc.textme"/>
+        <App package="org.telegram.messenger"/>
+        <App package="com.tencent.mm"/>
+        <App package="com.ss.android.ugc.aweme"/>
+        <App package="com.android.browser"/>
+        <App package="com.tencent.mobileqq"/>
+        <App package="com.miui.video"/>
+        <App package="com.smile.gifmaker"/>
+        <App package="com.ss.android.ugc.aweme.lite"/>
+        <App package="com.kuaishou.nebula"/>
+        <App package="com.tencent.mtt"/>
+        <App package="tv.danmaku.bili"/>
+        <App package="com.sina.weibo"/>
+        <App package="com.UCMobile"/>
+        <App package="com.tencent.qqlive"/>
+        <App package="com.kugou.android"/>
+        <App package="com.netease.cloudmusic"/>
+        <App package="com.tencent.qqmusic"/>
+        <App package="com.qiyi.video"/>
+        <App package="com.miui.player"/>
+        <App package="com.zhihu.android"/>
+        <App package="com.ss.android.article.video"/>
+        <App package="com.xingin.xhs"/>
+        <App package="com.ximalaya.ting.android"/>
+        <App package="com.ss.android.ugc.live"/>
+        <App package="com.youku.phone"/>
+        <App package="com.quark.browser"/>
+        <App package="com.tencent.weishi"/>
+        <App package="com.baidu.tieba"/>
+        <App package="com.duowan.kiwi"/>
+        <App package="com.baidu.haokan"/>
+        <App package="air.tv.douyu.android"/>
+        <App package="com.baidu.searchbox.lite"/>
+        <App package="com.xiaomi.vipaccount"/>
+        <App package="com.tencent.gamehelper.smoba"/>
+        <App package="cn.soulapp.android"/>
+        <App package="cn.kuwo.player"/>
+        <App package="com.hunantv.imgo.activity"/>
+        <App package="com.immomo.momo"/>
+        <App package="com.tencent.qt.qtl"/>
+        <App package="cn.xiaochuankeji.tieba"/>
+        <App package="com.sup.android.superb"/>
+        <App package="com.le123.ysdq"/>
+        <App package="com.p1.mobile.putong"/>
+        <App package="com.babycloud.hanju"/>
+        <App package="com.mihoyo.hyperion"/>
+        <App package="com.cctv.yangshipin.app.androidp"/>
+        <App package="com.douban.frodo"/>
+        <App package="com.yuncheapp.android.pearl"/>
+        <App package="com.zhongduomei.rrmj.society"/>
+        <App package="cmccwm.mobilemusic"/>
+        <App package="com.cmcc.cmvideo"/>
+        <App package="cn.cntv"/>
+        <App package="tv.pps.mobile"/>
+        <App package="com.ume.browser.hs"/>
+        <App package="mark.via"/>
+        <App package="com.kuaiyin.player"/>
+        <App package="com.duowan.mobile"/>
+        <App package="com.ss.android.ugc.livelite"/>
+        <App package="fm.qingting.qtradio"/>
+        <App package="com.qiyi.video.lite"/>
+        <App package="com.qihoo.browser"/>
+        <App package="com.sogou.activity.src"/>
+        <App package="org.mozilla.firefox"/>
+        <App package="com.all.video"/>
+        <App package="com.ucmobile.lite"/>
+        <App package="sogou.mobile.explorer"/>
+        <App package="com.microsoft.emmx"/>
+        <App package="com.xfplay.play"/>
+        <App package="com.tencent.qgame"/>
+        <App package="tv.acfundanmaku.video"/>
+        <App package="com.wondertek.miguaikan"/>
+        <App package="com.qihoo.contents"/>
+        <App package="com.baidu.video"/>
+        <App package="com.jovetech.CloudSee.temp"/>
+        <App package="cn.vcinema.cinema"/>
+        <App package="com.wali.live"/>
+        <App package="com.tencent.nbagametime"/>
+        <App package="com.sohu.sohuvideo"/>
+        <App package="com.baidu.browser.apps"/>
+        <App package="tv.yixia.bobo"/>
+        <App package="com.huajiao"/>
+        <App package="com.tencent.tv.qie"/>
+        <App package="com.kugou.fanxing"/>
+        <App package="com.baidu.searchcraft"/>
+        <App package="com.kwai.thanos"/>
+        <App package="com.tencent.videolite.android"/>
+        <App package="com.tencent.now"/>
+        <App package="com.iyuba.ted"/>
+        <App package="com.tencent.tmgp.pubgmhd"/>
+        <App package="com.tencent.tmgp.sgame"/>
+    </Category>
+
+    <Category name="adjust_framecount_short_video">
+        <App package="com.ss.android.ugc.aweme"/>
+    </Category>
+
+    <Category name="short_video">
+        <App package="com.ss.android.ugc.aweme"/>
+    </Category>
+
+    <Category name="adjust_framecount_latency">
+        <App package="com.android.cts.verifier"/>
+        <App package="org.chromium.latency.walt"/>
+        <App package="org.kamrik.latency.walt"/>
+        <App package="com.superpowered.superpoweredlatency"/>
+        <App package="com.phonetest.stresstest"/>
+    </Category>
+
+    <Category name="adjust_framecount_fast">
+        <App package="com.android.camera"/>
+    </Category>
+
+    <Category name="bt_sample_rate_adaptive_high_quality">
+        <App package="com.tencent.qqmusic"/>
+    </Category>
+
+    <Category name="adjust_framecount_a2dp">
+        <App package="com.tencent.tmgp.pubgmhd"/>
+    </Category>
+
+    <Category name="adjust_framecount_music_game">
+        <App package="moe.low.arc"/>
+    </Category>
+
+    <Category name="deep_buffer_bypass">
+        <App package="/product/app/cit/cit.apk"/>
+        <App package="/product/app/MiuiCit/MiuiCit.apk"/>
+        <App package="com.tencent.mobileqq"/>
+        <App package="com.smile.gifmaker"/>
+        <App package="/system/app/Mmi/Mmi.apk"/>
+        <App package="/product/app/AutoTest/AutoTest.apk"/>
+        <App package="/storage/emulated/0/DCIM/Camera"/>
+    </Category>
+
+    <Category name="ull_forbid">
+        <App package="com.youku.phone"/>
+    </Category>
+
+    <Category name="ull_unique">
+        <App package="com.PigeonGames.Phigros"/>
+        <App package="moe.low.arc"/>
+    </Category>
+
+    <Category name="ull_unique_xring">
+        <App package="com.PigeonGames.Phigros"/>
+        <App package="com.miphone.audiotestteam.multimediatest"/>
+        <App package="moe.low.arc"/>
+    </Category>
+
+    <Category name="ull_app">
+        <App package="com.wedobest.szhrd.mi"/>
+        <App package="io.iftech.android.box"/>
+        <App package="com.android.cts.verifier"/>
+        <App package="org.chromium.latency.walt"/>
+        <App package="org.kamrik.latency.walt"/>
+        <App package="com.superpowered.superpoweredlatency"/>
+        <App package="android.nativemedia.aaudio"/>
+        <App package="com.phonetest.stresstest"/>
+        <App package="com.example.oboetest"/>
+        <App package="com.miphone.audiotestteam.multimediatest"/>
+    </Category>
+
+    <Category name="cinema_app_list">
+        <App package="com.miui.videoplayer"/>
+        <App package="com.netflix.mediaclient"/>
+        <App package="com.netflix.mediaclient.debug"/>
+        <App package="com.google.android.youtube"/>
+        <App package="com.amazon.avod.thirdpartyclient"/>
+        <App package="com.qiyi.video"/>
+        <App package="com.miui.video"/>
+        <App package="com.tencent.qqlive"/>
+        <App package="com.youku.phone"/>
+        <App package="tv.danmaku.bili"/>
+        <App package="tv.danmaku.bilibilihd"/>
+    </Category>
+
+    <Category name="low_power_game">
+        <App package="com.tencent.tmgp.sgame"/>
+        <App package="com.tencent.tmgp.speedmobile"/>
+    </Category>
+
+    <Category name="stt_recog_input">
+        <App package="com.iflytek.inputmethod.miui"/>
+        <App package="com.iflytek.inputmethod"/>
+        <App package="com.sohu.inputmethod.sogou.xiaomi"/>
+        <App package="com.sohu.inputmethod.sogou"/>
+    </Category>
+
+    <Category name="ull_record_forbid">
+        <App package="com.ss.android.ugc.aweme"/>
+        <App package="com.ss.android.ugc.live"/>
+        <App package="com.ss.android.ugc.aweme.lite"/>
+        <App package="com.smile.gifmaker"/>
+        <App package="com.kuaishou.nebula"/>
+        <App package="com.zhiliaoapp.musically"/>
+        <App package="com.zhiliaoapp.musically.go"/>
+        <App package="com.android.camera"/>
+    </Category>
+
+    <Category name="fade_app">
+        <App package="com.miui.video"/>
+        <App package="com.miui.mediaviewer"/>
+        <App package="com.miui.videoplayer"/>
+        <App package="com.smile.gifmaker"/>
+        <App package="com.youku.phone"/>
+        <App package="com.qiyi.video"/>
+        <App package="com.ss.android.ugc.aweme"/>
+        <App package="com.ss.android.ugc.aweme.lite"/>
+        <App package="com.phoenix.read"/>
+        <App package="com.ss.android.ugc.live"/>
+        <App package="com.ss.android.article.video"/>
+        <App package="com.yixia.videoeditor"/>
+        <App package="com.tencent.qqlive"/>
+        <App package="tv.danmaku.bili"/>
+        <App package="com.kuaishou.nebula"/>
+        <App package="com.baidu.haokan"/>
+        <App package="org.videolan.vlc"/>
+        <App package="com.hunantv.imgo.activity"/>
+        <App package="com.storm.smart"/>
+        <App package="com.ss.android.ugc.trill"/>
+        <App package="com.google.process.gapps"/>
+        <App package="com.amazon.avod.thirdpartyclient"/>
+        <App package="com.tubitv"/>
+        <App package="com.justwatch.justwatch"/>
+        <App package="com.mxtech.videoplayer.ad"/>
+        <App package="com.mxtech.ffmpeg.v7_neon"/>
+        <App package="com.google.android.videos"/>
+        <App package="com.google.android.youtube"/>
+        <App package="com.playit.videoplayer"/>
+        <App package="com.vidmix.app"/>
+        <App package="com.miui.player"/>
+        <App package="com.tencent.qqmusiclite"/>
+        <App package="com.tencent.qqmusic"/>
+        <App package="cn.kuwo.player"/>
+        <App package="cn.kuwo.kwmusichd"/>
+        <App package="com.kugou.android"/>
+        <App package="com.tencent.karaoke"/>
+        <App package="cmccwm.mobilemusic"/>
+        <App package="com.kugou.android.ktvapp"/>
+        <App package="cn.banshenggua.aichang"/>
+        <App package="com.netease.cloudmusic"/>
+        <App package="com.xingin.xhs"/>
+        <App package="com.ss.android.article.news"/>
+        <App package="com.sohu.newsclient"/>
+        <App package="com.xiaomi.mibrain.speech"/>
+        <App package="com.miui.misound"/>
+        <App package="com.ximalaya.ting.android"/>
+        <App package="com.sina.weibo"/>
+        <App package="com.android.soundrecorder"/>
+        <App package="com.tencent.mobileqq"/>
+        <App package="com.changba"/>
+        <App package="com.miui.mediaeditor"/>
+        <App package="com.mi.earphone"/>
+        <App package="com.kugou.android.lite"/>
+        <App package="com.miui.fm"/>
+        <App package="io.dushu.fandengreader"/>
+        <App package="com.sup.android.superb"/>
+        <App package="com.android.camera"/>
+        <App package="com.spotify.music"/>
+        <App package="com.autonavi.minimap"/>
+        <App package="bubei.tingshu"/>
+        <App package="com.xunmeng.pinduoduo"/>
+        <App package="com.lemon.lv"/>
+        <App package="com.achievo.vipshop"/>
+        <App package="com.dragon.read"/>
+        <App package="com.larus.nova"/>
+        <App package="com.tencent.mm"/>
+        <App package="com.microsoft.teams"/>
+        <App package="com.kylin.read"/>
+        <App package="com.miui.voiceassist"/>
+        <App package="com.luna.music"/>
+        <App package="com.kwai.video"/>
+        <App package="com.tencent.wesing"/>
+    </Category>
+
+    <Category name="disable_fade_app">
+        <App package="com.miui.cit"/>
+        <App package="com.xiaomi.factory.mmi"/>
+        <App package="com.factory.mmigroup"/>
+        <App package="com.longcheertel.cit"/>
+        <App package="com.longcheertel.AutoTest"/>
+        <App package="com.android.settings"/>
+    </Category>
+
+    <Category name="video_app">
+        <App package="com.miui.video"/>
+        <App package="com.miui.videoplayer"/>
+        <App package="com.smile.gifmaker"/>
+        <App package="com.youku.phone"/>
+        <App package="com.qiyi.video"/>
+        <App package="com.ss.android.ugc.aweme"/>
+        <App package="com.ss.android.ugc.live"/>
+        <App package="com.ss.android.article.video"/>
+        <App package="com.yixia.videoeditor"/>
+        <App package="com.tencent.qqlive"/>
+        <App package="tv.danmaku.bili"/>
+        <App package="com.kuaishou.nebula"/>
+        <App package="com.baidu.haokan"/>
+        <App package="org.videolan.vlc"/>
+        <App package="com.hunantv.imgo.activity"/>
+        <App package="com.storm.smart"/>
+        <App package="com.ss.android.ugc.trill"/>
+        <App package="com.google.process.gapps"/>
+        <App package="com.amazon.avod.thirdpartyclient"/>
+        <App package="com.tubitv"/>
+        <App package="com.justwatch.justwatch"/>
+        <App package="com.mxtech.videoplayer.ad"/>
+        <App package="com.mxtech.ffmpeg.v7_neon"/>
+        <App package="com.google.android.videos"/>
+        <App package="com.google.android.youtube"/>
+        <App package="com.playit.videoplayer"/>
+        <App package="com.vidmix.app"/>
+    </Category>
+
+    <Category name="video_player">
+        <App package="com.ss.android.ugc.aweme"/>
+        <App package="com.ss.android.ugc.live"/>
+        <App package="com.ss.android.ugc.aweme.lite"/>
+        <App package="com.smile.gifmaker"/>
+        <App package="com.kuaishou.nebula"/>
+        <App package="com.baidu.haokan"/>
+        <App package="com.zhiliaoapp.musically"/>
+        <App package="com.zhiliaoapp.musically.go"/>
+        <App package="com.instagram.android"/>
+        <App package="video.like"/>
+    </Category>
+
+    <Category name="opensl_game">
+        <App package="com.tencent.tmgp.speedmobile"/>
+        <App package="com.tencent.tmgp.sgame"/>
+        <App package="com.tencent.lolm"/>
+        <App package="com.tencent.tmgp.pubgmhd"/>
+        <App package="com.tencent.tmgp.cf"/>
+        <App package="com.tencent.tmgp.cod"/>
+        <App package="com.innersloth.spacemafia.mt"/>
+        <App package="com.tencent.ig"/>
+        <App package="com.netease.party.mi"/>
+        <App package="com.tencent.jkchess"/>
+        <App package="com.tencent.toaa"/>
+        <App package="com.hottagames.hotta"/>
+        <App package="com.pwrd.hotta.laohu"/>
+        <App package="com.hottagames.hotta.mi"/>
+        <App package="com.tencent.tmgp.gnyx"/>
+        <App package="com.mobile.legends"/>
+        <App package="com.netease.dfjs.mi"/>
+        <App package="com.netease.dwrg.mi"/>
+        <App package="com.netease.aceracer.mi"/>
+        <App package="com.tencent.tmgp.dnf"/>
+        <App package="com.tencent.tmgp.codev"/>
+        <App package="com.mobile.legends.usa"/>
+        <App package="com.netease.party"/>
+    </Category>
+
+    <Category name="game_voip_record">
+        <App package="com.tencent.tmgp.pubgmhd"/>
+        <App package="com.tencent.tmgp.pubgm"/>
+        <App package="com.tencent.tmgp.sgame"/>
+        <App package="com.tencent.ig"/>
+        <App package="com.activision.callofduty.shooter"/>
+        <App package="com.pubg.imobile"/>
+        <App package="com.garena.game.kgtw"/>
+        <App package="com.levelinfinite.sgameGlobal.midaspay"/>
+        <App package="com.tencent.mf.uam"/>
+        <App package="com.tencent.tmgp.dfm"/>
+        <App package="com.tencent.tmgp.cod"/>
+        <App package="com.tencent.tmgp.djsy"/>
+        <App package="com.garena.game.fctw"/>
+        <App package="com.tencent.tmgp.codev"/>
+    </Category>
+
+    <Category name="aon_video_music">
+        <App package="com.miui.video"/>
+        <App package="com.miui.mediaviewer"/>
+        <App package="com.miui.videoplayer"/>
+        <App package="com.youku.phone"/>
+        <App package="com.qiyi.video"/>
+        <App package="com.qiyi.video.pad"/>
+        <App package="com.qiyi.video.lite"/>
+        <App package="com.ss.android.ugc.aweme"/>
+        <App package="com.ss.android.ugc.aweme.lite"/>
+        <App package="com.ss.android.ugc.aweme.mobile"/>
+        <App package="com.ss.android.ugc.live"/>
+        <App package="com.ss.android.yumme.video"/>
+        <App package="com.ss.android.article.video"/>
+        <App package="com.tencent.qqlive"/>
+        <App package="tv.danmaku.bili"/>
+        <App package="tv.danmaku.bilibilihd"/>
+        <App package="com.bilibili.app.in"/>
+        <App package="com.kuaishou.nebula"/>
+        <App package="com.baidu.haokan"/>
+        <App package="com.hunantv.imgo.activity"/>
+        <App package="com.imgo.pad"/>
+        <App package="com.ss.android.ugc.trill"/>
+        <App package="com.miui.player"/>
+        <App package="com.tencent.qqmusiclite"/>
+        <App package="com.tencent.qqmusic"/>
+        <App package="com.tencent.qqmusicpad"/>
+        <App package="cn.kuwo.player"/>
+        <App package="cn.kuwo.kwmusichd"/>
+        <App package="com.kugou.android"/>
+        <App package="com.netease.cloudmusic"/>
+        <App package="com.xingin.xhs"/>
+        <App package="com.kugou.android.lite"/>
+        <App package="com.smile.gifmaker"/>
+        <App package="com.phoenix.read"/>
+        <App package="com.luna.music"/>
+        <App package="com.babycloud.hanju"/>
+        <App package="com.cmcc.cmvideo"/>
+        <App package="com.cctv.yangshipin.app.androidp"/>
+        <App package="com.example.pptv"/>
+        <App package="com.xs.fm.lite"/>
+        <App package="com.xyhj.hanju"/>
+        <App package="com.sohu.sohuvideo"/>
+        <App package="com.kwai.hisense"/>
+        <App package="com.sup.android.superb"/>
+        <App package="com.dz.hmjc"/>
+        <App package="com.tencent.karaoke"/>
+        <App package="cn.wenyu.bodian"/>
+        <App package="com.ybyx.app.euun"/>
+        <App package="com.le123.ysdq"/>
+        <App package="com.example.gyf.eaiaiz"/>
+        <App package="com.kto.gysg"/>
+        <App package="com.kwai.theater"/>
+        <App package="com.losa.daka"/>
+        <App package="com.tvbc.maiduidui"/>
+        <App package="com.uponhere.android.miuun"/>
+        <App package="com.zhiliaoapp.musically"/>
+        <App package="com.google.android.youtube"/>
+        <App package="com.spotify.music"/>
+        <App package="com.google.android.apps.youtube.music"/>
+        <App package="video.like"/>
+        <App package="com.darmiu.folasia"/>
+        <App package="com.bstar.intl"/>
+        <App package="com.iqiyi.i18n"/>
+        <App package="com.tencent.qqlivei18n"/>
+        <App package="com.shazam.android"/>
+        <App package="com.amazon.mp3"/>
+    </Category>
+
+    <Category name="music_light">
+        <App package="com.tencent.qqmusic"/>
+        <App package="com.netease.cloudmusic"/>
+        <App package="com.kugou.android"/>
+        <App package="cn.kuwo.player"/>
+        <App package="com.miui.player"/>
+        <App package="com.luna.music"/>
+        <App package="com.xs.fm.lite"/>
+        <App package="com.kugou.android.lite"/>
+        <App package="cn.wenyu.bodian"/>
+        <App package="com.spotify.music"/>
+        <App package="com.google.android.apps.youtube.music"/>
+        <App package="ru.yandex.music"/>
+        <App package="com.shazam.android"/>
+        <App package="com.jio.media.jiobeats"/>
+        <App package="com.zing.mp3"/>
+        <App package="com.audiomack"/>
+        <App package="com.google.android.music"/>
+        <App package="com.amazon.mp3"/>
+        <App package="deezer.android.app"/>
+    </Category>
+
+    <Category name="meeting_reduce_load">
+        <App package="com.tencent.wemeet.app"/>
+        <App package="com.alibaba.android.rimet"/>
+        <App package="com.tencent.wework"/>
+        <App package="com.ss.android.lark"/>
+    </Category>
+
+    <Category name="game_audio_enhance">
+        <App package="com.tencent.tmgp.cf"/>
+        <App package="com.tencent.toaa"/>
+        <App package="com.tencent.tmgp.cod"/>
+        <App package="com.netease.l22.mi"/>
+        <App package="com.tencent.nfsonline"/>
+        <App package="com.tencent.tmgp.sgame"/>
+        <App package="com.tencent.tmgp.pubgmhd"/>
+        <App package="cn.jj"/>
+        <App package="com.tencent.tmgp.pubgm"/>
+        <App package="com.netease.mrzh.mi"/>
+        <App package="com.firsttouchgames.dls3"/>
+        <App package="com.tencent.game.rhythmmaster"/>
+        <App package="com.tencent.mf.uam"/>
+        <App package="com.netease.aceracer.mi"/>
+        <App package="com.netease.dwrg.mi"/>
+        <App package="com.netease.hyxd.mi"/>
+        <App package="com.tencent.lolm"/>
+        <App package="com.miHoYo.ys.mi"/>
+        <App package="com.zqpgzs.kzysqh.mi"/>
+        <App package="com.netease.sky.mi"/>
+        <App package="com.miHoYo.bh3.mi"/>
+        <App package="com.sssgame.ch.mi"/>
+        <App package="om.aligames.kuang.kybc.mi"/>
+        <App package="com.crisisfire.android.mi"/>
+        <App package="com.netease.yhtj.mi"/>
+        <App package="com.netease.cfxf.mi"/>
+        <App package="com.yingxiong.hero.mi"/>
+        <App package="com.tencent.tmgp.gnyx"/>
+        <App package="com.yy.hiyo"/>
+        <App package="com.tencent.tmgp.dfm"/>
+        <App package="com.happyelements.AndroidAnimal"/>
+        <App package="com.kiloo.subwaysurf"/>
+        <App package="com.qqgame.hlddz"/>
+        <App package="com.minitech.miniworld.TMobile.mi"/>
+        <App package="com.outfit7.mytalkingangelafree"/>
+        <App package="com.outfit7.mytalkingtomfree"/>
+        <App package="com.netease.mc.mi"/>
+        <App package="com.outfit7.talkingtomgoldrun.mi"/>
+        <App package="com.imangi.templerun2"/>
+        <App package="com.qqgame.happymj"/>
+    </Category>
+
+    <Category name="game_audio_enhance_disable">
+        <App package="com.tencent.tmgp.speedmobile"/>
+        <App package="com.tencent.ig"/>
+        <App package="com.pwrd.tzyxmznew.mi"/>
+        <App package="com.funplus.gog.cn"/>
+        <App package="com.seaofconquest.gpru"/>
+        <App package="com.sgra.dragon"/>
+        <App package="com.echo.lsf.mi"/>
+        <App package="com.hermes.p6game.mi"/>
+        <App package="com.indra.ksuwar.mi"/>
+        <App package="com.hermes.j1game.mi"/>
+        <App package="com.netease.dfjs.mi"/>
+        <App package="com.funplus.mc"/>
+        <App package="com.kurogame.mingchao"/>
+        <App package="com.hypergryph.exastris"/>
+    </Category>
+
+    <Category name="record_allow_capture">
+        <App package="com.miui.vpnsdkmanager"/>
+        <App package="com.miui.securityadd"/>
+        <App package="com.miui.accessibility"/>
+        <App package="com.miui.securitycenter"/>
+        <App package="com.xiaomi.aiasst.vision"/>
+    </Category>
+
+    <Category name="wechat_voip_unsilence">
+        <App package="com.tencent.mm"/>
+    </Category>
+
+    <Category name="voip_ringback">
+        <App package="com.tencent.mm"/>
+        <App package="com.tencent.mobileqq"/>
+    </Category>
+
+    <!-- value format: inputSource|sampleRate|format|channelMask -->
+    <Category name="asr_input_override">
+        <App package="com.iflytek.inputmethod" value="1|16000|1|16"/>
+        <App package="com.iflytek.inputmethod.miui" value="1|16000|1|16"/>
+        <App package="com.baidu.input" value="1|16000|1|16"/>
+        <App package="com.baidu.input_mi" value="1|16000|1|16"/>
+        <App package="com.autonavi.minimap" value="1|16000|1|16"/>
+    </Category>
+
+    <Category name="UNSUPPORT_HDR">
+        <App package="com.miui.voiceassist"/>
+        <App package="com.android.incallui"/>
+        <App package="android.camera.cts"/>
+    </Category>
+
+    <Category name="repeat_start_whitelist">
+        <App package="com.netease.cloudmusic"/>
+        <App package="com.tencent.qqmusic"/>
+        <App package="com.miui.player"/>
+        <App package="com.kugou.android"/>
+    </Category>
+
+    <Category name="repeat_start_control">
+        <App package="com.gbcom.gwifi"/>
+        <App package="com.sqcat.phoneclean"/>
+        <App package="com.otb.local"/>
+        <App package="com.gbcom.gwifi.school"/>
+        <App package="com.hnnx.trade.android"/>
+        <App package="com.hkx.youandme"/>
+        <App package="com.imdada.portalmobile"/>
+        <App package="com.blizzard.diablo.immortal"/>
+    </Category>
+
+    <Category name="compress_offload_blacklist">
+        <App package="com.sankuai.meituan"/>
+        <App package="com.miui.player"/>
+    </Category>
+
+    <Category name="a2dp_latency_shrink_block">
+        <App package="com.miui.gallery"/>
+    </Category>
+
+</AudioAppRegistry>

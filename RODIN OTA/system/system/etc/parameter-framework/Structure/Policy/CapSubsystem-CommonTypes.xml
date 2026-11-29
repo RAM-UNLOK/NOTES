@@ -21,23 +21,25 @@
             <BitParameter Name="telephony_tx" Size="1" Pos="16"/>
             <BitParameter Name="line" Size="1" Pos="17"/>
             <BitParameter Name="hdmi_arc" Size="1" Pos="18"/>
-            <BitParameter Name="spdif" Size="1" Pos="19"/>
-            <BitParameter Name="fm" Size="1" Pos="20"/>
-            <BitParameter Name="aux_line" Size="1" Pos="21"/>
-            <BitParameter Name="speaker_safe" Size="1" Pos="22"/>
-            <BitParameter Name="ip" Size="1" Pos="23"/>
-            <BitParameter Name="bus" Size="1" Pos="24"/>
-            <BitParameter Name="proxy" Size="1" Pos="25"/>
-            <BitParameter Name="usb_headset" Size="1" Pos="26"/>
-            <BitParameter Name="hearing_aid" Size="1" Pos="27"/>
-            <BitParameter Name="echo_canceller" Size="1" Pos="28"/>
-            <BitParameter Name="ble_headset" Size="1" Pos="29"/>
-            <BitParameter Name="stub" Size="1" Pos="30"/>
-            <BitParameter Name="hdmi_earc" Size="1" Pos="32"/>
-            <BitParameter Name="multichannel_group" Size="1" Pos="33"/>
-            <BitParameter Name="ble_speaker" Size="1" Pos="34"/>
-            <BitParameter Name="ble_broadcast" Size="1" Pos="35"/>
+            <BitParameter Name="hdmi_earc" Size="1" Pos="19"/>
+            <BitParameter Name="spdif" Size="1" Pos="20"/>
+            <BitParameter Name="fm" Size="1" Pos="21"/>
+            <BitParameter Name="aux_line" Size="1" Pos="22"/>
+            <BitParameter Name="speaker_safe" Size="1" Pos="23"/>
+            <BitParameter Name="ip" Size="1" Pos="24"/>
+            <BitParameter Name="multichannel_group" Size="1" Pos="25"/>
+            <BitParameter Name="bus" Size="1" Pos="26"/>
+            <BitParameter Name="proxy" Size="1" Pos="27"/>
+            <BitParameter Name="usb_headset" Size="1" Pos="28"/>
+            <BitParameter Name="hearing_aid" Size="1" Pos="29"/>
+            <BitParameter Name="echo_canceller" Size="1" Pos="30"/>
+            <BitParameter Name="ble_headset" Size="1" Pos="31"/>
+            <BitParameter Name="ble_speaker" Size="1" Pos="32"/>
+            <BitParameter Name="ble_broadcast" Size="1" Pos="33"/>
+            <BitParameter Name="ble_hearing_aid" Size="1" Pos="34"/>
+            <BitParameter Name="ble_central" Size="1" Pos="35"/>
             <BitParameter Name="multiroute" Size="1" Pos="36"/>
+            <BitParameter Name="stub" Size="1" Pos="37"/>
         </BitParameterBlock>
     </ComponentType>
     <ComponentType Name="InputDevicesMask" Description="64bit representation of devices">
@@ -68,7 +70,10 @@
             <BitParameter Name="hdmi_earc" Size="1" Pos="23"/>
             <BitParameter Name="echo_reference" Size="1" Pos="24"/>
             <BitParameter Name="ble_headset" Size="1" Pos="25"/>
-            <BitParameter Name="stub" Size="1" Pos="30"/>
+            <BitParameter Name="ble_hearing_aid" Size="1" Pos="26"/>
+            <BitParameter Name="ble_central" Size="1" Pos="27"/>
+            <BitParameter Name="ble_central_broadcast" Size="1" Pos="28"/>
+            <BitParameter Name="stub" Size="1" Pos="29"/>
         </BitParameterBlock>
     </ComponentType>
     <ComponentType Name="VolumeProfileType">

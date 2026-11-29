@@ -1,5 +1,50 @@
 # LINT.IfChange
-service update_engine /system/bin/update_engine --logtostderr --logtofile --foreground
+# MIUI MOD: OTA_StabilityEnhance
+# service update_engine /system/bin/update_engine --logtostderr --logtofile --foreground
+#     class late_start
+#     user root
+# # MIUI ADD: Build_DecoupledSprd
+# #    group root system wakelock inet cache media_rw everybody audio
+# ifdef(`XIAOMI_PLATFORM_SPRD',
+#     `undivert(`update_engine.xiaomi.rc-sprd')',
+#     `undivert(`update_engine.xiaomi.rc-default')')dnl
+# # END Build_DecoupledSprd
+#     task_profiles OtaProfiles
+#     disabled
+#
+# on property:ro.boot.slot_suffix=*
+#     enable update_engine
+
+# ========== 懒加载模式服务(新方案) ==========
+# 按需启动,由 waitForService 触发 lazy service 机制拉起
+service update_engine_lazy /system/bin/update_engine --logtostderr --logtofile --foreground
+    class late_start
+    interface aidl android.os.UpdateEngineService
+    interface aidl android.os.UpdateEngineStableService
+    user root
+# MIUI ADD: Build_DecoupledSprd
+#    group root system wakelock inet cache media_rw everybody audio
+# Xiaomi update_engine.rc for not SPRD platform
+
+# MIUI MOD: Build_DecoupledSprd
+    group root system wakelock inet cache media_rw
+# END Build_DecoupledSprd
+# END Build_DecoupledSprd
+    task_profiles OtaProfiles
+    disabled
+    oneshot
+
+# 开机自动触发 merge: 通过 update_engine_client 拉起 lazy service 并发送 merge 命令
+service ue_merge_trigger /system/bin/update_engine_client --start_ue_once --merge --follow
+    class late_start
+    user root
+    group system shell
+    disabled
+    oneshot
+
+# ========== 常驻模式服务(云控禁用时使用) ==========
+# 与原始 update_engine.rc 保持完全一致,保证回滚后行为不变
+service update_engine_resident /system/bin/update_engine --logtostderr --logtofile --foreground
     class late_start
     user root
 # MIUI ADD: Build_DecoupledSprd
@@ -13,6 +58,16 @@ service update_engine /system/bin/update_engine --logtostderr --logtofile --fore
     task_profiles OtaProfiles
     disabled
 
+# ========== 云控策略 ==========
+# 默认懒加载;云控禁用(persist.sys.update_engine.mem_opt_disable=1)时覆盖为常驻
 on property:ro.boot.slot_suffix=*
-    enable update_engine
+    enable ue_merge_trigger
+    start  ue_merge_trigger
+
+on property:ro.boot.slot_suffix=* && property:persist.sys.update_engine.mem_opt_disable=1
+    stop   ue_merge_trigger
+    stop   update_engine_lazy
+    enable update_engine_resident
+    start  update_engine_resident
+# END OTA_StabilityEnhance
 # LINT.ThenChange(update_engine_nostats.rc)

@@ -3,13 +3,15 @@
   "titleResId": "wallpaper_softlight_title",
   "subtitle": "George Stoyanov",
   "cardType": 1,
-  "count": 7,
-  "slideCount": 7,
+  "count": 8,
+  "slideCount": 8,
   "randomOrder": false,
   "wallpapers": [
     {
       "thumbPath": "./SoftLight01.png",
       "originPath": "./SoftLight01.png",
+      "maskPath": "./SoftLight01_MASK.png",
+      "mattingMode": 2,
       "type": "wallpaper"
     },
     {
@@ -20,11 +22,15 @@
     {
       "thumbPath": "./SoftLight03.png",
       "originPath": "./SoftLight03.png",
+      "maskPath": "./SoftLight03_MASK.png",
+      "mattingMode": 2,
       "type": "wallpaper"
     },
     {
       "thumbPath": "./SoftLight04.png",
       "originPath": "./SoftLight04.png",
+      "maskPath": "./SoftLight04_MASK.png",
+      "mattingMode": 2,
       "type": "wallpaper"
     },
     {
@@ -40,6 +46,15 @@
     {
       "thumbPath": "./SoftLight07.png",
       "originPath": "./SoftLight07.png",
+      "maskPath": "./SoftLight07_MASK.png",
+      "mattingMode": 2,
+      "type": "wallpaper"
+    },
+    {
+      "thumbPath": "./SoftLight08.png",
+      "originPath": "./SoftLight08.png",
+      "maskPath": "./SoftLight08_MASK.png",
+      "mattingMode": 2,
       "type": "wallpaper"
     }
   ]

@@ -600,6 +600,61 @@
           "forceDark": true,
           "usage": 103,
           "backgroundUsage": 103
+        },
+        {
+          "viewName": "com.sina.weibo.feed.hotchannel.tablayout.HotTopLayout",
+          "forceDark": true,
+          "usage": 103,
+          "backgroundUsage": 103
+        },
+        {
+          "viewName": "com.sina.weibo.feed.view.MBlogSubLayoutV2",
+          "id": "subLayout",
+          "forceDark": true,
+          "usage": 103,
+          "backgroundUsage": 103,
+          "conditions": [
+            {
+              "parent": 0,
+              "viewName": "android.widget.LinearLayout",
+              "index": -1
+            },
+            {
+              "parent": 2,
+              "viewName": "com.sina.weibo.feed.view.MBlogListItemView",
+              "index": -1
+            },
+            {
+              "parent": 3,
+              "viewName": "androidx.recyclerview.widget.RspFrictionableRecyclerView",
+              "index": -1,
+              "id": "view_recycler"
+            }
+          ]
+        },
+        {
+          "viewName": "android.widget.ImageView",
+          "id": "iv_bg_view1",
+          "forceDark": true,
+          "usage": 105,
+          "backgroundUsage": 105,
+          "conditions": [
+            {
+              "parent": 0,
+              "viewName": "android.widget.FrameLayout",
+              "index": -1
+            },
+            {
+              "parent": 3,
+              "viewName": "com.sina.weibo.minev2.core.MineRootView",
+              "index": -1
+            },
+            {
+              "parent": 4,
+              "viewName": "com.sina.weibo.BaseActivity$3",
+              "index": -1
+            }
+          ]
         }
       ]
     },
@@ -825,6 +880,31 @@
               "id": "mhvp_headerCustom"
             }
           ]
+        },
+        {
+          "viewName": "com.sina.weibo.feed.view.MBlogSubLayoutV2",
+          "id": "subLayout",
+          "forceDark": true,
+          "usage": 103,
+          "backgroundUsage": 103,
+          "conditions": [
+            {
+              "parent": 0,
+              "viewName": "android.widget.LinearLayout",
+              "index": -1
+            },
+            {
+              "parent": 2,
+              "viewName": "com.sina.weibo.feed.view.MBlogListItemView",
+              "index": -1
+            },
+            {
+              "parent": 3,
+              "viewName": "com.sina.weibo.feedv2.profile.view.ProfileRecyclewV3",
+              "index": -1,
+              "id": "view_recycler"
+            }
+          ]
         }
       ]
     },
@@ -1009,6 +1089,81 @@
               "id": "view_recycler"
             }
           ]
+        },
+        {
+          "viewName": "com.sina.weibo.feed.hotchannel.tablayout.HotTopLayout",
+          "forceDark": true,
+          "usage": 103,
+          "backgroundUsage": 103,
+          "conditions": [
+            {
+              "parent": 0,
+              "viewName": "com.sina.weibo.feed.hotchannel.tablayout.SlidingTabLayout",
+              "index": -1,
+              "id": "ly_hot_sliding_tab"
+            },
+            {
+              "parent": 1,
+              "viewName": "android.widget.FrameLayout",
+              "index": -1,
+              "id": "nest_app_bar_view"
+            },
+            {
+              "parent": 2,
+              "viewName": "com.google.android.material.appbar.AppBarLayout",
+              "index": -1,
+              "id": "nest_app_bar_layout"
+            }
+          ]
+        },
+        {
+          "viewName": "android.widget.ImageView",
+          "forceDark": true,
+          "usage": 105,
+          "backgroundUsage": 105,
+          "conditions": [
+            {
+              "parent": 0,
+              "viewName": "com.sina.weibo.feed.hotchannel.tablayout.HotSlideTabLayout",
+              "index": -1
+            },
+            {
+              "parent": 1,
+              "viewName": "com.sina.weibo.feed.hotchannel.tablayout.HotTopLayout",
+              "index": -1
+            },
+            {
+              "parent": 2,
+              "viewName": "com.sina.weibo.feed.hotchannel.tablayout.SlidingTabLayout",
+              "index": -1,
+              "id": "ly_hot_sliding_tab"
+            }
+          ]
+        },
+        {
+          "viewName": "com.sina.weibo.feed.view.MBlogSubLayoutV2",
+          "id": "subLayout",
+          "forceDark": true,
+          "usage": 103,
+          "backgroundUsage": 103,
+          "conditions": [
+            {
+              "parent": 0,
+              "viewName": "android.widget.LinearLayout",
+              "index": -1
+            },
+            {
+              "parent": 2,
+              "viewName": "com.sina.weibo.feed.view.MBlogListItemView",
+              "index": -1
+            },
+            {
+              "parent": 3,
+              "viewName": "androidx.recyclerview.widget.RspFrictionableRecyclerView",
+              "index": -1,
+              "id": "view_recycler"
+            }
+          ]
         }
       ]
     },
@@ -1085,6 +1240,82 @@
           "usage": 105,
           "backgroundUsage": 105,
           "id": "parentView"
+        },
+        {
+          "viewName": "com.sina.weibo.card.view.NewSmallPageOriView",
+          "forceDark": true,
+          "usage": 103,
+          "backgroundUsage": 103,
+          "conditions": [
+            {
+              "parent": 0,
+              "viewName": "android.widget.LinearLayout",
+              "index": -1
+            },
+            {
+              "parent": 1,
+              "viewName": "android.widget.FrameLayout",
+              "index": -1,
+              "id": "message_content_container"
+            },
+            {
+              "parent": 2,
+              "viewName": "android.widget.RelativeLayout",
+              "index": -1,
+              "id": "bubble_layout"
+            }
+          ]
+        },
+        {
+          "viewName": "com.sina.weibo.card.view.OpenCardView",
+          "forceDark": true,
+          "usage": 103,
+          "backgroundUsage": 103,
+          "conditions": [
+            {
+              "parent": 0,
+              "viewName": "android.widget.LinearLayout",
+              "index": -1
+            },
+            {
+              "parent": 1,
+              "viewName": "android.widget.FrameLayout",
+              "index": -1,
+              "id": "message_content_container"
+            },
+            {
+              "parent": 2,
+              "viewName": "android.widget.RelativeLayout",
+              "index": -1,
+              "id": "bubble_layout"
+            }
+          ]
+        },
+        {
+          "viewName": "androidx.appcompat.widget.AppCompatImageView",
+          "id": "tv_message_shadow",
+          "forceDark": true,
+          "usage": 105,
+          "backgroundUsage": 105,
+          "conditions": [
+            {
+              "parent": 0,
+              "viewName": "android.widget.RelativeLayout",
+              "index": -1,
+              "id": "content"
+            },
+            {
+              "parent": 1,
+              "viewName": "android.widget.LinearLayout",
+              "index": -1,
+              "id": "parentView"
+            },
+            {
+              "parent": 2,
+              "viewName": "com.sina.weibo.BaseActivity$4",
+              "index": -1
+            }
+          ]
         }
       ]
     },
@@ -1489,6 +1720,32 @@
               "index": -1
             }
           ]
+        },
+        {
+          "viewName": "com.sina.weibo.supergroup.view.SuperGroupPageMenuBarView",
+          "forceDark": true,
+          "usage": 103,
+          "backgroundUsage": 103,
+          "conditions": [
+            {
+              "parent": 0,
+              "viewName": "android.widget.LinearLayout",
+              "index": -1,
+              "id": "footerMenuView"
+            },
+            {
+              "parent": 1,
+              "viewName": "android.widget.FrameLayout",
+              "index": -1,
+              "id": "rootView"
+            },
+            {
+              "parent": 2,
+              "viewName": "android.widget.FrameLayout",
+              "index": -1,
+              "id": "sg_page_content"
+            }
+          ]
         }
       ]
     },
@@ -1522,6 +1779,53 @@
         },
         {
           "viewName": "com.sina.weibo.wboxsdk.nativerender.component.view.image.WBXImageView",
+          "id": "0x292",
+          "forceDark": false,
+          "conditions": [
+            {
+              "parent": 0,
+              "viewName": "com.sina.weibo.wboxsdk.nativerender.component.view.WBXFrameLayout",
+              "index": -1
+            },
+            {
+              "parent": 2,
+              "viewName": "com.sina.weibo.wboxsdk.nativerender.WBXRenderContainer",
+              "index": -1
+            },
+            {
+              "parent": 3,
+              "viewName": "com.sina.weibo.wboxsdk.page.view.WBXCommonPageView",
+              "index": -1
+            }
+          ]
+        },
+        {
+          "viewName": "android.view.View",
+          "id": "gradient_view",
+          "forceDark": true,
+          "usage": 103,
+          "backgroundUsage": 103,
+          "conditions": [
+            {
+              "parent": 0,
+              "viewName": "androidx.constraintlayout.widget.ConstraintLayout",
+              "index": -1
+            },
+            {
+              "parent": 1,
+              "viewName": "com.sina.weibo.searchcore.search.head.SearchUnifyHeaderView",
+              "index": -1
+            },
+            {
+              "parent": 2,
+              "viewName": "android.widget.FrameLayout",
+              "index": -1,
+              "id": "lay_header"
+            }
+          ]
+        },
+        {
+          "viewName": "com.sina.weibo.wboxsdk.nativerender.component.view.image.WBXImageView",
           "forceDark": true,
           "usage": 105,
           "backgroundUsage": 105,
@@ -1532,13 +1836,13 @@
               "index": -1
             },
             {
-              "parent": 1,
-              "viewName": "com.sina.weibo.wboxsdk.nativerender.component.view.WBXFrameLayout",
+              "parent": 4,
+              "viewName": "com.sina.weibo.wboxsdk.nativerender.WBXRenderContainer",
               "index": -1
             },
             {
-              "parent": 2,
-              "viewName": "com.sina.weibo.wboxsdk.nativerender.component.view.WBXFrameLayout",
+              "parent": 5,
+              "viewName": "com.sina.weibo.wboxsdk.page.view.WBXCommonPageView",
               "index": -1
             }
           ]
@@ -1570,6 +1874,167 @@
               "viewName": "androidx.recyclerview.widget.RecyclerView",
               "index": -1,
               "id": "view_recycler"
+            }
+          ]
+        },
+        {
+          "viewName": "com.sina.weibo.flow.componentwbdyna.text.FlowTextView",
+          "forceDark": false,
+          "conditions": [
+            {
+              "parent": 0,
+              "viewName": "com.sina.weibo.componentservice.root.frame.RootFrameLayerView",
+              "index": -1
+            },
+            {
+              "parent": 1,
+              "viewName": "androidx.recyclerview.widget.RecyclerView",
+              "index": -1,
+              "id": "view_recycler"
+            },
+            {
+              "parent": 2,
+              "viewName": "com.sina.weibo.view.PullDownFullScreenView",
+              "index": -1,
+              "id": "flow_stream_pull_down"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "activityName": "com.sina.weibo.flowbusiness.commonpage.FlowCommonPageActivity",
+      "forceDark": true,
+      "forceDarkViewConfigList": [
+        {
+          "viewName": "com.sina.weibo.flow.componentwbdyna.text.FlowTextView",
+          "forceDark": false,
+          "conditions": [
+            {
+              "parent": 0,
+              "viewName": "com.sina.weibo.componentservice.root.relative.RootRelativeLayerView",
+              "index": -1
+            },
+            {
+              "parent": 1,
+              "viewName": "com.sina.weibo.flow.stream.view.HorizontalRecyclerView2",
+              "index": -1
+            },
+            {
+              "parent": 2,
+              "viewName": "com.scwang.smart.refresh.horizontal.SmartRefreshHorizontal2",
+              "index": -1
+            }
+          ]
+        },
+        {
+          "viewName": "com.sina.weibo.flow.componentwbdyna.arrayText.FlowArrayTextView",
+          "forceDark": false,
+          "conditions": [
+            {
+              "parent": 0,
+              "viewName": "com.sina.weibo.componentservice.root.relative.RootRelativeLayerView",
+              "index": -1
+            },
+            {
+              "parent": 1,
+              "viewName": "com.sina.weibo.flow.stream.view.HorizontalRecyclerView2",
+              "index": -1
+            },
+            {
+              "parent": 2,
+              "viewName": "com.scwang.smart.refresh.horizontal.SmartRefreshHorizontal2",
+              "index": -1
+            }
+          ]
+        },
+        {
+          "viewName": "com.sina.weibo.feed.view.MBlogSubLayoutV2",
+          "id": "subLayout",
+          "forceDark": true,
+          "usage": 103,
+          "backgroundUsage": 103,
+          "conditions": [
+            {
+              "parent": 0,
+              "viewName": "android.widget.LinearLayout",
+              "index": -1
+            },
+            {
+              "parent": 2,
+              "viewName": "com.sina.weibo.feed.view.MBlogListItemView",
+              "index": -1
+            },
+            {
+              "parent": 3,
+              "viewName": "androidx.recyclerview.widget.FrictionableRecyclerView",
+              "index": -1,
+              "id": "view_recycler"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "activityName": "com.sina.weibo.feed.detailrefactor.DetailPageActivity",
+      "forceDark": true,
+      "forceDarkViewConfigList": [
+        {
+          "viewName": "com.sina.weibo.extlibui.feed.view.StreamLinearLayout",
+          "id": "src_text_block",
+          "forceDark": true,
+          "usage": 103,
+          "backgroundUsage": 103,
+          "conditions": [
+            {
+              "parent": 0,
+              "viewName": "android.widget.LinearLayout",
+              "index": -1,
+              "id": "weibo_content"
+            },
+            {
+              "parent": 1,
+              "viewName": "android.widget.LinearLayout",
+              "index": -1,
+              "id": "ll_weibo_content"
+            },
+            {
+              "parent": 2,
+              "viewName": "com.sina.weibo.feed.view.DetailWeiboHeaderContentView",
+              "index": -1,
+              "id": "lyHeader"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "activityName": "com.sina.weibo.weiyou.userlist.brand.DMBrandMessageListActivity",
+      "forceDark": true,
+      "forceDarkViewConfigList": [
+        {
+          "viewName": "android.widget.RelativeLayout",
+          "id": "bubble_layout",
+          "forceDark": true,
+          "usage": 103,
+          "backgroundUsage": 103,
+          "conditions": [
+            {
+              "parent": 0,
+              "viewName": "android.widget.LinearLayout",
+              "index": -1,
+              "id": "message_layout"
+            },
+            {
+              "parent": 1,
+              "viewName": "android.widget.RelativeLayout",
+              "index": -1,
+              "id": "item_window"
+            },
+            {
+              "parent": 2,
+              "viewName": "com.sina.weibo.weiyou.chat.view.item.DMRowViewSmallPageFullScreen",
+              "index": -1
             }
           ]
         }

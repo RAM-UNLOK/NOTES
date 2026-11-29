@@ -1,0 +1,29 @@
+<rule key="0x4e00111">
+    <bytecodes>
+        <!-- aput-boolean x0 x1 x2 -->
+        <bytecode hex="0x4e00111" />
+    </bytecodes>
+    <natives>
+        <!-- add32_i tmp x1 #12 -->
+        <native hex="0x11003008" />
+        <!-- strb_r x0 tmp x2 -->
+        <native hex="0x38206900" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="32" />
+        </patch>
+        <patch width="5">
+            <location offset="5" />
+        </patch>
+        <patch width="5">
+            <location offset="48" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+        <constraint type="0" value="2" indexes="0x00000004" />
+    </constraints>
+    <stackmaps />
+</rule>

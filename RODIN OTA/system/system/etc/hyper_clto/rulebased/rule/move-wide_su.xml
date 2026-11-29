@@ -1,0 +1,25 @@
+<rule key="0x400065">
+    <bytecodes>
+        <!-- move-wide s0 u1 -->
+        <bytecode hex="0x400065" />
+    </bytecodes>
+    <natives>
+        <!-- ldur64 tmp sp u1 -->
+        <native hex="0xf84003e8" />
+        <!-- str64 tmp sp s0 -->
+        <native hex="0xf90003e8" />
+    </natives>
+    <patches>
+        <patch width="12">
+            <location offset="42" />
+        </patch>
+        <patch width="9">
+            <location offset="12" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+    </constraints>
+    <stackmaps />
+</rule>

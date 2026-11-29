@@ -1,14 +1,12 @@
 <?xml version="1.0" encoding="utf8"?>
 <schedboost_config>
     <scene_groups>
+        <!-- ****************** FRAMEWORK ****************** -->
         <boost_scene coding="15" name="SCROLL_EVENT"/>
         <boost_scene coding="17" name="APP_STARTUP_EVENT"/>
-
-        <boost_scene coding="272" name="EXPAND_NOTIFICATION_PANEL_ANIMATION"   hintId="1" mode="6"/>
-        <boost_scene coding="276" name="COLLAPSE_NOTIFICATION_PANEL_ANIMATION" hintId="1" mode="6"/>
-
-        <boost_scene coding="278" name="EXPAND_CONTROL_CENTER_ANIMATION"       hintId="1" mode="6"/>
-        <boost_scene coding="280" name="COLLAPSE_CONTROL_CENTER_ANIMATION"     hintId="1" mode="6"/>
+        <boost_scene coding="30" name="SCHED_BOOST_METHOD_SCENARIO"/>
+        <boost_scene coding="530" name="FOCUS_WINDOW_CHANGE"/>
+        <!-- ****************** FRAMEWORK ****************** -->
 
         <!-- ****************** HOME ****************** -->
         <boost_scene coding="258" name="HOME_TO_RECENTS_ANIMATION"            hintId="11" mode="4"/>
@@ -25,14 +23,35 @@
         <boost_scene coding="319" name="FULL_APP_TO_HOME_ANIMATION"           hintId="11" mode="4"/>
         <boost_scene coding="320" name="NAVIGATION_APP_TO_HOME_ANIMATION"     hintId="11" mode="4"/>
         <boost_scene coding="321" name="HOME_START_APP_ANIMATION"/>
+
+        <boost_scene coding="312" name="HOME_CLICK_ICON_START_APP"/>
+        <boost_scene coding="1283" name="HOME_LAUNCHER_MODE_LOADER"/>
+        <boost_scene coding="1287" name="ON_RECENTS_ANIMATION_START"/>
+        <boost_scene coding="1290" name="ON_REMOTE_ANIMATION_START"/>
+        <boost_scene coding="1291" name="ON_REMOTE_ANIMATION_MERGE"/>
+        <boost_scene coding="1292" name="ON_START_ACTIVITY_FINISHED"/>
+        <boost_scene coding="1293" name="GESTURE_APP_MOVE"/>
+        <boost_scene coding="1294" name="DYNAMIC_ISLAND_OPEN_ANIMATION"/>
+
+        <boost_scene coding="1284" name="RECENTS_TASK_LIST_LOADER"/>
+        <boost_scene coding="1285" name="RECENTS_TASK_THUMBNAIL_LOADER"/>
+        <boost_scene coding="1286" name="START_RECENTS_ANIMATION"/>
         <!-- ****************** HOME ****************** -->
 
         <!-- ****************** SYSTEMUI ****************** -->
+        <boost_scene coding="272" name="EXPAND_NOTIFICATION_PANEL_ANIMATION"  hintId="1" mode="6"/>
+        <boost_scene coding="276" name="COLLAPSE_NOTIFICATION_PANEL_ANIMATION" hintId="1" mode="6"/>
+        <boost_scene coding="278" name="EXPAND_CONTROL_CENTER_ANIMATION"      hintId="1" mode="6"/>
+        <boost_scene coding="280" name="COLLAPSE_CONTROL_CENTER_ANIMATION"    hintId="1" mode="6"/>
         <boost_scene coding="467" name="VOLUME_PANEL_SHOW_JANK" hintId="1" mode="6"/>
         <boost_scene coding="468" name="VOLUME_PANEL_HIDE_JANK" hintId="1" mode="6"/>
+        <boost_scene coding="501" name="NOTIFICATION_HEADS_UP_APPEAR_JANK"/>
+        <boost_scene coding="502" name="NOTIFICATION_HEADS_UP_DISAPPEAR_JANK"/>
+        <boost_scene coding="841" name="NOTIFICATION_HEAD_UP_ENTER_MINI_WINDOW_JANK"/>
         <!-- ****************** SYSTEMUI ****************** -->
 
         <!-- ****************** ISLAND ****************** -->
+        <boost_scene coding="357" name="ISLAND_STATE_CHANGE_ANIMATION"/>
         <boost_scene coding="358" name="ISLAND_OPEN_APP_JANK"/>
         <boost_scene coding="359" name="ISLAND_CLOSE_APP_JANK"/>
         <boost_scene coding="360" name="ISLAND_OPEN_FREEFORM_JANK"/>
@@ -51,8 +70,15 @@
         <boost_scene coding="478" name="ISLAND_SWITCH_EXPAND_TO_SMALL_JANK"/>
         <!-- ****************** ISLAND ****************** -->
 
+        <!-- ****************** SECURITY ****************** -->
         <boost_scene coding="472" name="SIDE_TOOLBOX_APPEAR_JANK"/>
         <boost_scene coding="473" name="SIDE_TOOLBOX_EXIT_JANK"/>
+        <!-- ****************** SECURITY ****************** -->
+
+        <!-- ****************** IME ****************** -->
+        <boost_scene coding="348" name="IME_ANIMATION_SHOW"/>
+        <boost_scene coding="349" name="IME_ANIMATION_HIDE"/>
+        <!-- ****************** IME ****************** -->
 
     </scene_groups>
 
@@ -112,7 +138,6 @@
         <param key="0x02064a00">3000000</param>
         <param key="0x02064b00">2800000</param>
         <param key="0x02064c00">1</param>
-        <param key="0x10008000">0</param>
     </ConfigGroup>
     <!-- ****************** MTK ****************** -->
 

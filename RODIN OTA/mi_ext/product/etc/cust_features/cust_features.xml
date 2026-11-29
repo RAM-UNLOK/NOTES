@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <cust_features>
     <cust_feature>
+        <string-array name="config_mdexpress_support_country">
+            <item>CN</item>
+            <item>ID</item>
+            <item>TH</item>
+            <item>MY</item>
+            <item>SG</item>
+            <item>VN</item>
+            <item>PH</item>
+        </string-array>
         <bool name="ticket_snatching_enabled">true</bool>
         <bool name="gnss_enhance_interface_version2">true</bool>
         <bool name="config_greezer_launchMode_global_enable">true</bool>
@@ -130,9 +139,62 @@
             <item>com.galaxy.internet.speed.test</item>
             <item>com.gallaoui.speedtest</item>
             <item>com.atlasv.android.speedtest.lite</item>
+            <item>com.google.android.apps.adm</item>
+            <item>com.lengmou.scene</item>
+            <item>com.ppeaiadb.xayq</item>
+            <item>dsce.ffned.wdusw</item>
         </string-array>
-        <bool name="config_need_support_lock_global">true</bool>
-        <bool name="config_need_support_lock">true</bool>
+        <map name="basement_bad_cells_map">
+            <item name="1646944390L">basement_strategy_1</item>
+            <item name="1615994881L">basement_strategy_1</item>
+            <item name="1646821508L">basement_strategy_1</item>
+            <item name="1610797313L">basement_strategy_1</item>
+            <item name="1614753793L">basement_strategy_1</item>
+            <item name="1616379907L">basement_strategy_1</item>
+            <item name="1610797057L">basement_strategy_1</item>
+            <item name="1646822020L">basement_strategy_1</item>
+            <item name="1646826116L">basement_strategy_1</item>
+            <item name="1646825604L">basement_strategy_1</item>
+            <item name="5831446530L">basement_strategy_1</item>
+            <item name="5831438341L">basement_strategy_1</item>
+            <item name="5831434241L">basement_strategy_1</item>
+            <item name="5831426049L">basement_strategy_1</item>
+            <item name="5690650627L">basement_strategy_1</item>
+            <item name="5725298709L">basement_strategy_1</item>
+            <item name="5753770005L">basement_strategy_1</item>
+            <item name="5752524822L">basement_strategy_1</item>
+            <item name="5752525522L">basement_strategy_1</item>
+            <item name="5752524823L">basement_strategy_1</item>
+            <item name="5752525523L">basement_strategy_1</item>
+            <item name="5768237109L">basement_strategy_1</item>
+            <item name="5768237809L">basement_strategy_1</item>
+            <item name="55738003715L">basement_strategy_1</item>
+            <item name="55745044864L">basement_strategy_1</item>
+            <item name="55744975232L">basement_strategy_1</item>
+            <item name="55745044608L">basement_strategy_1</item>
+            <item name="42961108994L">basement_strategy_1</item>
+            <item name="55736497665L">basement_strategy_1</item>
+            <item name="43219210244L">basement_strategy_2</item>
+            <item name="43219210245L">basement_strategy_2</item>
+            <item name="42950672397L">basement_strategy_2</item>
+        </map>
+        <bool name="support_crescendo_for_vdf">true</bool>
+        <string-array name="fiveg_low_band_stream_media_white_list">
+            <item>com.ss.android.ugc.aweme</item>
+            <item>com.ss.android.ugc.aweme.lite</item>
+            <item>com.smile.gifmaker</item>
+            <item>com.kuaishou.nebula</item>
+            <item>com.xingin.xhs</item>
+            <item>tv.danmaku.bili</item>
+            <item>com.duowan.kiwi</item>
+        </string-array>
+        <string-array name="config_joyose_real_time_supported_games">
+            <item>com.tencent.lolm</item>
+            <item>com.tencent.jkchess</item>
+            <item>com.tencent.tmgp.dfm</item>
+        </string-array>
+        <bool name="support_sleep_mode_extra_device">true</bool>
+        <bool name="file_upload_monitor_supported">true</bool>
         <string-array name="config_firewall_white_list">
             <item>com.trustonic.telecoms.client.standard.dlc.playground</item>
             <item>com.trustonic.telecoms.standard.dlc</item>
@@ -149,11 +211,6 @@
             <item>jp.netstar.familysmile</item>
             <item>jp.softbank.mb.parentalcontrols</item>
             <item>jp.softbank.security</item>
-        </string-array>
-        <string-array name="config_disabled_update_autostart_apps">
-            <item>com.trustonic.telecoms.standard.dlc</item>
-            <item>com.trustonic.telecoms.client.standard.dlc.playground</item>
-            <item>com.kistpay.finance</item>
         </string-array>
         <string-array name="config_bg_white_list">
             <item>com.xiaomi.xmsf</item>
@@ -176,7 +233,7 @@
             <item>app.afriloc.dpc</item>
         </string-array>
         <bool name="disable_multi_statusbar_navigationbar">true</bool>
-        <bool name="config_device_finance_version">true</bool>
+        <bool name="settings_is_support_parental_controls">true</bool>
         <string-array name="sns_hdr_opt_white_list_for_c6c7">
             <item>com.autonavi.minimap</item>
             <item>com.tencent.tmgp.sgame</item>
@@ -384,6 +441,22 @@
             <item>com.ss.android.ugc.aweme</item>
         </string-array>
         <string name="config_dingding_packages">com.alibaba.android.rimet</string>
+        <string-array name="modem_perception_optimization_white_list_default">
+            <item>com.google.android.youtube</item>
+            <item>com.zhiliaoapp.musically</item>
+            <item>com.ss.android.ugc.trill</item>
+        </string-array>
+        <string-array name="rtt_opt_white_list_default">
+            <item>com.google.android.youtube</item>
+            <item>com.zhiliaoapp.musically</item>
+            <item>com.ss.android.ugc.trill</item>
+        </string-array>
+        <string-array name="config_process_static_white_list_lite">
+            <item>com.xiaomi.entitlement.o2</item>
+        </string-array>
+        <string-array name="config_process_static_white_list">
+            <item>com.xiaomi.entitlement.o2</item>
+        </string-array>
         <string-array name="config_process_fg_service_check_list">
             <item>com.miui.screenrecorder</item>
             <item>com.android.soundrecorder</item>
@@ -398,15 +471,6 @@
             <item>com.milink.service</item>
             <item>com.xiaomi.mirror</item>
         </string-array>
-        <string-array name="config_package_static_white_list">
-            <item>com.miui.voip</item>
-            <item>com.miui.contentextension</item>
-            <item>com.google.android.googlequicksearchbox</item>
-            <item>com.xiaomi.gameboosterglobal</item>
-            <item>com.mi.android.globalminusscreen</item>
-            <item>com.quicinc.voice.activation</item>
-            <item>com.mi.globalminusscreen</item>
-        </string-array>
         <string-array name="config_package_static_white_list_lite">
             <item>com.miui.voip</item>
             <item>com.miui.contentextension</item>
@@ -416,21 +480,14 @@
             <item>com.quicinc.voice.activation</item>
             <item>com.mi.globalminusscreen</item>
         </string-array>
-        <string-array name="config_process_static_white_list">
-            <item>com.xiaomi.entitlement.o2</item>
-        </string-array>
-        <string-array name="config_process_static_white_list_lite">
-            <item>com.xiaomi.entitlement.o2</item>
-        </string-array>
-        <string-array name="modem_perception_optimization_white_list_default">
-            <item>com.google.android.youtube</item>
-            <item>com.zhiliaoapp.musically</item>
-            <item>com.ss.android.ugc.trill</item>
-        </string-array>
-        <string-array name="rtt_opt_white_list_default">
-            <item>com.google.android.youtube</item>
-            <item>com.zhiliaoapp.musically</item>
-            <item>com.ss.android.ugc.trill</item>
+        <string-array name="config_package_static_white_list">
+            <item>com.miui.voip</item>
+            <item>com.miui.contentextension</item>
+            <item>com.google.android.googlequicksearchbox</item>
+            <item>com.xiaomi.gameboosterglobal</item>
+            <item>com.mi.android.globalminusscreen</item>
+            <item>com.quicinc.voice.activation</item>
+            <item>com.mi.globalminusscreen</item>
         </string-array>
         <bool name="support_device_auto_roaming">true</bool>
         <string-array name="config_need_modify_plmns">
@@ -660,5 +717,28 @@
             <item>com.xiaomi.channel</item>
             <item>com.xiaomi.channel:remote</item>
         </string-array>
+        <map name="cota_customized_prop_map">
+            <item name="hk_h3g">HG</item>
+            <item name="eea_by">BY</item>
+            <item name="it_tim">TI</item>
+        </map>
+        <string name="config_dtag_facebookid">dt:bdcc8a44-9f28-4421-9a68-f2cb6d394390</string>
+        <string-array name="config_uninstall_apps_carrier_dt">
+            <item>com.xiaomi.smarthome</item>
+        </string-array>
+        <string-array name="config_disable_apps_carrier_dt">
+            <item>com.xiaomi.glgm</item>
+        </string-array>
+        <string-array name="config_disable_dtag_apps_xm">
+            <item>de.telekom.tsc</item>
+            <item>de.telekom.appstarter</item>
+            <item>com.aura.oobe.deutsche</item>
+        </string-array>
+        <string-array name="cota_remove_app_list">
+            <item>com.xiaomi.glgm</item>
+            <item>com.xiaomi.smarthome</item>
+        </string-array>
+        <string name="config_netflix_channel">004ee050-1a17-11e9-bb61-6f1da27fb55b</string>
+        <string name="config_facebook_partnerid">xiaomi:d3120e97-318f-0810-4666-a1b0610476f4</string>
     </cust_feature>
 </cust_features>

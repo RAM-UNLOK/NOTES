@@ -1,0 +1,2947 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package_config dataVersion="261027">
+    <package name="com.wuba">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.wuba.zxing.scan.activity.CaptureFragmentActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.tencent.android.qqdownloader">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.tencent.assistant.plugin.proxy.PluginProxyActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.tal.tiku">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.tal.tiku.main.MainActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.chaoxing.mobile">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.chaoxing.android.scan.ScannerActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.youku.phone">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.youku.saosao.activity.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.cubic.autohome">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.autohome.plugin.imgocr.activity.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.autohome.mainlib.business.camera.AHCameraActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.autohome.plugin.imgocr.activity.CameraActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.taobao.trip">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.taobao.trip.scancode.ui.ScanHomeActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.tencent.karaoke">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.tencent.karaoke.module.qrcode.ui.ScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.tencent.tv.qie" enable="true">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.tencent.tv.qie.usercenter.scanner.ScannerActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.sina.weibo">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.sina.weibo.qrcode.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="tv.danmaku.bili">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.bilibili.app.qrcode.QRcodeCaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.dtf.face.ui.ToygerLandActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.ss.android.article.news">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.ss.android.qrscan.barcodescanner.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.ss.android.ugc.aweme.hubble">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.ss.android.bytedcert.face.ui.FaceDetectFullActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+
+    <package name="com.midea.ai.appliances">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.midea.business.config.qrcode.SingleConfigEnterActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.midea.business.config.qrcode.CompoundEnterScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="air.tv.douyu.android">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="air.tv.douyu.android.loader.a.ActivityN1STPNTS1">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.Qunar">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.mqunar.pay.inner.activity.qrcode.QrScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.kingsoft">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.kingsoft.ciba.ocr.OcrActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.fenbi.android.kyzz">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.fenbi.android.module.scan.scan.QRCodeScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <!-- <cbinfo attr="rotation" current="" intent="0" /> -->
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="me.ele">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="me.ele.scan.ui.ScanMainActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="cn.xuexi.android">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.taobao.ma.ui.ScanCombineActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.xueersi.parentsmeeting">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.tal.publish.course.activity.camera.BookCameraActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.xtc.watch">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.xtc.account.activity.bind.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.baidu.haokan">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.google.zxing.client.android.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.yiyou.ga">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.tt.quwan.camerax.CameraXActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.tal.abctimelibrary">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.xys.libzxing.zxing.new_version.ArScanNewActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.jxedt">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.jxedt.mvp.activitys.barscanner.BarScannerActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.zlketang.mm">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="me.devilsen.czxing.ScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.yizhilu.qh">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.huawei.hms.hmsscankit.ScanKitActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.yl.edu">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.youlu.wechat.scan.WeChatQRCodeActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.chaoge.athena_android">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.yzq.zxinglibrary.android.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="cn.eeo.classin">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="cn.eeo.cluster.classin.ui.MediaRecordActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="cn.eeo.account.QrScannerActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.baidu.newapp">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.baidu.newapp.multimode.impl.MultiModeSearchActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.baidu.newapp.scancode.core.ScanCodeActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.huatu.handheld_huatu">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.huatu.handheld_huatu.business.me.MyScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="mark.via">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="mark.via.Shell">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.hujiang.cctalk">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.hujiang.cctalk.zxing.QRCodeScannerActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.galaxy.stock">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="cn.com.chinastock.qr.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.gstarmc.android">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.stone.app.ui.activity.QRCodeActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="youqu.android.todesk">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.zuler.desktop.myprofile_module.activity.NewQRCodeScannerActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.oray.sunlogin">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.oray.sunlogin.application.Main">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.zuoyebang.airclass">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.zybang.fusesearch.camera.FuseCameraActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.fenbi.android.zhaojiao">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.fenbi.android.module.scan.scan.QRCodeScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.fileunzip.zxwknight">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.fileunzip.zxwknight.activity.ScanQRCodeActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+
+    <package name="com.duokan.reader">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.duokan.reader.ui.ScanQRCodeLogin.ScanQRCodeLoginCaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.baidu.homework">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.baidu.homework.common.camera.NewCameraManyQuestionsActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.baidu.homeworkhd.common.camera.NewCameraManyQuestionsActivityHD">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.baidu.homework.activity.scan.ScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="cn.wps.moffice_eng">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="cn.wps.moffice.scan.camera.CameraActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.taobao.idlefish">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.taobao.fleamarket.home.activity.InitActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.taobao.fleamarket.home.activity.InitActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.taobao.fleamarket.call.ui.FishRtcCallActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.kuaiduizuoye.scan">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.zybang.camera.activity.SearchCameraSDKActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.zybang.camera.activity.SearchCameraSDKActivityHD">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.taobao.qianniu">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.qianniu.launcher.business.privacy.PrivacyAuthActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.qianniu.launcher.business.privacy.PrivacyAuthActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.youdao.dict">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.youdao.dict.activity.TranslatorActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.youdao.dict.scan.BarcodeScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.handsgo.jiakao.android">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="cn.mucang.android.qrcode.activity.QRCodeActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.happyelements.AndroidAnimal">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.happyelements.hellolua.MainActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.alibaba.android.rimet">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.taobao.ma.ui.ScanActivity2">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.alibaba.alimei.mail.activity.CMailCameraActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.alibaba.laiwang.photokit.picker.edit.activity.CameraActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.alibaba.wireless">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.alibaba.wireless.scan.CameraCaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+
+    <package name="com.xunlei.downloadprovider">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.xunlei.downloadprovider.loader.a.ActivityN1STNTS1">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.xunlei.downloadprovider.qrcode.CameraActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.tencent.letsgo">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.tencent.moe.qrcode.scan.MoeScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.quark.browser">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.ucpro.BrowserActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.hexin.plat.android">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.hexin.plat.android.DetailActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.duowan.kiwi">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.duowan.kiwi.scan.impl.CaptureHwScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.duowan.liveroom.LiveRoomActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.duowan.mobile">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.yy.mobile.ui.qrcode.QrCodeScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+
+    <package name="com.ximalaya.ting.android">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.ximalaya.ting.android.host.activity.MainActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.jingdong.app.mall">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.jd.lib.scan.lib.zxing.client.android.NewCaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.videogo">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.videogo.add.scan.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.kugou.android.lite">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.kugou.android.app.MediaActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.offcn.mini.teacher">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.offcn.mini.view.scan.ScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+        <module id="window">
+            <policy id="window">
+                <activity name="com.offcn.mini.view.splash.SplashActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.offcn.mini.view.splash.SplashActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.yangcong345.android.phone">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.yangcong345.main.phone.presentation.activity.QRCodeScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.netease.onmyoji.mi">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.netease.ntunisdk.zxing.client.android.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.netease.dfjs.mi">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.netease.ntunisdk.zxing.client.android.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.netease.party.mi">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.netease.ntunisdk.zxing.client.android.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.netease.mrzh.mi">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.netease.ntunisdk.zxing.client.android.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.duitang.main">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.duitang.main.activity.SplashActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.duitang.main.activity.SplashActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="1:0.973" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.yueme.itv">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.chinatelecom.smarthome.module.mainpage.ui.CoverActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.chinatelecom.smarthome.module.mainpage.ui.CoverActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.xs.fm">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.xs.fm.karaoke.impl.record.KaraokeRecordActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.xs.fm.karaoke.impl.record.KaraokeRecordActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.baidu.searchbox">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.baidu.searchbox.MainActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.baidu.searchbox.MainActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.netease.cloudmusic">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.netease.cloudmusic.activity.IconChangeDefaultAlias">
+                    <analyzer bindingmode="activity" bindingvalue="com.netease.cloudmusic.activity.IconChangeDefaultAlias" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.netease.cloudmusic.activity.ScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.cat.readall">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.cat.readall.activity.BrowserMainActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.cat.readall.activity.BrowserMainActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.android.bytedance.search.imagesearch.ImageSearchActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.baidu.searchbox.lite">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.baidu.searchbox.MainActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.baidu.searchbox.MainActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.baidu.searchbox.godeye.CodeScannerActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.eg.android.AlipayGphone">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.eg.android.AlipayGphone.AlipayLogin">
+                    <analyzer bindingmode="activity" bindingvalue="com.eg.android.AlipayGphone.AlipayLogin" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.netease.a13.avg">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.netease.avg.a13.AgreeProtocolActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.netease.avg.a13.AgreeProtocolActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.zy.game.llsgg.mi">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.miui.zeus.mimo.sdk.ad.reward.RewardVideoAdActivityNewPE">
+                    <analyzer bindingmode="activity" bindingvalue="com.miui.zeus.mimo.sdk.ad.reward.RewardVideoAdActivityNewPE" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.tencent.hunyuan.app.chat">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.tencent.hunyuan.app.chat.biz.login.bindPhoneNum.BindPhoneNumActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.tencent.hunyuan.app.chat.biz.login.bindPhoneNum.BindPhoneNumActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.excean.splay">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.excelliance.kxqp.gs.main.MainActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.excelliance.kxqp.gs.main.MainActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.excelliance.kxqp.gs.qrscan.QRScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.ybyx.app.euun">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.ybyx.app.euun.MainActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.ybyx.app.euun.MainActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.tencent.weread">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.tencent.weread.LoginActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.tencent.weread.LoginActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.netease.gl">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.netease.gl.compfeed.exoplayer.verticalList.GlVideoStreamActivityV2">
+                    <analyzer bindingmode="activity" bindingvalue="com.netease.gl.compfeed.exoplayer.verticalList.GlVideoStreamActivityV2" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+                <activity name="com.netease.gl.ui.activity.welcome.WelcomeActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.netease.gl.ui.activity.welcome.WelcomeActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.netease.gl.serviceqrcode.qrcode.scan.ui.QrCodeScanV1Activity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.baidu.netdisk">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.baidu.netdisk.newvideo.PlayletPlayerActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.baidu.netdisk.newvideo.PlayletPlayerActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.mybank.android.phone">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.alipay.mobile.quinox.LauncherActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.alipay.mobile.quinox.LauncherActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.sinovatech.unicom.ui">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.sinovatech.unicom.basic.ui.activity.WelcomeClient">
+                    <analyzer bindingmode="activity" bindingvalue="com.sinovatech.unicom.basic.ui.activity.WelcomeClient" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.sinovatech.unicom.separatemodule.capture.CapuActivity2">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.ahrcu.mobilebank">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.yitong.mobile.biz.launcher.app.SplashActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.yitong.mobile.biz.launcher.app.SplashActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="cn.com.langeasy.LangEasyLexis">
+        <module id="window">
+            <policy id="window">
+                <activity name="cn.com.langeasy.LangEasyLexis.activity.SplashActivity">
+                    <analyzer bindingmode="activity" bindingvalue="cn.com.langeasy.LangEasyLexis.activity.SplashActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.ubestkid.beilehu.android">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.ubestkid.foundation.activity.home.PadSongHomeActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.ubestkid.foundation.activity.home.PadSongHomeActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="cn.ysp.app.pad">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.ysp.SplashActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.ysp.SplashActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.sinyee.babybus.chants">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.sinyee.babybus.android.main.MainActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.sinyee.babybus.android.main.MainActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.cmcc.cmvideo">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.cmcc.migusso.sdk.activity.QRCodeScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.ct.client">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.ct.client.zxing.activity.CtScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.pmph.irenwei">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.maning.mlkitscanner.scan.ui.ScanPreviewActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.hunantv.imgo.activity">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.mgtv.ui.login.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.yek.android.kfc.activitys">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.yumc.android.scan.zxing.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.tencent.qqlive">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.tencent.qqlive.qrcode.ui.ScanQRCustomActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.netease.dhxy.mi">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.netease.ntunisdk.zxing.client.android.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.netease.my.mi">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.netease.ntunisdk.zxing.client.android.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.tongcheng.android">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.tongcheng.android.module.qrcode.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="deform" current="" intent="0" />
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.fenbi.android.servant">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.fenbi.android.module.scan.scan.QRCodeScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.fenbi.android.solar">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.fenbi.android.solar.aggregation.activity.SolarCameraAggregationActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.jingyao.easybike">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.hellobike.platform.scan.v2.NewPlatformScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.sohu.newsclient">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.sohu.newsclient.scanner.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.suning.mobile.ebuy">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.suning.mobile.ebuy.barcode.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.oupeng.mini.android">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.opera.android.OperaMainActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.benqu.wuta">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.benqu.scanner.ScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.xiaomi.gamecenter">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.xiaomi.gamecenter.ui.qrcode.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.tencent.mm">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.tencent.mm.plugin.flash.action.FaceFlashActionUI">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.tencent.mm.plugin.scanner.ui.ScanCardUI">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.yczj.mybrowser">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.yczj.mybrowser.ZxingCaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.hicorenational.antifraud">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="cn.cloudwalk.libproject.LiveActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.yiwugou.yiwukan">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.yiwugou.ocr.CameraSearchProductActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.tencent.qqsports">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.tencent.qqsports.videorecord.CameraActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.example.statusbarnotchscreenadaptationdemo">
+        <module id="insets">
+            <policy id="insets">
+                <activity name="com.example.statusbarnotchscreenadaptationdemo.secondActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.example.statusbarnotchscreenadaptationdemo.secondActivity" id="status">
+                        <cbinfo attr="statusBarText" current="" intent="" />
+                    </analyzer>
+                </activity>
+                <activity name="com.example.statusbarnotchscreenadaptationdemo.thirdActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.example.statusbarnotchscreenadaptationdemo.thirdActivity" id="status">
+                        <cbinfo attr="statusBarText" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.tencent.qqmusic">
+        <module id="insets">
+            <policy id="insets">
+                <activity name="com.tencent.qqmusic.activity.base.FragmentActivityWithMinibar">
+                    <analyzer bindingmode="activity" bindingvalue="com.tencent.qqmusic.activity.base.FragmentActivityWithMinibar" id="status">
+                        <cbinfo attr="statusBarText" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.tencent.qqmusic.camerascan.view.CameraScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.taobao.taobao">
+        <module id="insets">
+            <policy id="insets">
+                <activity name="com.taobao.android.tbabilitykit.pop.StdPopActivityGroup">
+                    <analyzer bindingmode="activity" bindingvalue="com.taobao.android.tbabilitykit.pop.StdPopActivityGroup" id="status">
+                        <cbinfo attr="statusBarText" current="" intent="" />
+                    </analyzer>
+                </activity>
+                <activity name="com.taobao.themis.container.app.TMSActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.taobao.themis.container.app.TMSActivity" id="status">
+                        <cbinfo attr="statusBarText" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.taobao.android.tbabilitykit.pop.StdPopActivityGroup">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.etao.feimagesearch.capture.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.lalamove.huolala.client">
+        <module id="insets">
+            <policy id="insets">
+                <activity name="com.lalamove.huolala.module.userinfo.ui.activity.CustomerManagerWebActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.lalamove.huolala.module.userinfo.ui.activity.CustomerManagerWebActivity" id="status">
+                        <cbinfo attr="statusBarText" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.baidu.tieba">
+        <module id="insets">
+            <policy id="insets">
+                <activity name="com.baidu.tieba.forum.ForumActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.baidu.tieba.forum.ForumActivity" id="status">
+                        <cbinfo attr="statusBarText" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.baidu.tieba.sdkcode.scan.ScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.baidu.tieba.qrcode.activity.QRCodeScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.sankuai.meituan.dispatch.crowdsource">
+        <module id="insets">
+            <policy id="insets">
+                <activity name="com.meituan.banma.main.activity.MainActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.meituan.banma.main.activity.MainActivity" id="status">
+                        <cbinfo attr="statusBarText" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.meituan.android.edfu.cardscanner.CardScannerActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+        <module id="window">
+            <policy id="window">
+                <activity name="com.meituan.banma.main.activity.MainSplashActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.meituan.banma.main.activity.MainSplashActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.xunmeng.pinduoduo">
+        <module id="insets">
+            <policy id="insets">
+                <activity name="com.xunmeng.pinduoduo.activity.NewPageActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.xunmeng.pinduoduo.activity.NewPageActivity" id="status">
+                        <cbinfo attr="statusBarText" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.max.xiaoheihe">
+        <module id="insets">
+            <policy id="insets">
+                <activity name="com.max.xiaoheihe.module.story.StoryActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.max.xiaoheihe.module.story.StoryActivity" id="status">
+                        <cbinfo attr="statusBarText" current="" intent="" />
+                    </analyzer>
+                </activity>
+                <activity name="com.max.xiaoheihe.module.webview.WebActionActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.max.xiaoheihe.module.webview.WebActionActivity" id="status">
+                        <cbinfo attr="statusBarText" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.meta.box">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.meta.box.ui.main.MainActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+
+    <package name="com.baidu.duer.superapp">
+        <module id="insets">
+            <policy id="insets">
+                <activity name="com.baidu.duer.superapp.core.webview.CommonWebActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.baidu.duer.superapp.core.webview.CommonWebActivity" id="status">
+                        <cbinfo attr="statusBarText" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.hupu.games">
+        <module id="insets">
+            <policy id="insets">
+                <activity name="com.hupu.android.bbs.page.rating.ratingDetail.RatingDetailActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.hupu.android.bbs.page.rating.ratingDetail.RatingDetailActivity" id="status">
+                        <cbinfo attr="statusBarText" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.msxf.ayh">
+        <module id="insets">
+            <policy id="insets">
+                <activity name="com.msxf.ayh.ui.html.HtmlActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.msxf.ayh.ui.html.HtmlActivity" id="status">
+                        <cbinfo attr="statusBarText" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.sankuai.meituan">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.meituan.android.scan.ArSupportCaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.meituan.android.edfu.mlensInterface.DefaultScanQRActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.xingin.xhs">
+        <module id="insets">
+            <policy id="insets">
+                <activity name="com.xingin.reactnative.ui.XhsReactActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.xingin.reactnative.ui.XhsReactActivity" id="status">
+                        <cbinfo attr="statusBarText" current="" intent="" />
+                    </analyzer>
+                </activity>
+                <activity name="com.xingin.commercial.goodsdetail.v2.activity.GoodsDetailActivityV2">
+                    <analyzer bindingmode="activity" bindingvalue="com.xingin.commercial.goodsdetail.v2.activity.GoodsDetailActivityV2" id="status">
+                        <cbinfo attr="statusBarText" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.tencent.cloud.huiyansdk.ui.iKycActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="tv.acfundanmaku.video">
+        <module id="insets">
+            <policy id="insets">
+                <activity name="tv.acfun.core.module.main.MainActivity">
+                    <analyzer bindingmode="activity" bindingvalue="tv.acfun.core.module.main.MainActivity" id="status">
+                        <cbinfo attr="statusBarText" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.tianyancha.skyeye">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.tianyancha.skyeye.activity.SweepQrCodeOrCardActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.tdx.AndroidNew">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.karics.library.zxing.android.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.kwai.m2u">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.kwai.m2u.main.CameraActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.plat.swhydyj.android.ShenWanHongYuanSecurity">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.alipay.mobile.scansdk.activity.ToolsCaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.dianping.v1">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.dianping.base.basic.DPCaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.dianping.base.basic.DPCaptureActivityV2">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.android.permissioncontroller">
+        <module id="insets">
+            <policy id="insets">
+                <activity name="com.android.permissioncontroller.permission.ui.GrantPermissionsActivity">
+                    <analyzer bindingmode="dialog" id="status">
+                        <cbinfo attr="statusBarText" current="" intent=""/>
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.cctv.yangshipin.app.androidp">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.tencent.videolite.android.ui.huawei.AgreementActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.tencent.videolite.android.ui.huawei.AgreementActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.netease.moyi">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.netease.moyi.starter.loading.TransparentPrivacyActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.netease.moyi.starter.loading.TransparentPrivacyActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.jiongji.andriod.card">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="cn.hugo.android.scanner.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.tencent.wemeet.app">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.tencent.wemeet.module.scanqrcode.activity.ScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.tencent.wemeet.sdk.meeting.inmeeting.InMeetingActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.smile.gifmaker">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.yxcorp.plugin.qrcode.api.QRCodeScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.yxcorp.gifshow.camera.record.photo.TakePictureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.yxcorp.gifshow.message.rtc.activity.RtcCallActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="cmb.pb">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.pb.capture.ui.PBCaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.pb.ocr.ui.BankCardActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.cmb.rbs.livedetect.ailab.CmbLivenessActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.aliyun.tongyi">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.aliyun.tongyi.qrcode.TYScanQrActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.eastmoney.android.berlin">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.eastmoney.android.module.launcher.internal.qrcode.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.ehai">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.tencent.ocr.sdk.activity.OcrLandDetectActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.MobileTicket">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.MobileTicket.scan.as.tool.ToolsCaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.MobileTicket.scan.ui.ToolsCaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="exocr.carddom.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="cn.com.spdb.mobilebank.per">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.unionpay.scan.activity.qrpay.UPActivityScan">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.chinalife.ebz">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.clicplugins.qrcode.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.tmri.app.main">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.dtf.face.ui.ToygerPortActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.autonavi.minimap">
+        <module id="insets">
+            <policy id="insets">
+                <activity name="com.autonavi.map.activity.SplashActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.autonavi.map.activity.SplashActivity" id="status">
+                        <cbinfo attr="statusBarText" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.zhihu.android">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.zhihu.android.qrscanner.ui.ScannerActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.jjwxc.reader">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.zbar.lib.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.hundsun.stockwinner.gdzq">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="exocr.idcard.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="cn.com.gjzq.yjb2">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="cn.com.gjzq.yjb2.sdk.zxing.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="cn.com.gjzq.yjb2.view.ocrcomponent.PreviewAttackActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="cn.com.chsi.chsiapp">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="cn.com.chsi.chsiapp.base.base.zxing.CustomScannerActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+
+    <package name="io.dcloud.maiyatian">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="io.dcloud.PandoraEntryActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="tv.danmaku.bilibilihd">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.bilibili.app.qrcode.QRcodeCaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.taptap">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.taptap.infra.page.core.activity.PageProxyActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.jooan.qiaoanzhilian">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.jooan.qiaoanzhilian.ali.view.add_device.capture.QrCodeCaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.ucmobile.lite">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.uc.module.barcode.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.mymoney">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.mymoney.cloud.ui.camera.shot.CameraShotActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.snda.wifilocating">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.wifitutu.ui.tools.share.QRScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.qidian.QDReader">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.qidian.QDReader.ui.activity.SweepActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.shizhuang.duapp">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.tencent.cloud.huiyansdk.ui.iKycActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.UCMobile">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.uc.aloha.activity.ALHCameraRecordActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.uc.module.barcode.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="cn.gov.pbc.dcep">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.zoloz.zeta.zface.activity.ZFaceGroupActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="cn.gov.pbc.dcep.scan.activity.DcepScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.larus.nova">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.larus.voicecall.impl.ui.RealtimeCallActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.cib.cibmb">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.newland.app.ui.scan.QrCodePaymentActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.tencent.wework">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.tencent.could.huiyansdk.activitys.MainAuthActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.cmri.universalapp">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.cmri.universalapp.family.friend.view.ScanAndQrCodeActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.digitalgd.dgyss">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.digitalgd.library.scan.DGScanKitActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.moutai.mall">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.moutai.mall.qrcode.QrcodeActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.skyworthdigital.picamera">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.skyworthdigital.picamera.newcamera.ScanCamera2QRCodeActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.duxiaoman.wallet">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.baidu.wallet.qrcodescanner.QRScanCodeActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.hikvision.sentinels">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="hik.pm.service.adddevice.presentation.scanner.NewScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.netease.mkey">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.netease.mkey.activity.QrCodeScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.qihoo.namiso">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.qihoo.aiso.search.camera.CameraPrevActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="FIT_CENTER" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.glsc2">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.system.activity.SimpleCaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="cn.bertsir.zbar.QRActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.gwm.fusion">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.gwm.qr.qrcode.ScanQrcodeActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.weipaitang.wpt">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.weipaitang.wpt.lib.barcoder.BarcodeScannerActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.xinchuzu.driver">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.bailongma.activity.NewMapActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.ecitic.bank.mobile">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.unionpay.scan.activity.qrpay.UPActivityScan">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.eastmoney.android.fund">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.eastmoney.android.fund.module.qrcode.FundQrCodeActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.superacme.cinmoore">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.superacme.scan.ScannerActivity2">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.jd.jdlogistic">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.jdl.scantool.scan.ScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.xiaoe.client">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.xiaoe.merchant.ui.user.center.ScanLoginQRActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.kdweibo.client">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.yunzhijia.scan.CameraFetureBizActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.lianjia.beike">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.lianjia.platform.activity.ScanQRCodeTakePhotoActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.eno.android">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.hundsun.scanninggmu.fullscreenmode.view.FullScreenScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.cebbank.mobile.cemb">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.unionpay.scan.activity.qrpay.UPActivityScan">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.jooan.qalink">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.jooan.qiaoanzhilian.ali.view.add_device.capture.QrCodeCaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.ccb.companybank">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.ccb.companybank.scanning.activity.CusCaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.xiwei.logistics">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.wlqq.phantom.library.proxy.ActivityHostProxy">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.android.dazhihui">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.android.dazhihui.richscan.ScanQRCodeLoginActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.chinamworld.bocmbci">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.boc.bocsoft.mobile.bocmobile.buss.paymentarea.common.H5ScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.yufang.ajt">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.yzq.zxinglibrary.android.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.haier.uhome.uplus">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.haier.uhome.upscantencent.upscantencent.homepage.HomepageScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.changan.uni">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.hpb.mvvm.ccc.ui.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.tencent.apps.valorant">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.tencent.qt.qtl.activity.barcode.BarcodeScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.xs.fm.lite">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.ss.android.qrscan.barcodescanner.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.kugou.android">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.kugou.android.app.splash.SplashActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="cn.ninebot.ninebot">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="cn.ninebot.device.scan.ScanQRCodeHWActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.xiwei.logistics.consignor">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.wlqq.phantom.library.proxy.ActivityHostProxy">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.yitong.mbank.psbc">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.yitong.mbank.psbc.module.scan.client.mpaas.CustomScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.sfexpress.knight">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.sfexpress.knight.web.activity.WebOcrActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.hwabao.hbstockwarning">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.huabao.commonlibrary.zxing.activity.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.ld.xdcloudphone">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.ld.yunphone.activity.MyScanCodeActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.yuwell.cgm">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.yuwell.cgm.view.normal.home.mine.CommonScan">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="tech.echoing.kuril">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="tech.echoing.kuril.c2c.view.camerax.CameraRecognitionActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.tencent.news">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.tencent.news.login.module.scan.ScanQrCodeActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+                <activity name="com.tencent.news.album.camera.CameraActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.jco.aiview">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.jco.jcoplus.scan.DeviceCaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.anjuke.android.app">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.anjuke.android.zxing.activity.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.qiyi.video">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="org.qiyi.pluginlibrary.component.InstrActivityProxy1">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.vgjump.jump">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.vgjump.jump.ui.content.publish.product.media.PublishMediaTabActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.ss.android.auto">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.ss.android.garage.camera.NewCameraActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="news.cnr.cn">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.yzq.zxinglibrary.android.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="cn.bevol.p">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="cn.bevol.p.activity.all.QRcodeActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+           </policy>
+        </module>
+    </package>
+    <package name="com.editor.watermark">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.editor.watermark.loader.a.ActivityN1STTS1">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                    </analyzer>
+                   </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="im.xingzhe">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="im.xingzhe.mvp.view.activity.QRCodeScanActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                  </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.ss.android.article.video">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.ixigua.feature.mine.qrcode.QRCodeActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.gome.eshopnew">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.gome.photo.ui.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.meituan.retail.v.android">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.meituan.retail.c.android.msc.MallMSCActivity">
+                  <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.douban.frodo">
+        <module id="camera">
+            <policy id="camera">
+                <activity name="com.douban.frodo.search.activity.CaptureActivity">
+                    <analyzer bindingmode="activity" bindingvalue="" id="camera">
+                        <cbinfo attr="rotation" current="" intent="0" />
+                        <cbinfo attr="deform" current="" intent="0" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+    <package name="com.yiwang">
+        <module id="window">
+            <policy id="window">
+                <activity name="com.yiwang.InitActivity">
+                    <analyzer bindingmode="activity" bindingvalue="com.yiwang.InitActivity" id="dialog">
+                        <cbinfo attr="windowSize" current="" intent="" />
+                    </analyzer>
+                </activity>
+            </policy>
+        </module>
+    </package>
+</package_config>

@@ -1,6 +1,7 @@
 # MAGT
 service magt /system_ext/bin/magt
     disabled
+    oneshot
     class main
     user system
     group system

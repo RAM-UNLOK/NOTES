@@ -11,7 +11,9 @@ service cameraserver /system/bin/cameraserver
     task_profiles CameraServiceCapacity CameraServicePerformance
 # END Camera_PerformanceEnhance
     rlimit rtprio 10 10
-    capabilities SYS_NICE
+# MIUI MOD: Camera_MemoryEnhance
+    capabilities SYS_NICE FOWNER
+# END Camera_MemoryEnhance
     onrestart class_restart cameraWatchdog
     interface aidl android.frameworks.cameraservice.service.ICameraService/default
 # MIUI ADD: Camera_MemoryEnhance

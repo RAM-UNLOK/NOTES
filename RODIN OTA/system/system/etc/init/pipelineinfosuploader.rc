@@ -1,0 +1,8 @@
+# MIUI ADD: SF_EnhanceVkPipelineCache
+service pipelineinfosuploader /system/bin/pipelineinfosuploader
+    class core
+    user system
+    group system inet
+    seclabel u:r:pipelineinfosuploader:s0
+    oneshot
+# END SF_EnhanceVkPipelineCache

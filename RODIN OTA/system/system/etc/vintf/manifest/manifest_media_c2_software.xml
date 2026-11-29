@@ -8,8 +8,9 @@
         <transport>hwbinder</transport>
         <fqname>@1.2::IComponentStore/software</fqname>
     </hal>
-    <hal format="aidl">
+    <hal format="aidl" updatable-via-apex="com.android.media.swcodec">
         <name>android.hardware.media.c2</name>
+        <version>2</version>
         <fqname>IComponentStore/software</fqname>
     </hal>
 </manifest>

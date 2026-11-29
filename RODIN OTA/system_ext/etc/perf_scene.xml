@@ -30,90 +30,18 @@
     <system_scene flag_index="41" name="Virtual_Screen" />
     <system_scene flag_index="42" name="Backup" />
     <system_scene flag_index="43" name="Adaptive_Refresh_Rate" />
-    <response_event code="296" threshold="245"/>
-    <response_event code="304" threshold="245"/>
-    <response_event code="307" threshold="1000"/>
-    <response_event code="308" threshold="1000"/>
-    <response_event code="309" threshold="1000"/>
-    <response_event code="310" threshold="1000"/>
-    <response_event code="311" threshold="1000"/>
-    <response_event code="314" threshold="245"/>
-    <response_event code="315" threshold="245"/>
-    <response_event code="316" threshold="245"/>
-    <response_event code="323" threshold="245"/>
-    <response_event code="325" threshold="245"/>
-    <response_event code="330" threshold="245"/>
-    <response_event code="331" threshold="245"/>
-    <response_event code="335" threshold="245"/>
-    <response_event code="341" threshold="30000"/>
-    <response_event code="342" threshold="30000"/>
-    <response_event code="343" threshold="30000"/>
-    <response_event code="344" threshold="30000"/>
-    <response_event code="345" threshold="30000"/>
-    <response_event code="346" threshold="30000"/>
-    <response_event code="347" threshold="30000"/>
-    <response_event code="410" threshold="245"/>
-    <response_event code="411" threshold="1000"/>
-    <response_event code="426" threshold="1000"/>
-    <response_event code="427" threshold="1000"/>
-    <response_event code="428" threshold="1000"/>
-    <response_event code="442" threshold="1000"/>
-    <response_event code="443" threshold="1000"/>
-    <response_event code="444" threshold="1000"/>
-    <response_event code="445" threshold="1000"/>
-    <response_event code="486" threshold="1000"/>
-    <response_event code="487" threshold="1000"/>
-    <response_event code="488" threshold="1000"/>
-    <response_event code="489" threshold="1000"/>
-    <response_event code="1027" threshold="1000"/>
-    <response_event code="1047" threshold="1000"/>
-    <response_event_new code="441" threshold="1000"/>
-    <response_event_new code="1025" threshold="1000"/>
-    <response_event_new code="1026" threshold="1000"/>
-    <response_event_new code="1028" threshold="1000"/>
-    <response_event_new code="1029" threshold="1000"/>
-    <response_event_new code="1030" threshold="1000"/>
-    <response_event_new code="1031" threshold="1000"/>
-    <response_event_new code="1032" threshold="1000"/>
-    <response_event_new code="1033" threshold="1000"/>
-    <response_event_new code="1034" threshold="1000"/>
-    <response_event_new code="1035" threshold="1000"/>
-    <response_event_new code="1036" threshold="1000"/>
-    <response_event_new code="1037" threshold="1000"/>
-    <response_event_new code="1038" threshold="1000"/>
-    <response_event_new code="1039" threshold="1000"/>
-    <response_event_new code="1040" threshold="1000"/>
-    <response_event_new code="1041" threshold="1000"/>
-    <response_event_new code="1042" threshold="1000"/>
-    <response_event_new code="1043" threshold="1000"/>
-    <response_event_new code="1044" threshold="1000"/>
-    <response_event_new code="1045" threshold="1000"/>
-    <response_event_new code="1046" threshold="1000"/>
-    <response_event_new code="1048" threshold="1000"/>
-    <response_event_new code="1049" threshold="1000"/>
-    <response_event_new code="1050" threshold="1000"/>
-    <response_event_new code="1051" threshold="1000"/>
-    <response_event_new code="1052" threshold="1000"/>
-    <response_event_new code="1053" threshold="1000"/>
-    <response_event_new code="1054" threshold="1000"/>
-    <response_event_new code="1055" threshold="1000"/>
-    <response_event_new code="1056" threshold="1000"/>
-    <response_event_new code="1057" threshold="1000"/>
-    <response_event_new code="1058" threshold="1000"/>
-    <response_event_new code="1059" threshold="1000"/>
-    <response_event_new code="1060" threshold="1000"/>
-    <response_event_new code="1061" threshold="1000"/>
-    <response_event_new code="1062" threshold="1000"/>
-    <response_event_new code="1063" threshold="1000"/>
-    <response_event_new code="1064" threshold="1000"/>
-    <response_event_new code="1065" threshold="1000"/>
-    <response_event_new code="1066" threshold="1000"/>
-    <response_event_new code="1067" threshold="1000"/>
-    <response_event_new code="1068" threshold="1000"/>
-    <response_event_new code="1069" threshold="1000"/>
-    <response_event_new code="1070" threshold="1000"/>
-    <response_event_new code="1071" threshold="1000"/>
-    <response_event_new code="1072" threshold="2000"/>
+    <trace_threshold name="COLD_LAUNCH_TIME" threshold="3000" threshold_high="2500" threshold_middle="3000" threshold_low="4000"/>
+    <trace_threshold name="WARM_LAUNCH_TIME" threshold="2000" threshold_high="1500" threshold_middle="2000" threshold_low="2500"/>
+    <trace_threshold name="HOT_LAUNCH_TIME" threshold="2000" threshold_high="1500" threshold_middle="2000" threshold_low="2500"/>
+    <trace_threshold name="SWITCH_LAUNCH_TIME" threshold="800" threshold_high="600" threshold_middle="800" threshold_low="1000"/>
+    <trace_threshold name="SWITCH_LAUNCH_TIME_AFTER_COLD" threshold="3000" threshold_high="2500" threshold_middle="3000" threshold_low="4000"/>
+    <trace_threshold name="BACK_LAUNCH_TIME" threshold="300" threshold_high="245" threshold_middle="300" threshold_low="400"/>
+    <trace_threshold name="HOME_LAUNCH_TIME" threshold="300" threshold_high="245" threshold_middle="300" threshold_low="400"/>
+    <trace_threshold name="COLD_STARTING_WINDOW" threshold="300" threshold_high="245" threshold_middle="300" threshold_low="400"/>
+    <trace_threshold name="WARM_STARTING_WINDOW" threshold="300" threshold_high="245" threshold_middle="300" threshold_low="400"/>
+    <trace_threshold name="HOT_STARTING_WINDOW" threshold="300" threshold_high="245" threshold_middle="300" threshold_low="400"/>
+    <trace_threshold name="EVENT_ID_APP_JANK_FAULT" threshold="167" threshold_high="120" threshold_middle="167" threshold_low="220"/>
+    <trace_threshold name="EVENT_ID_ANIMATION_JANK_FAULT" threshold="96" threshold_high="80" threshold_middle="96" threshold_low="120"/>
     <base_scene coding="258" name="HOME_TO_RECENTS_ANIMATION" dump="com.miui.home"/>
     <base_scene coding="260" name="APP_TO_RECENTS_ANIMATION" dump="com.miui.home"/>
     <base_scene coding="262" name="RECENTS_SCROLLING_ANIMATION" dump="com.miui.home"/>
@@ -141,56 +69,57 @@
     <base_scene coding="292" name="KEYGUARD_RHOMBUS_SCREEN_OFF_JANK" dump="com.android.systemui"/>
     <base_scene coding="293" name="KEYGUARD_MAGAZINE_SCREEN_ON_JANK" dump="com.android.systemui"/>
     <base_scene coding="294" name="KEYGUARD_MAGAZINE_SCREEN_OFF_JANK" dump="com.android.systemui"/>
-    <base_scene coding="296" name="HOME_START_APP_ANIMATION_RESPONSE" dump="com.miui.home"/>
+    <base_scene coding="296" name="HOME_START_APP_ANIMATION_RESPONSE" dump="com.miui.home" response_threshold="245" response_threshold_high="245" response_threshold_middle="300" response_threshold_low="400" response_only="true" response_mode="paired"/>
     <base_scene coding="297" name="UNLOCK_ANIMATION" dump="com.miui.home"/>
     <base_scene coding="299" name="CONTACTDETAIL_LOADER_DATA" />
     <base_scene coding="300" name="CONTACTDETAIL_VIEW_INFLATED" />
     <base_scene coding="301" name="CONTACTDETAIL_PHOTO" />
     <base_scene coding="302" name="CONTACTDETAIL_UPDATEPHOTO" />
     <base_scene coding="303" name="CONTACTDETAIL_SHOWQRCODE" />
-    <base_scene coding="304" name="TWELVEKEY_START_DELAY" dump="com.android.contacts"/>
+    <base_scene coding="304" name="TWELVEKEY_START_DELAY" dump="com.android.contacts" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="paired"/>
     <base_scene coding="305" name="TWELVEKEY_FLUENCY" dump="com.android.contacts"/>
     <base_scene coding="306" name="TWELVEKEY_DIALERPAD_SHOW" dump="com.android.contacts"/>
-    <base_scene coding="307" name="CONTROL_CENTER_CLICK_MUTE_LATENCY" dump="com.android.systemui"/>
-    <base_scene coding="308" name="CONTROL_CENTER_CLICK_BLUETOOTH_LATENCY" dump="com.android.systemui"/>
-    <base_scene coding="309" name="CONTROL_CENTER_CLICK_CELL_LATENCY" dump="com.android.systemui"/>
-    <base_scene coding="310" name="CONTROL_CENTER_CLICK_WIFI_LATENCY" dump="com.android.systemui"/>
-    <base_scene coding="311" name="CONTROL_CENTER_CLICK_AIRPLANEMODE_LATENCY" dump="com.android.systemui"/>
-    <base_scene coding="314" name="SLIDE_BAR_SWITCH_APP_RESPONSE" dump="com.miui.home"/>
-    <base_scene coding="315" name="RECENT_SWIPE_REMOVE_APP_RESPONSE" dump="com.miui.home"/>
-    <base_scene coding="316" name="SWIPE_UP_TO_RECENT_RESPONSE" dump="com.miui.home"/>
+    <base_scene coding="307" name="CONTROL_CENTER_CLICK_MUTE_LATENCY" dump="com.android.systemui" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="paired"/>
+    <base_scene coding="308" name="CONTROL_CENTER_CLICK_BLUETOOTH_LATENCY" dump="com.android.systemui" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="paired"/>
+    <base_scene coding="309" name="CONTROL_CENTER_CLICK_CELL_LATENCY" dump="com.android.systemui" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="paired"/>
+    <base_scene coding="310" name="CONTROL_CENTER_CLICK_WIFI_LATENCY" dump="com.android.systemui" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="paired"/>
+    <base_scene coding="311" name="CONTROL_CENTER_CLICK_AIRPLANEMODE_LATENCY" dump="com.android.systemui" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="paired"/>
+    <base_scene coding="314" name="SLIDE_BAR_SWITCH_APP_RESPONSE" dump="com.miui.home" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="paired"/>
+    <base_scene coding="315" name="RECENT_SWIPE_REMOVE_APP_RESPONSE" dump="com.miui.home" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="paired"/>
+    <base_scene coding="316" name="SWIPE_UP_TO_RECENT_RESPONSE" dump="com.miui.home" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="paired"/>
     <base_scene coding="317" name="APP_TO_RECENT_ANIMATION" dump="com.miui.home"/>
     <base_scene coding="318" name="HOME_TO_RECENT_ANIMATION" dump="com.miui.home"/>
     <base_scene coding="319" name="FULL_APP_TO_HOME_ANIMATION" dump="com.miui.home"/>
     <base_scene coding="320" name="NAVIGATION_APP_TO_HOME_ANIMATION" dump="com.miui.home"/>
     <base_scene coding="321" name="HOME_START_APP_ANIMATION" dump="com.miui.home"/>
-    <base_scene coding="323" name="CONTROL_CENTER_EXPAND_LATENCY" dump="com.android.systemui"/>
+    <base_scene coding="322" name="GESTURE_APP_MOVE" />
+    <base_scene coding="323" name="CONTROL_CENTER_EXPAND_LATENCY" dump="com.android.systemui" response_threshold="245" response_threshold_high="245" response_threshold_middle="300" response_threshold_low="400" response_only="true" response_mode="paired"/>
     <base_scene coding="324" name="CONTROL_CENTER_EXPAND_JANK" dump="com.android.systemui"/>
-    <base_scene coding="325" name="CONTROL_CENTER_COLLAPSE_LATENCY" dump="com.android.systemui"/>
+    <base_scene coding="325" name="CONTROL_CENTER_COLLAPSE_LATENCY" dump="com.android.systemui" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1200" response_only="true" response_mode="paired"/>
     <base_scene coding="326" name="CONTROL_CENTER_COLLAPSE_JANK" dump="com.android.systemui"/>
-    <base_scene coding="330" name="EXPAND_NOTIFICATION_PANEL_RESPOND" dump="com.android.systemui"/>
-    <base_scene coding="331" name="COLLAPSE_NOTIFICATION_PANEL_RESPOND" dump="com.android.systemui"/>
+    <base_scene coding="330" name="EXPAND_NOTIFICATION_PANEL_RESPOND" dump="com.android.systemui" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="paired"/>
+    <base_scene coding="331" name="COLLAPSE_NOTIFICATION_PANEL_RESPOND" dump="com.android.systemui" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="paired"/>
     <base_scene coding="332" name="ALARM_LOADER_DATA" dump="com.android.deskclock"/>
     <base_scene coding="333" name="WORLD_CLOCK_LOADER_DATA" dump="com.android.deskclock"/>
     <base_scene coding="334" name="ALARM_DIALOG_SHOW" />
-    <base_scene coding="335" name="ALARM_LIST_START_DELAY" dump="com.android.deskclock"/>
+    <base_scene coding="335" name="ALARM_LIST_START_DELAY" dump="com.android.deskclock" response_threshold="1500" response_threshold_high="1500" response_threshold_middle="2000" response_threshold_low="2500" response_only="true" response_mode="paired"/>
     <base_scene coding="336" name="ALARM_LIST_FLUENCY" dump="com.android.deskclock"/>
     <base_scene coding="337" name="ALARM_DIALOG_HIDE" />
     <base_scene coding="338" name="SETTING_WALLPAPER_LIST_FLUENCY" />
     <base_scene coding="339" name="THEME_DETAIL_RECOMMEND_LIST_VIEW_FLUENCY" />
     <base_scene coding="340" name="HOMEPAGE_RECOMMEND_LIST_VIEW_FLUENCY" />
-    <base_scene coding="341" name="GALLERY_HOME_PAGE_INITIALIZATION_TIME" dump="com.miui.gallery"/>
-    <base_scene coding="342" name="GALLERY_HOME_PAGE_DATA_LOAD_FLUENCY" dump="com.miui.gallery"/>
-    <base_scene coding="343" name="GALLERY_HOME_PAGE_DATA_SHOW_FLUENCYT" dump="com.miui.gallery"/>
-    <base_scene coding="344" name="GALLERY_INTERNAL_PHOTO_PAGE_DATA_SHOW_FLUENCY" dump="com.miui.gallery"/>
-    <base_scene coding="345" name="GALLERY_EXTERNAL_PHOTO_PAGE_DATA_LOAD_TIME" dump="com.miui.gallery"/>
-    <base_scene coding="346" name="GALLERY_EXTERNAL_PHOTO_PAGE_INITIALIZATION_TIME" dump="com.miui.gallery"/>
-    <base_scene coding="347" name="GALLERY_EXTERNAL_PHOTO_PAGE_DATA_SHOW_FLUENCY" dump="com.miui.gallery"/>
+    <base_scene coding="341" name="GALLERY_HOME_PAGE_INITIALIZATION_TIME" dump="com.miui.gallery" response_threshold="1500" response_threshold_high="1500" response_threshold_middle="2000" response_threshold_low="2500" response_only="true" response_mode="paired"/>
+    <base_scene coding="342" name="GALLERY_HOME_PAGE_DATA_LOAD_FLUENCY" dump="com.miui.gallery" response_threshold="1500" response_threshold_high="1500" response_threshold_middle="2000" response_threshold_low="2500" response_only="true" response_mode="paired"/>
+    <base_scene coding="343" name="GALLERY_HOME_PAGE_DATA_SHOW_FLUENCYT" dump="com.miui.gallery" response_threshold="1500" response_threshold_high="1500" response_threshold_middle="2000" response_threshold_low="2500" response_only="true" response_mode="paired"/>
+    <base_scene coding="344" name="GALLERY_INTERNAL_PHOTO_PAGE_DATA_SHOW_FLUENCY" dump="com.miui.gallery" response_threshold="1500" response_threshold_high="1500" response_threshold_middle="2000" response_threshold_low="2500" response_only="true" response_mode="paired"/>
+    <base_scene coding="345" name="GALLERY_EXTERNAL_PHOTO_PAGE_DATA_LOAD_TIME" dump="com.miui.gallery" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="paired"/>
+    <base_scene coding="346" name="GALLERY_EXTERNAL_PHOTO_PAGE_INITIALIZATION_TIME" dump="com.miui.gallery" response_threshold="1500" response_threshold_high="1500" response_threshold_middle="2000" response_threshold_low="2500" response_only="true" response_mode="paired"/>
+    <base_scene coding="347" name="GALLERY_EXTERNAL_PHOTO_PAGE_DATA_SHOW_FLUENCY" dump="com.miui.gallery" response_threshold="1500" response_threshold_high="1500" response_threshold_middle="2000" response_threshold_low="2500" response_only="true" response_mode="paired"/>
     <base_scene coding="348" name="IME_ANIMATION_SHOW" />
     <base_scene coding="349" name="IME_ANIMATION_HIDE" />
     <base_scene coding="355" name="VOLUME_PAGE_EXPANDED" />
     <base_scene coding="356" name="WONDER_BROAD_PAGE_EXPANDED" />
-    <base_scene coding="357" name="SWITCH_MULTI_ISLANDS" dump="com.android.systemui"/>
+    <base_scene coding="357" name="ISLAND_STATE_CHANGE_ANIMATION" dump="com.android.systemui"/>
     <base_scene coding="358" name="ISLAND_OPEN_APP_JANK" dump="com.android.systemui"/>
     <base_scene coding="359" name="ISLAND_CLOSE_APP_JANK" dump="com.android.systemui"/>
     <base_scene coding="360" name="ISLAND_OPEN_FREEFORM_JANK" dump="com.android.systemui"/>
@@ -227,8 +156,10 @@
     <base_scene coding="391" name="IconDragStartAnimation" />
     <base_scene coding="392" name="IconDragHideAnimation" />
     <base_scene coding="393" name="IconDragResizeAnimation" />
-    <base_scene coding="410" name="CONTROL_CENTER_ENTER_SECONDARY_RESPONSE" />
-    <base_scene coding="411" name="CONTROL_CENTER_ENTER_SECONDARY_ANIMATION" />
+    <base_scene coding="400" name="CONTROL_CENTER_SLIDER_PRESS_ANIM_JANK" />
+    <base_scene coding="403" name="VOLUME_PANEL_VOLUME_CHANGE_ANIM_JANK" />
+    <base_scene coding="410" name="CONTROL_CENTER_ENTER_SECONDARY_RESPONSE" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="paired"/>
+    <base_scene coding="411" name="CONTROL_CENTER_ENTER_SECONDARY_ANIMATION" response_threshold="1500" response_threshold_high="1500" response_threshold_middle="2000" response_threshold_low="2500" response_only="true" response_mode="paired"/>
     <base_scene coding="412" name="SIDE_TOOLBOX_APPEAR" />
     <base_scene coding="413" name="SUBSCREEN_DRAG_ASSIST_ANIM_JANK" />
     <base_scene coding="414" name="SUBSCREEN_DRAG_CAMERA_ANIM_JANK" />
@@ -236,17 +167,17 @@
     <base_scene coding="416" name="SUBSCREEN_SHOW_PIN_ANIM_JANK" />
     <base_scene coding="417" name="SUBSCREEN_CLOSE_CAMERA_ANIM_JANK" />
     <base_scene coding="418" name="SUBSCREEN_COLLAPSE_ASSIST_ANIM_JANK" />
-    <base_scene coding="419" name="SUBSCREEN_SWITCH_WALLPAPER_ANIM_JANK" />
+    <base_scene coding="419" name="SUBSCREEN_SWITCH_WALLPAPER_ANIM_JANK" surface_jank="true" />
     <base_scene coding="420" name="SUBSCREEN_SWITCH_ASSIST_ANIM_JANK" />
-    <base_scene coding="421" name="SUBSCREEN_LONG_CLICK_WALLPAPER_EDIT_ENTER_ANIM_JANK" />
+    <base_scene coding="421" name="SUBSCREEN_LONG_CLICK_WALLPAPER_EDIT_ENTER_ANIM_JANK" surface_jank="true" />
     <base_scene coding="422" name="SUBSCREEN_SWITCH_CASE_GAME_CENTER_ANIM_JANK" />
     <base_scene coding="423" name="SUBSCREEN_SWITCH_CASE_ANIM_JANK" />
     <base_scene coding="424" name="SUBSCREEN_SWITCH_CASE_OFF_ANIM_JANK" />
     <base_scene coding="425" name="SUBSCREEN_SWITCH_AOD_POWER_ANIM_JANK" />
-    <base_scene coding="426" name="WALLPAPER_UNLOCK_JANK_1" />
-    <base_scene coding="427" name="WALLPAPER_UNLOCK_JANK_2" />
-    <base_scene coding="428" name="WALLPAPER_SCREEN_ON_JANK_1" />
-    <base_scene coding="429" name="WALLPAPER_LAUNCHER_JANK_1" />
+    <base_scene coding="426" name="WALLPAPER_UNLOCK_JANK_1" surface_jank="true"/>
+    <base_scene coding="427" name="WALLPAPER_UNLOCK_JANK_2" surface_jank="true"/>
+    <base_scene coding="428" name="WALLPAPER_SCREEN_ON_JANK_1" surface_jank="true"/>
+    <base_scene coding="429" name="WALLPAPER_LAUNCHER_JANK_1" surface_jank="true" />
     <base_scene coding="431" name="SUBSCREEN_CLOSE_CAMERA_DRAG_UP_ANIM_JANK" />
     <base_scene coding="432" name="SUBSCREEN_SWITCH_CASE_GAME_CENTER_EXIT_ANIM_JANK" />
     <base_scene coding="433" name="NOTIFICATION_PANEL_OPEN_APP_JANK" />
@@ -257,11 +188,11 @@
     <base_scene coding="438" name="ISLAND_SHOW_SMALL_ISLAND_JANK" />
     <base_scene coding="439" name="ISLAND_CLOSE_SMALL_ISLAND_JANK" />
     <base_scene coding="440" name="ISLAND_SWITCH_SMALL_TO_BIG_JANK" />
-    <base_scene coding="441" name="KEYGUARDEDITOR_OPEN_PICKER_LATENCY" />
-    <base_scene coding="442" name="KEYGUARDEDITOR_HORIZONTAL_MOVE_JANK" />
-    <base_scene coding="443" name="KEYGUARDEDITOR_VERTICAL_MOVE_JANK" />
-    <base_scene coding="444" name="KEYGUARDEDITOR_OPEN_TEMPLATEVIEW_JANK" />
-    <base_scene coding="445" name="KEYGUARDEDITOR_CLOSE_TEMPLATEVIEW_JANK" />
+    <base_scene coding="441" name="KEYGUARDEDITOR_OPEN_PICKER_LATENCY" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="direct"/>
+    <base_scene coding="442" name="KEYGUARDEDITOR_HORIZONTAL_MOVE_JANK"/>
+    <base_scene coding="443" name="KEYGUARDEDITOR_VERTICAL_MOVE_JANK"/>
+    <base_scene coding="444" name="KEYGUARDEDITOR_OPEN_TEMPLATEVIEW_JANK"/>
+    <base_scene coding="445" name="KEYGUARDEDITOR_CLOSE_TEMPLATEVIEW_JANK"/>
     <base_scene coding="446" name="CONTROL_CENTER_CLICK_NIGHTMODE_JANK" />
     <base_scene coding="447" name="CONTROL_CENTER_SLIDE_BRIGHTNESS_JANK" />
     <base_scene coding="448" name="CONTROL_CENTER_SLIDE_VOLUME_JANK" />
@@ -302,11 +233,11 @@
     <base_scene coding="483" name="KEYGUARD_OVERSIZEA_SCREEN_OFF_JANK" />
     <base_scene coding="484" name="KEYGUARD_SHORTCUT_OPEN_JANK" />
     <base_scene coding="485" name="KEYGUARD_SHORTCUT_CLOSE_JANK" />
-    <base_scene coding="486" name="KEYGUARDEDITOR_OPEN_EDITORACTIVITY_UNLOCKED_ENTER_JANK" />
-    <base_scene coding="487" name="KEYGUARDEDITOR_OPEN_EDITORACTIVITY_LOCKED_UNLOCK_JANK" />
-    <base_scene coding="488" name="KEYGUARDEDITOR_OPEN_EDITORACTIVITY_LOCKED_ENTER_JANK" />
-    <base_scene coding="489" name="KEYGUARDEDITOR_CLOSE_EDITORACTIVITY_JANK" />
-    <base_scene coding="490" name="SUBSCREEN_CLICK_WALLPAPER_EDIT_EXIT_ANIM_JANK" />
+    <base_scene coding="486" name="KEYGUARDEDITOR_OPEN_EDITORACTIVITY_UNLOCKED_ENTER_JANK"/>
+    <base_scene coding="487" name="KEYGUARDEDITOR_OPEN_EDITORACTIVITY_LOCKED_UNLOCK_JANK"/>
+    <base_scene coding="488" name="KEYGUARDEDITOR_OPEN_EDITORACTIVITY_LOCKED_ENTER_JANK"/>
+    <base_scene coding="489" name="KEYGUARDEDITOR_CLOSE_EDITORACTIVITY_JANK"/>
+    <base_scene coding="490" name="SUBSCREEN_CLICK_WALLPAPER_EDIT_EXIT_ANIM_JANK" surface_jank="true" />
     <base_scene coding="491" name="NOTIFICATION_SHADE_SCROLL_FLING_BACK_JANK" />
     <base_scene coding="492" name="NOTIFICATION_SWITCH_TO_CONTROL_CENTER_JANK" />
     <base_scene coding="493" name="CONTROL_CENTER_SWITCH_TO_NOTIFICATION_JANK" />
@@ -314,13 +245,21 @@
     <base_scene coding="495" name="ISLAND_SWIPE_IN_SMALL_JANK" />
     <base_scene coding="496" name="ISLAND_SWIPE_IN_EXPAND_JANK" />
     <base_scene coding="497" name="CONTROL_CENTER_SECONDARY_SLIDE_BRIGHTNESS_JANK" />
+    <base_scene coding="498" name="APP_SECONDARY_EXPAND_JANK" fluency_policy="TransitionJank" />
+    <base_scene coding="500" name="QUICK_SEARCH_BOX_HOMEPAGE_DRAG_ANIM_JANK" />
+    <base_scene coding="501" name="NOTIFICATION_HEADS_UP_APPEAR_JANK" />
+    <base_scene coding="502" name="NOTIFICATION_HEADS_UP_DISAPPEAR_JANK" />
+    <base_scene coding="503" name="NOTIFICATION_SHADE_ANIMATION" />
+    <base_scene coding="504" name="NOTIFICATION_MEDIA_ALBUM_FLIP" />
+    <base_scene coding="506" name="MULTI_SPLIT_ENTER_QUICK_VIEW_MODE_JANK" />
+    <base_scene coding="507" name="MULTI_SPLIT_EXIT_QUICK_VIEW_MODE_JANK" />
     <base_scene coding="513" name="STARTUP_APP" dump="com.miui.home"/>
     <base_scene coding="514" name="EXIT_APP" dump="com.miui.home"/>
     <base_scene coding="515" name="SWITCH_ACTIVITY" />
     <base_scene coding="516" name="SCROLLING" />
     <base_scene coding="517" name="SCREEN_TURNING_ON" dump="com.android.systemui"/>
     <base_scene coding="518" name="SCREEN_TURNING_OFF" />
-    <base_scene coding="519" name="SCREEN_ROTATION_ANIMATION" />
+    <base_scene coding="519" name="SCREEN_ROTATION_ANIMATION" fluency_policy="TransitionJank" />
     <base_scene coding="520" name="HOT_START" />
     <base_scene coding="521" name="WARM_START" />
     <base_scene coding="522" name="ANIMATION" />
@@ -329,6 +268,14 @@
     <base_scene coding="525" name="SMARTWINDOW_ANIMATION" />
     <base_scene coding="526" name="RECENTS_ANIMATION" />
     <base_scene coding="527" name="REMOTE_ANIMATION" />
+    <base_scene coding="528" name="SYSTEM_SCROLL" />
+    <base_scene coding="529" name="SYSTEM_FLING" />
+    <base_scene coding="530" name="FOCUS_WINDOW_CHANGE" />
+    <base_scene coding="531" name="PROCESS_START" />
+    <base_scene coding="532" name="PROCESS_DIED" />
+    <base_scene coding="533" name="FOREGROUND_ACTIVITY_CHANGED" />
+    <base_scene coding="534" name="APP_SCROLLER_SCENARIO" />
+    <base_scene coding="535" name="APP_FLING_SCENARIO" />
     <base_scene coding="769" name="NOTIFICATION_SHADE_EXPAND_COLLAPSE" dump="com.android.systemui"/>
     <base_scene coding="771" name="NOTIFICATION_SHADE_SCROLL_FLING" dump="com.android.systemui"/>
     <base_scene coding="772" name="NOTIFICATION_SHADE_ROW_EXPAND" dump="com.android.systemui"/>
@@ -364,7 +311,7 @@
     <base_scene coding="802" name="SHADE_APP_LAUNCH_FROM_SETTINGS_BUTTON" />
     <base_scene coding="803" name="STATUS_BAR_APP_LAUNCH_FROM_CALL_CHIP" />
     <base_scene coding="804" name="PIP_TRANSITION" />
-    <base_scene coding="805" name="WALLPAPER_TRANSITION" />
+    <base_scene coding="805" name="WALLPAPER_TRANSITION" surface_jank="true" />
     <base_scene coding="806" name="USER_SWITCH" />
     <base_scene coding="807" name="SPLASHSCREEN_AVD" />
     <base_scene coding="808" name="SPLASHSCREEN_EXIT_ANIM" />
@@ -399,6 +346,7 @@
     <base_scene coding="837" name="LAUNCHER_CLOSE_ALL_APPS_TO_HOME" dump="com.miui.home"/>
     <base_scene coding="839" name="LOCKSCREEN_CLOCK_MOVE_ANIMATION" dump="com.miui.home"/>
     <base_scene coding="840" name="LAUNCHER_OPEN_SEARCH_RESULT" dump="com.miui.home"/>
+    <base_scene coding="841" name="NOTIFICATION_HEAD_UP_ENTER_MINI_WINDOW_JANK" />
     <base_scene coding="847" name="LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK" dump="com.miui.home"/>
     <base_scene coding="849" name="IME_INSETS_SHOW_ANIMATION" />
     <base_scene coding="850" name="IME_INSETS_HIDE_ANIMATION" />
@@ -449,64 +397,250 @@
     <base_scene coding="897" name="DEFAULT_TASK_TO_TASK_ANIMATION" dump="com.android.systemui"/>
     <base_scene coding="898" name="DESKTOP_MODE_MOVE_WINDOW_TO_DISPLAY" />
     <base_scene coding="899" name="STATUS_BAR_APP_RETURN_TO_CALL_CHIP" />
-    <base_scene coding="1025" name="FREEFORM_OPEN_LATENCY" />
-    <base_scene coding="1026" name="FREEFORM_CLOSE_LATENCY" />
-    <base_scene coding="1027" name="MINI_FREEFORM_CLICK_LATENCY" />
-    <base_scene coding="1028" name="SUBSCREEN_SWITCH_CASE_ANIM_LATENCY" />
-    <base_scene coding="1029" name="SUBSCREEN_SHOW_PIN_MAIN_LATENCY" />
-    <base_scene coding="1030" name="SUBSCREEN_DRAG_ASSIST_LATENCY" />
-    <base_scene coding="1031" name="SUBSCREEN_LONG_CLICK_WALLPAPER_EDIT_ENTER_LATENCY" />
-    <base_scene coding="1032" name="SUBSCREEN_DRAG_CAMERA_LATENCY" />
-    <base_scene coding="1033" name="SUBSCREEN_CLICK_WALLPAPER_EDIT_EXIT_LATENCY" />
-    <base_scene coding="1034" name="WALLPAPER_UNLOCK_LATENCY_1" />
-    <base_scene coding="1035" name="WALLPAPER_SCREEN_ON_LATENCY_1" />
-    <base_scene coding="1036" name="NOTIFICATION_PANEL_OPEN_APP_LATENCY" />
-    <base_scene coding="1037" name="NOTIFICATION_APP_START_LATENCY" />
-    <base_scene coding="1038" name="ISLAND_OPEN_APP_LATENCY" />
-    <base_scene coding="1039" name="ISLAND_CLOSE_APP_LATENCY" />
-    <base_scene coding="1040" name="ISLAND_SHOW_ISLAND_LATENCY" />
-    <base_scene coding="1041" name="ISLAND_CLOSE_ISLAND_LATENCY" />
-    <base_scene coding="1042" name="ISLAND_SHOW_EXPAND_LATENCY" />
-    <base_scene coding="1043" name="ISLAND_CLOSE_EXPAND_LATENCY" />
-    <base_scene coding="1044" name="ISLAND_SWITCH_ISLAND_EXPAND_LATENCY" />
-    <base_scene coding="1045" name="NOTIFICATION_SHADE_CLEAR_ALL_LATENCY" />
-    <base_scene coding="1046" name="NOTIFICATION_SHADE_SCROLL_FLING_LATENCY" />
-    <base_scene coding="1047" name="CONTROL_CENTER_CLICK_SETTINGS_LATENCY" />
-    <base_scene coding="1048" name="CONTROL_CENTER_ENTER_WIFI_SECONDARY_LATENCY" />
-    <base_scene coding="1049" name="CONTROL_CENTER_EXIT_WIFI_SECONDARY_LATENCY" />
-    <base_scene coding="1050" name="CONTROL_CENTER_ENTER_CELL_SECONDARY_LATENCY" />
-    <base_scene coding="1051" name="CONTROL_CENTER_EXIT_CELL_SECONDARY_LATENCY" />
-    <base_scene coding="1052" name="CONTROL_CENTER_ENTER_MEDIA_SECONDARY_LATENCY" />
-    <base_scene coding="1053" name="CONTROL_CENTER_EXIT_MEDIA_SECONDARY_LATENCY" />
-    <base_scene coding="1054" name="CONTROL_CENTER_ENTER_BT_SECONDARY_LATENCY" />
-    <base_scene coding="1055" name="CONTROL_CENTER_EXIT_BT_SECONDARY_LATENCY" />
-    <base_scene coding="1056" name="CONTROL_CENTER_ENTER_BRIGHTNESS_SECONDARY_LATENCY" />
-    <base_scene coding="1057" name="CONTROL_CENTER_EXIT_BRIGHTNESS_SECONDARY_LATENCY" />
-    <base_scene coding="1058" name="CONTROL_CENTER_ENTER_VOLUME_SECONDARY_LATENCY" />
-    <base_scene coding="1059" name="CONTROL_CENTER_EXIT_VOLUME_SECONDARY_LATENCY" />
-    <base_scene coding="1060" name="CONTROL_CENTER_ENTER_EDIT_PANEL_LATENCY" />
-    <base_scene coding="1061" name="CONTROL_CENTER_EXIT_EDIT_PANEL_LATENCY" />
-    <base_scene coding="1062" name="VOLUME_PANEL_SHOW_LATENCY" />
-    <base_scene coding="1063" name="VOLUME_PANEL_HIDE_LATENCY" />
-    <base_scene coding="1064" name="VOLUME_PANEL_ENTER_SECONDARY_LATENCY" />
-    <base_scene coding="1065" name="VOLUME_PANEL_EXIT_SECONDARY_LATENCY" />
-    <base_scene coding="1066" name="KEYGUARD_PASSWORD_UNLOCK_COMPLETE_LATENCY" />
-    <base_scene coding="1067" name="KEYGUARD_FACE_UNLOCK_COMPLETE_LATENCY" />
-    <base_scene coding="1068" name="KEYGUARD_FINGEER_UNLOCK_COMPLETE_LATENCY" />
-    <base_scene coding="1069" name="KEYGUARD_SCREEN_OFF_COMPLETE_LATENCY" />
-    <base_scene coding="1070" name="KEYGUARD_SCREEN_ON_COMPLETE_LATENCY" />
-    <base_scene coding="1071" name="KEYGUARDEDITOR_CLOSE_EDITORACTIVITY_LATENCY" />
-    <base_scene coding="1072" name="KEYGUARDEDITOR_APPLY_EDITORACTIVITY_LATENCY" />
-    <fps_abnormal_event code="260" enable="Y"/>
-    <fps_abnormal_event code="272" enable="Y"/>
-    <fps_abnormal_event code="276" enable="Y"/>
-    <fps_abnormal_event code="278" enable="Y"/>
-    <fps_abnormal_event code="280" enable="Y"/>
-    <fps_abnormal_event code="317" enable="Y"/>
-    <fps_abnormal_event code="319" enable="Y"/>
-    <fps_abnormal_event code="320" enable="Y"/>
-    <fps_abnormal_event code="321" enable="Y"/>
-    <fps_abnormal_event code="776" enable="Y"/>
-    <fps_abnormal_event code="777" enable="Y"/>
-    <fps_abnormal_event code="778" enable="Y"/>
+    <base_scene coding="1025" name="FREEFORM_OPEN_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1200" response_only="true" response_mode="direct"/>
+    <base_scene coding="1026" name="FREEFORM_CLOSE_LATENCY" response_threshold="500" response_threshold_high="500" response_threshold_middle="800" response_threshold_low="1000" response_only="true" response_mode="direct"/>
+    <base_scene coding="1027" name="MINI_FREEFORM_CLICK_LATENCY" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="paired"/>
+    <base_scene coding="1028" name="SUBSCREEN_SWITCH_CASE_ANIM_LATENCY" response_threshold="1500" response_threshold_high="1500" response_threshold_middle="2000" response_threshold_low="2500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1029" name="SUBSCREEN_SHOW_PIN_MAIN_LATENCY" response_threshold="500" response_threshold_high="500" response_threshold_middle="800" response_threshold_low="1000" response_only="true" response_mode="direct"/>
+    <base_scene coding="1030" name="SUBSCREEN_DRAG_ASSIST_LATENCY" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="direct"/>
+    <base_scene coding="1031" name="SUBSCREEN_LONG_CLICK_WALLPAPER_EDIT_ENTER_LATENCY" response_threshold="245" response_threshold_high="245" response_threshold_middle="300" response_threshold_low="400" response_only="true" response_mode="direct"/>
+    <base_scene coding="1032" name="SUBSCREEN_DRAG_CAMERA_LATENCY" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="direct"/>
+    <base_scene coding="1033" name="SUBSCREEN_CLICK_WALLPAPER_EDIT_EXIT_LATENCY" response_threshold="500" response_threshold_high="500" response_threshold_middle="800" response_threshold_low="1000" response_only="true" response_mode="direct"/>
+    <base_scene coding="1034" name="WALLPAPER_UNLOCK_LATENCY_1" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="direct"/>
+    <base_scene coding="1035" name="WALLPAPER_SCREEN_ON_LATENCY_1" response_threshold="1500" response_threshold_high="1500" response_threshold_middle="2000" response_threshold_low="2500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1036" name="NOTIFICATION_PANEL_OPEN_APP_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1037" name="NOTIFICATION_APP_START_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1038" name="ISLAND_OPEN_APP_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1039" name="ISLAND_CLOSE_APP_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1040" name="ISLAND_SHOW_ISLAND_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1041" name="ISLAND_CLOSE_ISLAND_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1042" name="ISLAND_SHOW_EXPAND_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1043" name="ISLAND_CLOSE_EXPAND_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1044" name="ISLAND_SWITCH_ISLAND_EXPAND_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1045" name="NOTIFICATION_SHADE_CLEAR_ALL_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1046" name="NOTIFICATION_SHADE_SCROLL_FLING_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1047" name="CONTROL_CENTER_CLICK_SETTINGS_LATENCY" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="paired"/>
+    <base_scene coding="1048" name="CONTROL_CENTER_ENTER_WIFI_SECONDARY_LATENCY" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="direct"/>
+    <base_scene coding="1049" name="CONTROL_CENTER_EXIT_WIFI_SECONDARY_LATENCY" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="direct"/>
+    <base_scene coding="1050" name="CONTROL_CENTER_ENTER_CELL_SECONDARY_LATENCY" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="direct"/>
+    <base_scene coding="1051" name="CONTROL_CENTER_EXIT_CELL_SECONDARY_LATENCY" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="direct"/>
+    <base_scene coding="1052" name="CONTROL_CENTER_ENTER_MEDIA_SECONDARY_LATENCY" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="direct"/>
+    <base_scene coding="1053" name="CONTROL_CENTER_EXIT_MEDIA_SECONDARY_LATENCY" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="direct"/>
+    <base_scene coding="1054" name="CONTROL_CENTER_ENTER_BT_SECONDARY_LATENCY" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="direct"/>
+    <base_scene coding="1055" name="CONTROL_CENTER_EXIT_BT_SECONDARY_LATENCY" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="direct"/>
+    <base_scene coding="1056" name="CONTROL_CENTER_ENTER_BRIGHTNESS_SECONDARY_LATENCY" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="direct"/>
+    <base_scene coding="1057" name="CONTROL_CENTER_EXIT_BRIGHTNESS_SECONDARY_LATENCY" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="direct"/>
+    <base_scene coding="1058" name="CONTROL_CENTER_ENTER_VOLUME_SECONDARY_LATENCY" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="direct"/>
+    <base_scene coding="1059" name="CONTROL_CENTER_EXIT_VOLUME_SECONDARY_LATENCY" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="direct"/>
+    <base_scene coding="1060" name="CONTROL_CENTER_ENTER_EDIT_PANEL_LATENCY" response_threshold="1500" response_threshold_high="1500" response_threshold_middle="2000" response_threshold_low="2500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1061" name="CONTROL_CENTER_EXIT_EDIT_PANEL_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1200" response_only="true" response_mode="direct"/>
+    <base_scene coding="1062" name="VOLUME_PANEL_SHOW_LATENCY" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="direct"/>
+    <base_scene coding="1063" name="VOLUME_PANEL_HIDE_LATENCY" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="direct"/>
+    <base_scene coding="1064" name="VOLUME_PANEL_ENTER_SECONDARY_LATENCY" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="direct"/>
+    <base_scene coding="1065" name="VOLUME_PANEL_EXIT_SECONDARY_LATENCY" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="direct"/>
+    <base_scene coding="1066" name="KEYGUARD_PASSWORD_UNLOCK_COMPLETE_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1200" response_only="true" response_mode="direct"/>
+    <base_scene coding="1067" name="KEYGUARD_FACE_UNLOCK_COMPLETE_LATENCY" response_threshold="1500" response_threshold_high="1500" response_threshold_middle="2000" response_threshold_low="2500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1068" name="KEYGUARD_FINGEER_UNLOCK_COMPLETE_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1200" response_only="true" response_mode="direct"/>
+    <base_scene coding="1069" name="KEYGUARD_SCREEN_OFF_COMPLETE_LATENCY" response_threshold="1500" response_threshold_high="1500" response_threshold_middle="2000" response_threshold_low="2500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1070" name="KEYGUARD_SCREEN_ON_COMPLETE_LATENCY" response_threshold="1500" response_threshold_high="1500" response_threshold_middle="2000" response_threshold_low="2500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1071" name="KEYGUARDEDITOR_CLOSE_EDITORACTIVITY_LATENCY" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true" response_mode="direct"/>
+    <base_scene coding="1072" name="KEYGUARDEDITOR_APPLY_EDITORACTIVITY_LATENCY" response_threshold="3000" response_threshold_high="3000" response_threshold_middle="4000" response_threshold_low="5000" response_only="true" response_mode="direct"/>
+    <base_scene coding="1073" name="ISLAND_CLICK_DONE_LATENCY" response_only="true" />
+    <base_scene coding="1074" name="ISLAND_CLICK_IN_EXPAND_DONE_LATENCY" response_only="true" />
+    <base_scene coding="1075" name="ISLAND_SWIPE_RESPONSE_LATENCY" response_only="true" />
+    <base_scene coding="1076" name="ISLAND_CLICK_RESPONSE_LATENCY" response_only="true" />
+    <base_scene coding="1077" name="ISLAND_OPEN_APP_DONE_LATENCY" response_only="true" />
+    <base_scene coding="1078" name="ISLAND_OPEN_FREEFORM_DONE_LATENCY" response_only="true" />
+    <base_scene coding="1079" name="ISLAND_OPEN_APP_RESPONSE_LATENCY" response_only="true" />
+    <base_scene coding="1080" name="ISLAND_OPEN_FREEFORM_RESPONSE_LATENCY" response_only="true" />
+    <base_scene coding="1081" name="SIDEBAR_OPEN_GAME_BOX" response_threshold="1500" response_threshold_high="1500" response_threshold_middle="2000" response_threshold_low="2500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1082" name="SIDEBAR_OPEN_VIDEO_BOX" response_threshold="1500" response_threshold_high="1500" response_threshold_middle="2000" response_threshold_low="2500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1083" name="SIDEBAR_OPEN" response_threshold="1500" response_threshold_high="1500" response_threshold_middle="2000" response_threshold_low="2500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1084" name="SIDEBAR_OPEN_CONVERSATION_BOX" response_threshold="1500" response_threshold_high="1500" response_threshold_middle="2000" response_threshold_low="2500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1085" name="FREEFORM_RESIZE_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="paired"/>
+    <base_scene coding="1086" name="FREEFORM_BOTTOM_CAPTION_DRAG_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="paired"/>
+    <base_scene coding="1087" name="FREEFORM_ORIENTATION_CHANGE_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1088" name="FREEFORM_PIN_BACKGROUND_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1089" name="FREEFORM_UNPIN_BACKGROUND_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1090" name="FREEFORM_PIN_FOREGROUND_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="paired"/>
+    <base_scene coding="1091" name="FREEFORM_UNPIN_FOREGROUND_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="paired"/>
+    <base_scene coding="1092" name="SWITCH_DRAG_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="paired"/>
+    <base_scene coding="1093" name="SWITCH_HOTAREA_TO_ORIGIN_POSITION_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="paired"/>
+    <base_scene coding="1094" name="SWITCH_HOTAREA_TO_NEW_POSITION_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="paired"/>
+    <base_scene coding="1095" name="SWITCH_HOTAREA_FOLLOW_AINMATION_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="paired"/>
+    <base_scene coding="1096" name="SWITCH_ANIMATION_FOLLOW_HIDE_ANIMATION_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="paired"/>
+    <base_scene coding="1097" name="SWITCH_TO_FREEFORM_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1098" name="SWITCH_TO_FULL_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1099" name="SWITCH_TO_SPLIT_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1100" name="SWITCH_TASK_CLOSE_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1101" name="SWITCH_TASK_CLOSE_SOSC_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1102" name="SWITCH_FROM_FULLSCREEN_OPEN_WINDOW_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1103" name="SWITCH_SPLIT_SWAP_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1104" name="ICON_DRAG_START_ANIMATION_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1105" name="ICON_DRAG_HIDE_ANIMATION_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1106" name="ICON_DRAG_RESIZE_ANIMATION_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1107" name="SHARESHEET_LOAD_ICON_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1108" name="QUICK_SEARCH_BOX_HOMEPAGE_COLD_STARTUP_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1109" name="QUICK_SEARCH_BOX_HOMEPAGE_HOT_STARTUP_LATENCY" response_threshold="800" response_threshold_high="800" response_threshold_middle="1000" response_threshold_low="1500" response_only="true" response_mode="direct"/>
+    <base_scene coding="1110" name="GESTURE_BACK_RESPONSE" response_threshold="185" response_threshold_high="185" response_threshold_middle="185" response_threshold_low="245" response_only="true"/>
+    <base_scene coding="1111" name="LAUNCH_APP_BY_HOME_ICON_CLICK" dump="com.miui.home" response_threshold="2500" response_threshold_high="2500" response_threshold_middle="3000" response_threshold_low="4000" response_only="true"/>
+    <base_scene coding="1112" name="HOME_WIDGET_CLICK" dump="com.miui.home" response_threshold="2500" response_threshold_high="2500" response_threshold_middle="3000" response_threshold_low="4000" response_only="true"/>
+    <base_scene coding="1113" name="HOME_FOLDER_EXPAND_CLICK" dump="com.miui.home" response_threshold="2500" response_threshold_high="2500" response_threshold_middle="3000" response_threshold_low="4000" response_only="true"/>
+    <base_scene coding="1114" name="HOME_SEARCH_CLICK" dump="com.miui.home" response_threshold="2500" response_threshold_high="2500" response_threshold_middle="3000" response_threshold_low="4000" response_only="true"/>
+    <base_scene coding="1115" name="HOME_DRAWER_OPEN" dump="com.miui.home" response_threshold="2500" response_threshold_high="2500" response_threshold_middle="3000" response_threshold_low="4000" response_only="true"/>
+    <base_scene coding="1116" name="HOME_MINUS_ONE_SCREEN_SWIPE" dump="com.miui.home" response_threshold="2500" response_threshold_high="2500" response_threshold_middle="3000" response_threshold_low="4000" response_only="true"/>
+    <base_scene coding="1117" name="HOME_CONTENT_CENTER_OPEN" dump="com.miui.home" response_threshold="2500" response_threshold_high="2500" response_threshold_middle="3000" response_threshold_low="4000" response_only="true"/>
+    <base_scene coding="1118" name="HOME_GLOBAL_SEARCH_OPEN" dump="com.miui.home" response_threshold="2500" response_threshold_high="2500" response_threshold_middle="3000" response_threshold_low="4000" response_only="true"/>
+    <base_scene coding="1119" name="HOME_GESTURE" dump="com.miui.home" response_threshold="2500" response_threshold_high="2500" response_threshold_middle="3000" response_threshold_low="4000" response_only="true"/>
+    <base_scene coding="1120" name="BACK_GESTURE" dump="com.miui.home" response_threshold="2500" response_threshold_high="2500" response_threshold_middle="3000" response_threshold_low="4000" response_only="true"/>
+    <base_scene coding="1294" name="DYNAMIC_ISLAND_OPEN_ANIMATION" />
+    <base_scene coding="1295" name="HOME_CLASSICMODE_SLIDE_LAUNCHER" />
+    <base_scene coding="1296" name="HOME_DRAWERMODE_SLIDE_LAUNCHER" />
+    <base_scene coding="1297" name="HOME_JEEJENMODE_SLIDE_LAUNCHER" />
+    <base_scene coding="1298" name="HOME_CLASSICMODE_SLIDE_CANCEL_LAUNCHER" />
+    <base_scene coding="1299" name="HOME_EDITORMODE_LONG_CLICK_LAUNCHER" />
+    <base_scene coding="1300" name="HOME_EDITORMODE_CLICK_APPLY" />
+    <base_scene coding="1301" name="HOME_EDITORMODE_PINCH_IN_LAUNCHER" />
+    <base_scene coding="1302" name="HOME_EDITORMODE_PINCH_OUT_LAUNCHER" />
+    <base_scene coding="1303" name="HOME_EDITORMODE_CLICK_MULTI_ICON" />
+    <base_scene coding="1304" name="HOME_EDITORMODE_CLICK_CONFIRMUNINSTALL" />
+    <base_scene coding="1305" name="HOME_EDITORMODE_MOVE_MULTI_ICON" />
+    <base_scene coding="1306" name="HOME_EDITORMODE_CLICK_CANCELUNINSTALL" />
+    <base_scene coding="1307" name="HOME_EDITORMODE_MOVE_CANCEL_MULTI_ICON" />
+    <base_scene coding="1308" name="HOME_ICON_OPEN_ICON" />
+    <base_scene coding="1309" name="HOME_ICON_EXIT_SHORTCUT" />
+    <base_scene coding="1310" name="HOME_ICON_OPEN_SHORTCUT" />
+    <base_scene coding="1313" name="HOME_FOLDER_OPEN_FOLDER" />
+    <base_scene coding="1314" name="HOME_FOLDER_EXIT_FOLDER" />
+    <base_scene coding="1315" name="HOME_FOLDER_MOVE_ICON" />
+    <base_scene coding="1316" name="HOME_FOLDER_MOVE_ICON" />
+    <base_scene coding="1317" name="HOME_FOLDER_OPEN_SHORTCUT" />
+    <base_scene coding="1318" name="HOME_FOLDER_ADD_FOLDER" />
+    <base_scene coding="1319" name="HOME_FOLDER_MOVE_FOLDER" />
+    <base_scene coding="1320" name="HOME_FOLDER_MOVE_FOLDER" />
+    <base_scene coding="1321" name="HOME_FOLDER_MOVE_CANCEL_FOLDER" />
+    <base_scene coding="1322" name="HOME_FOLDER_MOVE_CANCEL_FOLDER" />
+    <base_scene coding="1341" name="HOME_TO_RECENTS_ANIMATION" />
+    <base_scene coding="1342" name="APP_TO_RECENTS_ANIMATION" />
+    <base_scene coding="1343" name="RECENTS_VERTICAL_MOVE_ANIMATION" />
+    <base_scene coding="1344" name="RECENTS_HORIZONTAL_MOVE_ANIMATION" />
+    <base_scene coding="1345" name="VERTICAL_REMOVE_APP_FROM_RECENTS_ANIMATION" />
+    <base_scene coding="1346" name="HORIZONTAL_REMOVE_APP_FROM_RECENTS_ANIMATION" />
+    <base_scene coding="1347" name="CLEAR_RECENTS" />
+    <base_scene coding="1348" name="RECENTS_CLICK_ANIMATION" />
+    <base_scene coding="1349" name="RECENTS_LONG_CLICK_ANIMATION" />
+    <base_scene coding="1350" name="RECENTS_EXPAND_ANIMATION" />
+    <base_scene coding="1351" name="SLIDE_BAR_APP_TO_ICON_ANIMATION" />
+    <base_scene coding="1352" name="SLIDE_BACK_APP_TO_HOME_ANIMATION" />
+    <base_scene coding="1353" name="GESTURE_STOP_ANIMATION" />
+    <base_scene coding="1361" name="MINUSONE_SLIDE_MINUSONE" />
+    <base_scene coding="1362" name="MINUSONE_HIDE_MINUSONE" />
+    <base_scene coding="1363" name="MINUSONE_OPEN_THIRDSERVICE" />
+    <base_scene coding="1364" name="MINUSONE_OPEN_CANCEL_THIRDSERVICE" />
+    <base_scene coding="1365" name="MINUSONE_EXIT_THIRDSERVICE" />
+    <base_scene coding="1366" name="MINUSONE_OPEN_THIRDAPP" />
+    <base_scene coding="1367" name="MINUSONE_OPEN_CANCEL_THIRDAPP" />
+    <base_scene coding="1368" name="MINUSONE_EXIT_THIRDAPP" />
+    <base_scene coding="1369" name="MINUSONE_MOVE_MAML" />
+    <base_scene coding="1370" name="MINUSONE_MOVE_CANCEL_MAML" />
+    <base_scene coding="1371" name="MINUSONE_ADD_STACK_MAML" />
+    <base_scene coding="1372" name="MINUSONE_SLIDE_STACK_MAML" />
+    <base_scene coding="1373" name="MINUSONE_REMOVE_MAML" />
+    <base_scene coding="1374" name="MINUSONE_ADD_MAML" />
+    <base_scene coding="1375" name="MAMLCENTER_OPEN_MAMLCENTER" />
+    <base_scene coding="1376" name="MAMLCENTER_EXIT_MAMLCENTER" />
+    <base_scene coding="1377" name="MAMLCENTER_SLIDE_DETAILPAGE" />
+    <base_scene coding="1378" name="MAML_OPEN_THIRDAPP" />
+    <base_scene coding="1379" name="MAML_OPEN_CANCEL_THIRDAPP" />
+    <base_scene coding="1380" name="MAML_MOVE_MAML" />
+    <base_scene coding="1381" name="MAML_MOVE_CANCEL_MAML" />
+    <base_scene coding="1382" name="MAML_REMOVE_MAML" />
+    <base_scene coding="1383" name="MAML_MOVE_MAML" />
+    <base_scene coding="1384" name="MINUSONE_FLING_MINUSONE" />
+    <base_scene coding="1400" name="MAMLCENTER_ADD_WIDGET" />
+    <base_scene coding="1401" name="FREEFORM_RESIZE_JANK" />
+    <base_scene coding="1402" name="FREEFORM_PIN_BACKGROUND_JANK" />
+    <base_scene coding="1403" name="FREEFORM_UNPIN_BACKGROUND_JANK" />
+    <base_scene coding="1404" name="FREEFORM_PIN_FOREGROUND_JANK" />
+    <base_scene coding="1405" name="FREEFORM_UNPIN_FOREGROUND_JANK" />
+    <base_scene coding="1406" name="SWITCH_DRAG_JANK" />
+    <base_scene coding="1407" name="SWITCH_HOTAREA_TO_ORIGIN_POSITION_JANK" />
+    <base_scene coding="1408" name="SWITCH_HOTAREA_TO_NEW_POSITION_JANK" />
+    <base_scene coding="1409" name="SWITCH_HOTAREA_FOLLOW_AINMATION_JANK" />
+    <base_scene coding="1410" name="SWITCH_ANIMATION_FOLLOW_HIDE_ANIMATION_JANK" />
+    <base_scene coding="1411" name="SWITCH_TO_FULL_JANK" />
+    <base_scene coding="1412" name="SWITCH_TO_FREEFORM_JANK" />
+    <base_scene coding="1413" name="SWITCH_TO_SPLIT_JANK" />
+    <base_scene coding="1414" name="SWITCH_TASK_CLOSE_JANK" />
+    <base_scene coding="1415" name="ICON_DRAG_START_ANIMATION_JANK" />
+    <base_scene coding="1416" name="ICON_DRAG_HIDE_ANIMATION_JANK" />
+    <base_scene coding="1417" name="ICON_DRAG_RESIZE_ANIMATION_JANK" />
+    <base_scene coding="1418" name="FREEFORM_ORIENTATION_CHANGE_JANK" />
+    <base_scene coding="1419" name="FREEFORM_BOTTOM_CAPTION_DRAG_JANK" />
+    <base_scene coding="1420" name="FREEFORM_FULL_SWAP_JANK" />
+    <base_scene coding="1421" name="EMBEDDING_LAUNCH_JANK" />
+    <base_scene coding="1422" name="EMBEDDING_SPLIT_MODE_SWITCH_JANK" />
+    <base_scene coding="1423" name="EMBEDDING_HOME_SCREEN_SWITCH_JANK" />
+    <base_scene coding="1424" name="EMBEDDING_FULLSCREEN_SWITCH_JANK" />
+    <base_scene coding="1425" name="EMBEDDING_DIVIDER_DRAG_JANK" />
+    <base_scene coding="1426" name="EMBEDDING_DIVIDER_VEIL_JANK" />
+    <base_scene coding="1427" name="EMBEDDING_SETTING_LIST_LOAD_JANK" />
+    <base_scene coding="1428" name="EMBEDDING_SETTING_LIST_SCROLL_JANK" />
+    <base_scene coding="1429" name="MULTI_SPLIT_ENTER_QUICK_VIEW_MODE_JANK" />
+    <base_scene coding="1430" name="MULTI_SPLIT_EXIT_QUICK_VIEW_MODE_JANK" />
+    <base_scene coding="1431" name="PROVISION_WELCOME_BOOT_HEAVY_UI_JANK" />
+    <base_scene coding="1432" name="PROVISION_LANGUAGE_TRANSITION_FROM_STARTUP_JANK" />
+    <base_scene coding="1433" name="PROVISION_CONGRATULATION_LOGO_HEAVY_UI_JANK" />
+    <base_scene coding="1434" name="NOTIFICATION_ADD_JANK" />
+    <base_scene coding="1435" name="NOTIFICATION_REMOVE_JANK" />
+    <base_scene coding="1436" name="NOTIFICATION_ENTER_MODAL_JANK" />
+    <base_scene coding="1437" name="NOTIFICATION_EXIT_MODAL_JANK" />
+    <base_scene coding="1438" name="SUPER_WALLPAPER_UNLOCK_JANK" />
+    <base_scene coding="1439" name="SUPER_WALLPAPER_WAKE_UP_JANK" />
+    <base_scene coding="1440" name="SCREEN_FADE_WAKEUP" />
+    <base_scene coding="1441" name="SCREEN_FADE_SLEEP" />
+    <base_scene coding="1442" name="KEYGUARD_LINKAGE_WAKEUP" />
+    <base_scene coding="1443" name="KEYGUARD_LINKAGE_SLEEP" />
+    <base_scene coding="1444" name="KEYGUARD_STARTED_WAKEUP" />
+    <base_scene coding="1445" name="KEYGUARD_UNLOCK_APP_ANIMATION" fluency_policy="TransitionJank" />
+    <base_scene coding="1446" name="KEYGUARD_MAGAZINE_LAUNCH_ANIMATION" />
+    <base_scene coding="1447" name="KEYGUARD_OVERSIZE_SVG_ANIMATION" />
+    <base_scene coding="1448" name="KEYGUARD_FLIP_SCREEN_ON_OFF_ANIMATION" />
+    <base_scene coding="1449" name="KEYGUARD_GOING_AWAY" />
+    <base_scene coding="1450" name="IME_SHOW_LATENCY" />
+    <base_scene coding="1451" name="NOTIFICATION_SHOWING_FOLD_ADD" />
+    <base_scene coding="1452" name="NOTIFICATION_SHOWING_FOLD_REMOVE" />
+    <base_scene coding="1453" name="KEYGUARD_FINGERPRINT_RECOGNIZE" />
+    <base_scene coding="1454" name="KEYGUARD_SHORTCUT_OCCLUDE" />
+    <base_scene coding="1455" name="KEYGUARD_SHORTCUT_UNOCCLUDE" />
+    <base_scene coding="1456" name="IME_KEY_RESPONSE" response_only="true" />
+    <base_scene coding="1457" name="IME_CHAR_TO_CANDIDATE" response_only="true" />
+    <base_scene coding="1458" name="IME_CAND_TO_ASSOC" response_only="true" />
+    <base_scene coding="1459" name="IME_ASSOC_TO_ASSOC" response_only="true" />
+    <base_scene coding="1460" name="NOTIFICATION_MEDIA_SKIP_BUTTON_ANIMATION_JANK" />
+    <base_scene coding="1464" name="CONTROL_CENTER_ENTER_COOLING_FAN_SECONDARY_JANK" />
+    <base_scene coding="1465" name="CONTROL_CENTER_EXIT_COOLING_FAN_SECONDARY_JANK" />
+    <base_scene coding="1466" name="HOME_SETTING_NO_WORD_MODE_SWITCH" />
+    <base_scene coding="1467" name="KEYGUARDEDITOR_CLOSE_EDITFRAGMENT_JANK" />
+    <base_scene coding="1468" name="KEYGUARD_PASSWORD_APPEAR" />
+    <base_scene coding="1469" name="KEYGUARD_PASSWORD_DISAPPEAR" />
+    <base_scene coding="1470" name="WALLPAPER_SENSOR_ANGLE_PLAY" />
+    <base_scene coding="1471" name="KEYGUARD_WELCOME_BOOT" />
+    <base_scene coding="1472" name="NOTIFICATION_HEADS_UP_WITH_ISLAND" />
+    <base_scene coding="1473" name="FLASHLIGHT_TOGGLE_ANIMATION" />
+    <fps_abnormal_ignore_scene code="513"/>
+    <fps_abnormal_ignore_scene code="514"/>
+    <fps_abnormal_ignore_scene code="515"/>
+    <fps_abnormal_ignore_scene code="529"/>
+    <fps_low_ignore_reason code="0" />
+    <fps_low_ignore_reason code="4" />
+    <fps_low_ignore_reason code="12" />
+    <fps_core_scene code="523"/>  <!-- WINDOW_ANIMATION -->
+    <fps_core_scene code="524"/>  <!-- TRANSITION_ANIMATION -->
+    <fps_core_scene code="525"/>  <!-- SMARTWINDOW_ANIMATION -->
+    <fps_core_scene code="526"/>  <!-- RECENTS_ANIMATION -->
+    <fps_core_scene code="527"/>  <!-- REMOTE_ANIMATION -->
+    <fps_core_scene code="528"/>  <!-- SYSTEM_SCROLL -->
+    <fps_core_scene code="529"/>  <!-- SYSTEM_FLING -->
+    <fps_core_scene code="530"/>  <!-- FOCUS_WINDOW_CHANGE -->
 </scene_groups>

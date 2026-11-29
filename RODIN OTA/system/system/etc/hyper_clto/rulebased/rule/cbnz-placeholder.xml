@@ -1,0 +1,13 @@
+<rule key="0xf600000">
+    <bytecodes>
+        <!-- cbnz-placeholder -->
+        <bytecode hex="0xf600000" />
+    </bytecodes>
+    <natives>
+        <!-- cbnz64 mark #0 -->
+        <native hex="0xb5000014" />
+    </natives>
+    <patches />
+    <constraints />
+    <stackmaps />
+</rule>

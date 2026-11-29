@@ -351,6 +351,7 @@
     <spnOverride numeric="334020" spn="TELCEL"/>
     <spnOverride numeric="334030" spn="Movistar"/>
     <spnOverride numeric="33403" spn="Movistar"/>
+    <spnOverride numeric="334240" spn="Movistar"/>
     <spnOverride numeric="334050" spn="AT&amp;T"/>
     <spnOverride numeric="334090" spn="AT&amp;T"/>
     <spnOverride numeric="33420" spn="TELCEL"/>

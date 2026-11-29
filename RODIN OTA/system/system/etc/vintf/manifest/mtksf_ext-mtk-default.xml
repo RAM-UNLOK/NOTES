@@ -5,7 +5,7 @@
 <manifest version="9.0" type="framework">
     <hal format="aidl">
         <name>vendor.mediatek.framework.mtksf_ext</name>
-        <version>9</version>
+        <version>11</version>
         <fqname>IMtkSF_ext/default</fqname>
     </hal>
 </manifest>

@@ -29,9 +29,19 @@
     },
     // END Performance_MemoryEnhance
     {
+      "Name": "MemEvents",
+      "Controller": "memory",
+      "File": "memory.events"
+    },
+    {
       "Name": "MemStats",
       "Controller": "memory",
       "File": "memory.stat"
+    },
+    {
+      "Name": "MemHigh",
+      "Controller": "memory",
+      "File": "memory.high"
     },
     {
       "Name": "MemLimit",
@@ -49,6 +59,11 @@
       "Name": "MemSwappiness",
       "Controller": "memory",
       "File": "memory.swappiness"
+    },
+    {
+      "Name": "SwapMax",
+      "Controller": "memory",
+      "File": "memory.swap.max"
     },
     {
       "Name": "MemUsage",
@@ -89,6 +104,11 @@
       "Name": "FreezerState",
       "Controller": "freezer",
       "File": "cgroup.freeze"
+    },
+    {
+      "Name": "CgroupKill",
+      "Controller": "cgroup2",
+      "File": "cgroup.kill"
     },
     {
       "Name": "CgroupProcs",
@@ -338,6 +358,21 @@
       ]
     },
 // END Performance_PerformanceEnhance
+// MIUI ADD: Power_ScreenOffBgLoadControl
+    {
+      "Name": "ScroffBghighloadControl",
+      "Actions": [
+        {
+          "Name": "JoinCgroup",
+          "Params":
+          {
+            "Controller": "cpu",
+            "Path": "scroff-bghighload"
+          }
+        }
+      ]
+    },
+// END Power_ScreenOffBgLoadControl
     {
       "Name": "CpuPolicySpread",
       "Actions": [
@@ -537,6 +572,21 @@
       ]
     },
 // END Performance_SpeedUI
+// MIUI ADD: Performance_AOT
+    {
+      "Name": "ProcessCapacityLLow",
+      "Actions": [
+        {
+          "Name": "JoinCgroup",
+          "Params":
+          {
+            "Controller": "cpuset",
+            "Path": "l-background"
+          }
+        }
+      ]
+    },
+// END Performance_AOT
     {
       "Name": "ServiceCapacityLow",
       "Actions": [
@@ -780,6 +830,42 @@
         }
       ]
     },
+    {
+      "Name": "CompactFull",
+      "Actions": [
+        {
+          "Name": "Compact",
+          "Params":
+          {
+            "Type": "full"
+          }
+        }
+      ]
+    },
+    {
+      "Name": "CompactAnon",
+      "Actions": [
+        {
+          "Name": "Compact",
+          "Params":
+          {
+            "Type": "anon"
+          }
+        }
+      ]
+    },
+    {
+      "Name": "CompactFile",
+      "Actions": [
+        {
+          "Name": "Compact",
+          "Params":
+          {
+            "Type": "file"
+          }
+        }
+      ]
+    },
     // MIUI ADD: Performance_MemoryEnhance
     {
       "Name": "MemoryProtectedProcess",
@@ -885,6 +971,12 @@
       "Name": "CPUSET_SP_RESTRICTED",
       "Profiles": [ "ServiceCapacityRestricted", "TimerSlackNormal" ]
     },
+    // MIUI ADD: Performance_AOT
+    {
+      "Name": "CPUSET_SP_L_BACKGROUND",
+      "Profiles": [ "ProcessCapacityLLow" ]
+    },
+    // END Performance_AOT
     {
       "Name": "Dex2OatBootComplete",
       "Profiles": [ "Dex2oatPerformance", "LowIoPriority", "TimerSlackHigh" ]
@@ -897,10 +989,24 @@
       "Name": "OtaProfiles",
       "Profiles": [ "ServiceCapacityLow", "LowIoPriority", "HighEnergySaving" ]
     },
+// MIUI ADD: GREEZE_SCROFFBGLOADCONTROL
+    {
+      "Name": "SCHED_SCROFF_BGHIGHLOAD",
+      "Profiles": [ "ScroffBghighloadControl" ]
+    },
+// MIUI END GREEZE_SCROFFBGLOADCONTROL
 //MIUI ADD: Performance_BoostFramework
     {
       "Name": "InputPolicy",
       "Profiles": [ "MaxPerformance", "ProcessCapacityMax", "TimerSlackNormal" ]
+    },
+    {
+      "Name": "CPUSET_LMKD_REAP_TARGET",
+      "Profiles": [ "CPUSET_SP_FOREGROUND" ]
+    },
+    {
+      "Name": "SCHED_LMKD_REAP_TARGET",
+      "Profiles": [ "SCHED_SP_FOREGROUND" ]
     }
 //END Performance_BoostFramework
   ]

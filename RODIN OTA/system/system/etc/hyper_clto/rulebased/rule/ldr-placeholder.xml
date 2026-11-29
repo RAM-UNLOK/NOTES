@@ -1,0 +1,20 @@
+<rule key="0xf500001">
+    <bytecodes>
+        <!-- ldr-placeholder x0 -->
+        <bytecode hex="0xf500001" />
+    </bytecodes>
+    <natives>
+        <!-- ldr64 x0 x0 #0 -->
+        <native hex="0xf9400000" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="0" />
+            <location offset="5" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+    </constraints>
+    <stackmaps />
+</rule>

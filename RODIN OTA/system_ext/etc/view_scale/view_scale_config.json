@@ -1,0 +1,353 @@
+{
+  "version": "202508051530",
+  "enable": "1",
+  "filter-name": "view_scale_config",
+  "pkg": [
+    {
+      "attr": "tv.danmaku.bili",
+      "startFrom": [
+        {
+          "attr": "tv.danmaku.bili.MainActivityV2",
+          "topCover": "0.16",
+          "bottomCover": "0.08",
+          "bgColor": "1"
+        },
+        {
+          "attr": "com.bilibili.ship.theseus.detail.UnitedBizDetailsActivity",
+          "topCover": "1",
+          "bottomCover": "1",
+          "bgColor": "1"
+        }
+      ],
+      "startTo": [
+        {
+          "attr": "com.bilibili.ship.theseus.detail.UnitedBizDetailsActivity",
+          "view": [
+            {
+              "attr": "tv.danmaku.bili.widget.ForegroundConstraintLayout",
+              "corner": "14",
+              "matchParent": "2"
+            },
+            {
+              "attr": "com.bilibili.adcommon.widget.AdTintRelativeLayout",
+              "corner": "14"
+            },
+            {
+              "attr": "com.bilibili.ad.comm.widget.AdTintRelativeLayout",
+              "corner": "14"
+            },
+            {
+              "attr": "com.bilibili.ad.comm.widget.AdTintConstraintLayout",
+              "corner": "14",
+              "matchParent": "2"
+            },
+            {
+              "attr": "com.bilibili.app.comm.list.common.inline.widgetV3.InlineGestureSeekWidgetV3",
+              "corner": "14"
+            },
+            {
+              "attr": "com.bilibili.app.comm.list.widget.play.CardFragmentPlayerContainerLayout",
+              "corner": "14"
+            },
+            {
+              "attr": "android.widget.FrameLayout",
+              "corner": "14"
+            }
+          ]
+        },
+        {
+          "attr": "com.bilibili.video.story.StoryVideoActivity",
+          "view": [
+            {
+              "attr": "tv.danmaku.bili.widget.ForegroundConstraintLayout",
+              "corner": "3",
+              "matchParent": "2"
+            },
+            {
+              "attr": "tv.danmaku.bili.widget.ForegroundRelativeLayout",
+              "corner": "3",
+              "matchParent": "2"
+            },
+            {
+              "attr": "com.bilibili.ad.comm.widget.AdTintRelativeLayout",
+              "corner": "3",
+              "matchParent": "2"
+            },
+            {
+              "attr": "com.bilibili.ad.comm.widget.AdTintConstraintLayout",
+              "corner": "3",
+              "matchParent": "2"
+            },
+            {
+              "attr": "com.bilibili.app.comm.list.common.inline.widgetV3.InlineGestureSeekWidgetV3",
+              "corner": "3"
+            }
+          ]
+        },
+        {
+          "attr": "com.bilibili.bililive.room.ui.roomv3.LiveRoomActivityV3",
+          "view": [
+            {
+              "attr": "tv.danmaku.bili.widget.ForegroundConstraintLayout",
+              "corner": "3",
+              "matchParent": "2"
+            },
+            {
+              "attr": "com.bilibili.ad.comm.widget.AdTintRelativeLayout",
+              "corner": "3"
+            },
+            {
+              "attr": "com.bilibili.ad.comm.widget.AdTintConstraintLayout",
+              "corner": "3",
+              "matchParent": "2"
+            },
+            {
+              "attr": "com.bilibili.magicasakura.widgets.TintFrameLayout",
+              "corner": "3"
+            }
+          ]
+        },
+        {
+          "attr": "com.mall.ui.page.base.MallWebFragmentLoaderActivity",
+          "view": [
+            {
+              "attr": "com.bilibili.ad.comm.widget.AdTintRelativeLayout",
+              "corner": "3"
+            }
+          ]
+        },
+        {
+          "attr": "com.bilibili.lib.ui.ComposeActivity",
+          "view": [
+            {
+              "attr": "tv.danmaku.bili.widget.ForegroundConstraintLayout",
+              "corner": "3",
+              "matchParent": "2"
+            }
+          ]
+        },
+        {
+          "attr": "com.bilibili.biligame.ui.gamedetail.GameDetailActivityV4",
+          "view": [
+            {
+              "attr": "com.bilibili.ad.comm.widget.AdTintRelativeLayout",
+              "corner": "3"
+            }
+          ]
+        },
+        {
+          "attr": "tv.danmaku.bili.ui.video.VideoDetailsActivity",
+          "view": [
+            {
+              "attr": "tv.danmaku.bili.widget.ForegroundRelativeLayout",
+              "corner": "3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "attr": "com.qiyi.video",
+      "startFrom": [
+        {
+          "attr": "com.qiyi.video.WelcomeActivity",
+          "topCover": "0.1",
+          "bgColor": "2"
+        },
+        {
+          "attr": "org.qiyi.pluginlibrary.component.InstrActivityProxy1"
+        }
+      ],
+      "startTo": [
+        {
+          "attr": "org.iqiyi.video.activity.PlayerActivity",
+          "view": [
+            {
+              "attr": "org.qiyi.basecard.common.widget.row.RelativeRowLayout",
+              "corner": "6",
+              "matchParent": "1"
+            }
+          ]
+        },
+        {
+          "attr": "com.iqiyi.webcontainer.commonwebview.CommonWebView",
+          "view": [
+            {
+              "attr": "org.qiyi.basecard.common.widget.row.RelativeRowLayout",
+              "corner": "6",
+              "matchParent": "1",
+              "bgColor": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "attr": "com.xunmeng.pinduoduo",
+      "startFrom": [
+        {
+          "attr": "com.xunmeng.pinduoduo.ui.activity.MainFrameActivity",
+          "topCover": "0.16",
+          "bottomCover": "0.08",
+          "bgColor": "2"
+        },
+        {
+          "attr": "com.xunmeng.pinduoduo.ui.activity.HomeActivity",
+          "topCover": "0.16",
+          "bottomCover": "0.08",
+          "bgColor": "2"
+        },
+        {
+          "attr": "com.xunmeng.pinduoduo.activity.NewPageActivity",
+          "topCover": "0.2",
+          "bottomCover": "0.08",
+          "bgColor": "1"
+        }
+      ],
+      "startTo": [
+        {
+          "attr": "com.xunmeng.pinduoduo.activity.NewPageActivity",
+          "view": [
+            {
+              "attr": "com.xunmeng.android_ui.component.ShadowRoundRectLayout",
+              "corner": "1"
+            },
+            {
+              "attr": "com.xunmeng.pinduoduo.app_base_ui.widget.nest_recycler.ChildRecyclerView",
+              "corner": "1",
+              "matchParent": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "attr": "com.xingin.xhs",
+      "startFrom": [
+        {
+          "attr": "com.xingin.xhs.index.v2.IndexActivityV2",
+          "topCover": "0.1",
+          "bottomCover": "0.06",
+          "bgColor": "1"
+        },
+        {
+          "attr": "com.xingin.matrix.v2.profile.newpage.NewOtherUserActivity"
+        },
+        {
+          "attr": "com.xingin.matrix.notedetail.NoteDetailActivity"
+        }
+      ],
+      "startTo": [
+        {
+          "attr": "com.xingin.matrix.notedetail.NoteDetailActivity",
+          "view": [
+            {
+              "attr": "com.xingin.xhs.note.noteitem.child.NewNoteItemChildView",
+              "corner": "3",
+              "matchParent": "2"
+            },
+            {
+              "attr": "androidx.cardview.widget.CardView",
+              "corner": "3"
+            },
+            {
+              "attr": "com.xingin.android.xycanvas.kitt.DslKittContainer",
+              "corner": "3"
+            },
+            {
+              "attr": "com.xingin.redview.card.NoteCardView",
+              "corner": "3",
+              "matchParent": "1"
+            },
+            {
+              "attr": "com.xingin.ui.roudview.RoundLinearLayout",
+              "corner": "3"
+            },
+            {
+              "attr": "com.xingin.xhs.homepage.followfeed.page.feed.item.card.itembinder.child.v2.BiserialNoteItemChildViewV2",
+              "corner": "3"
+            }
+          ]
+        },
+        {
+          "attr": "com.xingin.matrix.detail.activity.DetailFeedActivity",
+          "view": [
+            {
+              "attr": "com.xingin.xhs.note.noteitem.child.NewNoteItemChildView",
+              "corner": "3",
+              "matchParent": "2"
+            },
+            {
+              "attr": "androidx.cardview.widget.CardView",
+              "corner": "3"
+            },
+            {
+              "attr": "com.xingin.ui.roudview.RoundLinearLayout",
+              "corner": "3"
+            },
+            {
+              "attr": "com.xingin.xhs.homepage.followfeed.page.feed.item.card.itembinder.child.v2.BiserialNoteItemChildViewV2",
+              "corner": "3"
+            }
+          ]
+        },
+        {
+          "attr": "com.xingin.alpha.audience.v2.AlphaAudienceActivityV2",
+          "view": [
+            {
+              "attr": "com.xingin.android.xycanvas.kitt.DslKittContainer",
+              "corner": "3"
+            }
+          ]
+        },
+        {
+          "attr": "com.xingin.commercial.goodsdetail.v2.activity.GoodsDetailActivityV2",
+          "view": [
+            {
+              "attr": "com.xingin.android.xycanvas.kitt.DslKittContainer",
+              "matchParent": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "attr": "com.tencent.qqlive",
+      "startFrom": [
+        {
+          "attr": "com.tencent.qqlive.ona.activity.SplashHomeActivity",
+          "topCover": "0.1",
+          "bottomCover": "0.1",
+          "bgColor": "1"
+        }
+      ],
+      "startTo": [
+        {
+          "attr": "com.tencent.qqlive.ona.activity.VideoDetailActivity",
+          "view": [
+            {
+              "attr": "com.tencent.qqlive.vectorlayoutimpl.un.tdf.view.VLPosterTopPicView2",
+              "corner": "8",
+              "matchParent": "1"
+            }
+          ]
+        },
+        {
+          "attr": "com.tencent.qqlive.kmm.VideoDetailKmmActivityBk",
+          "view": [
+            {
+              "attr": "com.tencent.qqlive.vectorlayoutimpl.un.tdf.view.VLPosterTopPicView2",
+              "corner": "8",
+              "matchParent": "2"
+            },
+            {
+              "attr": "com.tencent.qqlive.vectorlayoutimpl.un.tdf.view.NativePosterTopPicView",
+              "corner": "8",
+              "matchParent": "2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

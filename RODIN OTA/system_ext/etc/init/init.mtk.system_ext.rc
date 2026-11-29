@@ -1,0 +1,4 @@
+# save early modules loading time
+on early-init
+    write /proc/sys/kernel/poweroff_cmd "/bin/reboot -p"
+    setprop ro.vendor.load_early_modules_ms ${ro.boottime.init.modules}

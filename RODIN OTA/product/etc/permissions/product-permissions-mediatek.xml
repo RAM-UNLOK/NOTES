@@ -18,6 +18,7 @@ applications that come with the platform
         <permission name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
         <permission name="android.permission.CONTROL_INCALL_EXPERIENCE"/>
         <permission name="android.permission.PACKAGE_USAGE_STATS"/>
+        <permission name="com.newcall.permission.BIND_ARCALL_SERVICE"/>
     </privapp-permissions>
 
     <privapp-permissions package="com.android.hotwordenrollment.okgoogle">

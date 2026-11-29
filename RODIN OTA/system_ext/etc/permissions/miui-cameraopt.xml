@@ -15,6 +15,6 @@
 -->
 
 <permissions>
-    <library name="miui-cameraopt"
-            file="/system_ext/framework/miui-cameraopt.jar" />
+     <library name="miui-cameraopt"
+               file="/system_ext/framework/miui-cameraopt.jar" />
 </permissions>

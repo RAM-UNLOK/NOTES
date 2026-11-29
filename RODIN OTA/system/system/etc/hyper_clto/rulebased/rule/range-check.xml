@@ -1,0 +1,33 @@
+<rule key="0xe800411">
+    <bytecodes>
+        <!-- range-check x0 x1 l2 -->
+        <bytecode hex="0xe800411" />
+    </bytecodes>
+    <natives>
+        <!-- ldr32 tmp x0 #2 -->
+        <native hex="0xb9400808" />
+        <!-- cmp32 x1 tmp -->
+        <native hex="0x6b08001f" />
+        <!-- b.hs l2 -->
+        <native hex="0x54000002" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="5" />
+        </patch>
+        <patch width="5">
+            <location offset="37" />
+        </patch>
+        <patch width="19">
+            <location offset="69" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+        <constraint type="0" value="2" indexes="0x00000004" />
+    </constraints>
+    <stackmaps>
+        <stackmap dex="0" offset="4" />
+    </stackmaps>
+</rule>

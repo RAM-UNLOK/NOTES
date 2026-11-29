@@ -1,0 +1,23 @@
+<rule key="0x3900041">
+    <bytecodes>
+        <!-- if-nez x0 l1 -->
+        <bytecode hex="0x3900041" />
+    </bytecodes>
+    <natives>
+        <!-- cbnz32 x0 l1 -->
+        <native hex="0x35000000" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="0" />
+        </patch>
+        <patch width="19">
+            <location offset="5" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+    </constraints>
+    <stackmaps />
+</rule>

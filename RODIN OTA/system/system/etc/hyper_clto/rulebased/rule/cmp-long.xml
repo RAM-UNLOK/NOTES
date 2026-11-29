@@ -1,0 +1,34 @@
+<rule key="0x3100111">
+    <bytecodes>
+        <!-- cmp-long x0 x1 x2 -->
+        <bytecode hex="0x3100111" />
+    </bytecodes>
+    <natives>
+        <!-- cmp64 x1 x2 -->
+        <native hex="0xeb00001f" />
+        <!-- cset_ne x0 -->
+        <native hex="0x1a9f07e0" />
+        <!-- cneg_lt x0 x0 x0 -->
+        <native hex="0x5a80a400" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="32" />
+            <location offset="64" />
+            <location offset="69" />
+            <location offset="80" />
+        </patch>
+        <patch width="5">
+            <location offset="5" />
+        </patch>
+        <patch width="5">
+            <location offset="16" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+        <constraint type="0" value="2" indexes="0x00000004" />
+    </constraints>
+    <stackmaps />
+</rule>

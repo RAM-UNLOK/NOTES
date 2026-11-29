@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- item内容以byte解析,大小不能超过255 , 16进制-->
+<resources>
+    <string-array name="vibrator_high_light_moments" translatable="false">
+        <item>assist_vibrator-true-0</item>    <!-- 助攻: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+        <item>first_blood_vibrator-true-0</item>    <!-- 助攻: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+    </string-array>
+
+    <!-- 助攻 -->
+    <string-array name="assist_vibrator" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>11</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>09</item>      <!-- cmdH, 命令编号 -->
+        <item>02</item>      <!-- cmdL, 命令编号 -->
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>02</item>      <!-- vibrationTimeH 震动时间高字节 -->
+        <item>BC</item>    <!-- vibrationTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- pauseTimeH 停震时间高字节 -->
+        <item>00</item>    <!-- pauseTimeL 停震时间低字节 -->
+        <item>64</item>    <!-- amplitude 振幅百分比 -->
+        <item>1</item>      <!-- repeat, 重复次数 -->
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+
+    <!-- 一血 -->
+    <string-array name="first_blood_vibrator" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>11</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>09</item>      <!-- cmdH, 命令编号 -->
+        <item>02</item>      <!-- cmdL, 命令编号 -->
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>02</item>      <!-- vibrationTimeH 震动时间高字节 -->
+        <item>BC</item>    <!-- vibrationTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- pauseTimeH 停震时间高字节 -->
+        <item>00</item>    <!-- pauseTimeL 停震时间低字节 -->
+        <item>64</item>    <!-- amplitude 振幅百分比 -->
+        <item>1</item>      <!-- repeat 重复次数 -->
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+</resources>

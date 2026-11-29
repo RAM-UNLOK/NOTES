@@ -150,13 +150,13 @@
         <string name="spn_override_name">TelkomSA</string>
     </cust_feature>
     <cust_feature mcc="214" mnc="03">
+        <bool name="show_nr_advanced_for_nsa">false</bool>
+        <integer name="config_status_bar_5g_plus_strategy">1</integer>
+        <bool name="es_orange_mvno">true</bool>
         <bool name="config_show_vowifi_qs">true</bool>
         <bool name="config_show_mms_data_icon">true</bool>
         <string name="spn_override_name">Orange</string>
         <bool name="show_wifi_calling_notification">true</bool>
-        <map name="config_data_type_name_mcc_mnc">
-            <item name="12">5G</item>
-        </map>
         <bool name="config_show_vowifi_first_dialog">true</bool>
         <integer name="config_status_bar_vowifi_drawable_type">1</integer>
         <bool name="config_status_bar_show_mobile_type_in_mms">true</bool>
@@ -190,6 +190,9 @@
         <string name="spn_override_name">Vodafone IN</string>
     </cust_feature>
     <cust_feature mcc="208" mnc="01">
+        <map name="config_data_type_name_mcc_mnc">
+            <item name="11">5G+</item>
+        </map>
         <bool name="config_show_vowifi_qs">true</bool>
         <map name="plmn_network_display_rule">
             <item name="21403">4,1,Orange SP</item>
@@ -197,9 +200,6 @@
         </map>
         <bool name="config_show_mms_data_icon">true</bool>
         <bool name="wifi_call_help_view_france">true</bool>
-        <map name="config_data_type_name_mcc_mnc">
-            <item name="12">5G</item>
-        </map>
         <string name="spn_override_name">Orange F</string>
         <bool name="empty_initial_attach_apn">true</bool>
         <bool name="config_show_vowifi_first_dialog">true</bool>
@@ -263,6 +263,7 @@
         <string name="spn_override_name">Safaricom</string>
     </cust_feature>
     <cust_feature mcc="460" mnc="01">
+        <bool name="lab_white_sim_hplmn_list">true</bool>
         <bool name="support_video_background_call">true</bool>
         <string name="spn_override_name">CHN-UNICOM</string>
     </cust_feature>
@@ -389,6 +390,9 @@
     </cust_feature>
     <cust_feature mcc="310" mnc="30">
         <string name="spn_override_name">AT&amp;T</string>
+    </cust_feature>
+    <cust_feature mcc="460" mnc="90">
+        <bool name="lab_white_sim_ehplmn_list">true</bool>
     </cust_feature>
     <cust_feature mcc="645" mnc="01">
         <string name="spn_override_name">Airtel</string>
@@ -904,6 +908,7 @@
         <string name="spn_override_name">AR PERSONAL</string>
     </cust_feature>
     <cust_feature mcc="460" mnc="15">
+        <bool name="lab_white_sim_hplmn_list">true</bool>
         <bool name="show_no_call_service_toast">true</bool>
         <bool name="support_lte_and_nr_only">true</bool>
     </cust_feature>
@@ -1133,6 +1138,8 @@
             <item>33,preferred_network_type_pref_entries_5g_preferred_dtag</item>
             <item>9,preferred_network_type_pref_entries_4g_preferred_dtag</item>
         </string-array>
+        <bool name="show_nr_advanced_for_nsa">false</bool>
+        <integer name="config_status_bar_5g_plus_strategy">1</integer>
         <map name="config_data_type_name_mcc_mnc">
             <item name="6">4G</item>
             <item name="7">4G+</item>
@@ -1186,6 +1193,9 @@
         </map>
     </cust_feature>
     <cust_feature mcc="206" mnc="10">
+        <map name="config_data_type_name_mcc_mnc">
+            <item name="11">5G+</item>
+        </map>
         <bool name="empty_initial_attach_apn">true</bool>
         <bool name="config_show_vowifi_qs">true</bool>
         <bool name="config_show_mms_data_icon">true</bool>
@@ -1373,14 +1383,6 @@
     <cust_feature mcc="280" mnc="10">
         <string name="spn_override_name">epic</string>
     </cust_feature>
-    <cust_feature mcc="520" mnc="04">
-        <bool name="unuse_voice_class_for_cb">true</bool>
-        <integer name="config_operator_wifi_eap_method">4</integer>
-        <string name="config_customized_wifi_ssid">   .@ TrueMove H</string>
-        <string name="spn_override_name">TRUE-H</string>
-        <bool name="config_dismiss_countryiso_after_conference">true</bool>
-        <bool name="config_support_wifi_customization">true</bool>
-    </cust_feature>
     <cust_feature mcc="405" mnc="861">
         <bool name="support_lte_and_above_only">true</bool>
         <bool name="remove_network_mode_non_fiveg_device">true</bool>
@@ -1405,6 +1407,15 @@
         <bool name="config_statusbar_hide_volte">true</bool>
         <string name="spn_override_name">Magenta-T-</string>
         <bool name="config_status_bar_show_spn_when_airplane">true</bool>
+    </cust_feature>
+    <cust_feature mcc="520" mnc="04">
+        <bool name="is_only_show_plmn">true</bool>
+        <bool name="unuse_voice_class_for_cb">true</bool>
+        <integer name="config_operator_wifi_eap_method">4</integer>
+        <string name="config_customized_wifi_ssid">   .@ TrueMove H</string>
+        <string name="spn_override_name">TRUE-H</string>
+        <bool name="config_dismiss_countryiso_after_conference">true</bool>
+        <bool name="config_support_wifi_customization">true</bool>
     </cust_feature>
     <cust_feature mcc="282" mnc="04">
         <string name="spn_override_name">BEELINE</string>
@@ -1458,14 +1469,17 @@
     <cust_feature mcc="602" mnc="04">
         <string name="spn_override_name">EGYwe</string>
     </cust_feature>
+    <cust_feature mcc="612" mnc="02">
+        <string name="spn_override_name">MOOV CI</string>
+    </cust_feature>
     <cust_feature mcc="202" mnc="05">
+        <map name="config_data_type_name_mcc_mnc">
+            <item name="11">5G+</item>
+        </map>
         <string name="spn_override_name">vodafone GR</string>
         <bool name="support_convert_ussd_mode">true</bool>
         <bool name="empty_initial_attach_apn">true</bool>
         <bool name="config_statusbar_hide_volte">true</bool>
-    </cust_feature>
-    <cust_feature mcc="612" mnc="02">
-        <string name="spn_override_name">MOOV CI</string>
     </cust_feature>
     <cust_feature mcc="208" mnc="13">
         <bool name="empty_initial_attach_apn">true</bool>
@@ -2032,6 +2046,7 @@
     <cust_feature mcc="214" mnc="07">
         <bool name="is_call_barring_no_need_password">true</bool>
         <string name="spn_override_name">Movistar</string>
+        <bool name="config_show_datatraffic_dialog">true</bool>
         <map name="config_data_type_name_mcc_mnc">
             <item name="6">4G</item>
             <item name="7">4G+</item>
@@ -2065,6 +2080,7 @@
         </map>
     </cust_feature>
     <cust_feature mcc="334" mnc="20">
+        <bool name="support_call_clear_code">true</bool>
         <string name="spn_override_name">TELCEL</string>
     </cust_feature>
     <cust_feature mcc="432" mnc="35">
@@ -2099,6 +2115,7 @@
             <item>33,preferred_network_type_pref_entries_5g_preferred_dtag</item>
             <item>9,preferred_network_type_pref_entries_4g_preferred_dtag</item>
         </string-array>
+        <bool name="config_show_vowifi_qs">true</bool>
         <map name="config_data_type_name_mcc_mnc">
             <item name="6">LTE</item>
             <item name="7">LTE+</item>
@@ -2106,6 +2123,9 @@
         </map>
         <string name="spn_override_name">T-Mobile.pl</string>
         <bool name="config_status_bar_show_spn_when_airplane">true</bool>
+    </cust_feature>
+    <cust_feature mcc="460" mnc="55">
+        <bool name="lab_white_sim_ehplmn_list">true</bool>
     </cust_feature>
     <cust_feature mcc="228" mnc="03">
         <string name="spn_override_name">Salt</string>
@@ -2185,10 +2205,6 @@
             <item>33,preferred_network_type_pref_entries_5g_preferred</item>
             <item>9,preferred_network_type_pref_entries_4g_preferred</item>
         </string-array>
-        <bool name="set_cdma_call_forward_pref">true</bool>
-        <bool name="use_cdma_call_waiting">true</bool>
-        <bool name="disable_call_forward">false</bool>
-        <bool name="use_cdma_call_forward">true</bool>
         <string name="spn_override_name">KOR LG Uplus</string>
         <bool name="config_show_prefer_3g">false</bool>
         <bool name="config_prefer_2g_bool">false</bool>
@@ -2313,6 +2329,10 @@
         <string name="spn_override_name">MTN RWANDA</string>
     </cust_feature>
     <cust_feature mcc="724" mnc="10">
+        <string-array name="preferred_network_type_list">
+            <item>32,preferred_network_type_pref_entries_5g_preferred</item>
+            <item>9,preferred_network_type_pref_entries_4g_preferred</item>
+        </string-array>
         <bool name="config_operator_disable_imsRegOpt">true</bool>
         <string name="spn_override_name">VIVO</string>
         <bool name="config_status_bar_show_mobile_type_when_wifi_on">true</bool>
@@ -2423,14 +2443,6 @@
         <integer name="config_status_bar_vowifi_drawable_type">1</integer>
         <bool name="config_status_bar_show_mobile_type_in_mms">true</bool>
     </cust_feature>
-    <cust_feature mcc="334" mnc="020">
-        <string name="spn_override_name">TELCEL</string>
-        <map name="config_data_type_name_mcc_mnc">
-            <item name="7">4.5G</item>
-            <item name="9">4.5G</item>
-        </map>
-        <bool name="config_show_carrier_in_status_bar_header">true</bool>
-    </cust_feature>
     <cust_feature mcc="302" mnc="340">
         <string name="spn_override_name">Execulink Telecom</string>
     </cust_feature>
@@ -2449,6 +2461,15 @@
             <item name="11">5G+</item>
             <item name="12">5G++</item>
         </map>
+    </cust_feature>
+    <cust_feature mcc="334" mnc="020">
+        <bool name="support_call_clear_code">true</bool>
+        <string name="spn_override_name">TELCEL</string>
+        <map name="config_data_type_name_mcc_mnc">
+            <item name="7">4.5G</item>
+            <item name="9">4.5G</item>
+        </map>
+        <bool name="config_show_carrier_in_status_bar_header">true</bool>
     </cust_feature>
     <cust_feature mcc="250" mnc="03">
         <string name="spn_override_name">ROSTELECOM</string>
@@ -2524,6 +2545,9 @@
         <string name="spn_override_name">VIDEOCON</string>
     </cust_feature>
     <cust_feature mcc="262" mnc="09">
+        <map name="config_data_type_name_mcc_mnc">
+            <item name="11">5G+</item>
+        </map>
         <bool name="support_convert_ussd_mode">true</bool>
         <bool name="empty_initial_attach_apn">true</bool>
         <bool name="config_statusbar_hide_volte">true</bool>
@@ -2786,6 +2810,7 @@
         <string name="spn_override_name">ETISALAT TOGO</string>
     </cust_feature>
     <cust_feature mcc="460" mnc="11">
+        <bool name="lab_white_sim_hplmn_list">true</bool>
         <string name="spn_override_name">CHN-CT</string>
     </cust_feature>
     <cust_feature mcc="618" mnc="01">
@@ -2853,6 +2878,7 @@
         <string name="spn_override_name">DIALOG</string>
     </cust_feature>
     <cust_feature mcc="260" mnc="01">
+        <bool name="config_show_vowifi_qs">true</bool>
         <bool name="config_disable_mms_without_vowifi">true</bool>
         <string name="spn_override_name">Plus</string>
     </cust_feature>
@@ -2956,10 +2982,6 @@
             <item>9,preferred_network_type_pref_entries_4g_preferred</item>
             <item>0,preferred_network_type_pref_entries_3g_preferred</item>
         </string-array>
-        <bool name="set_cdma_call_forward_pref">true</bool>
-        <bool name="use_cdma_call_waiting">true</bool>
-        <bool name="disable_call_forward">false</bool>
-        <bool name="use_cdma_call_forward">true</bool>
         <string name="spn_override_name">KOR SK Telecom</string>
         <bool name="config_prefer_2g_bool">false</bool>
         <bool name="empty_initial_attach_apn">true</bool>
@@ -3017,6 +3039,10 @@
         <string name="spn_override_name">MOVITEL</string>
     </cust_feature>
     <cust_feature mcc="724" mnc="23">
+        <string-array name="preferred_network_type_list">
+            <item>32,preferred_network_type_pref_entries_5g_preferred</item>
+            <item>9,preferred_network_type_pref_entries_4g_preferred</item>
+        </string-array>
         <bool name="config_operator_disable_imsRegOpt">true</bool>
         <string name="spn_override_name">VIVO</string>
         <bool name="config_status_bar_show_mobile_type_when_wifi_on">true</bool>
@@ -3071,10 +3097,6 @@
             <item>9,preferred_network_type_pref_entries_4g_preferred</item>
             <item>0,preferred_network_type_pref_entries_3g_preferred</item>
         </string-array>
-        <bool name="set_cdma_call_forward_pref">true</bool>
-        <bool name="use_cdma_call_waiting">true</bool>
-        <bool name="disable_call_forward">false</bool>
-        <bool name="use_cdma_call_forward">true</bool>
         <string name="spn_override_name">KT</string>
         <bool name="config_prefer_2g_bool">false</bool>
         <bool name="empty_initial_attach_apn">true</bool>
@@ -3137,16 +3159,17 @@
             <item>33,preferred_network_type_pref_entries_5g_preferred_dtag</item>
             <item>9,preferred_network_type_pref_entries_4g_preferred_dtag</item>
         </string-array>
-        <string name="config_wfc_display_spn_name">COSMOTE WiFi Calling</string>
-        <integer name="config_operator_wifi_eap_method">5</integer>
-        <string name="config_customized_wifi_ssid">COSMOTEWiFiAuto</string>
-        <bool name="config_support_wifi_customization">true</bool>
+        <bool name="show_nr_advanced_for_nsa">false</bool>
+        <integer name="config_status_bar_5g_plus_strategy">1</integer>
         <map name="config_data_type_name_mcc_mnc">
             <item name="6">4G</item>
             <item name="7">4G+</item>
             <item name="9">4G</item>
-            <item name="12">5G</item>
         </map>
+        <string name="config_wfc_display_spn_name">COSMOTE WiFi Calling</string>
+        <integer name="config_operator_wifi_eap_method">5</integer>
+        <string name="config_customized_wifi_ssid">COSMOTEWiFiAuto</string>
+        <bool name="config_support_wifi_customization">true</bool>
         <bool name="config_status_bar_show_spn_when_airplane">true</bool>
     </cust_feature>
     <cust_feature mcc="710">
@@ -3251,6 +3274,7 @@
         <string name="spn_override_name">SOMTEL</string>
     </cust_feature>
     <cust_feature mcc="520" mnc="00">
+        <bool name="is_only_show_plmn">true</bool>
         <integer name="config_operator_wifi_eap_method">4</integer>
         <string name="config_customized_wifi_ssid">   .@ TrueMove H</string>
         <string name="spn_override_name">TH 3G+</string>
@@ -3312,6 +3336,7 @@
         <string name="spn_override_name">IND airtel</string>
     </cust_feature>
     <cust_feature mcc="214" mnc="04">
+        <bool name="es_orange_mvno">true</bool>
         <bool name="config_show_vowifi_qs">true</bool>
         <integer name="config_status_bar_vowifi_drawable_type">1</integer>
         <bool name="show_wifi_calling_notification">true</bool>
@@ -3379,8 +3404,6 @@
         <map name="config_data_type_name_mcc_mnc">
             <item name="9">4G</item>
         </map>
-        <integer name="config_status_bar_volte_drawable_type">1</integer>
-        <integer name="config_status_bar_vowifi_drawable_type">2</integer>
     </cust_feature>
     <cust_feature mcc="628" mnc="02">
         <string name="spn_override_name">ETISALAT GAB</string>
@@ -3464,6 +3487,7 @@
     <cust_feature mcc="214" mnc="05">
         <string name="spn_override_name">Movistar</string>
         <bool name="is_call_barring_no_need_password">true</bool>
+        <bool name="config_show_datatraffic_dialog">true</bool>
         <map name="config_data_type_name_mcc_mnc">
             <item name="6">4G</item>
             <item name="7">4G+</item>
@@ -3637,6 +3661,10 @@
         <string name="spn_override_name">CHN-CT</string>
     </cust_feature>
     <cust_feature mcc="724" mnc="06">
+        <string-array name="preferred_network_type_list">
+            <item>32,preferred_network_type_pref_entries_5g_preferred</item>
+            <item>9,preferred_network_type_pref_entries_4g_preferred</item>
+        </string-array>
         <bool name="config_operator_disable_imsRegOpt">true</bool>
         <string name="spn_override_name">VIVO</string>
         <bool name="config_status_bar_show_mobile_type_when_wifi_on">true</bool>
@@ -3667,6 +3695,9 @@
     </cust_feature>
     <cust_feature mcc="604" mnc="02">
         <string name="spn_override_name">inwi</string>
+    </cust_feature>
+    <cust_feature mcc="460" mnc="45">
+        <bool name="lab_white_sim_ehplmn_list">true</bool>
     </cust_feature>
     <cust_feature mcc="455" mnc="01">
         <string name="spn_override_name">CTM</string>
@@ -3701,12 +3732,6 @@
     <cust_feature mcc="302" mnc="490">
         <string name="spn_override_name">Freedom</string>
     </cust_feature>
-    <cust_feature mcc="260" mnc="06">
-        <string name="spn_override_name">PLAY</string>
-        <map name="plmn_network_display_rule">
-            <item name="network_display_config">4,3,PLAY</item>
-        </map>
-    </cust_feature>
     <cust_feature mcc="520" mnc="01">
         <string-array name="preferred_network_type_list">
             <item>33,preferred_network_type_pref_entries_5g_preferred</item>
@@ -3718,6 +3743,13 @@
         <string name="spn_override_name">AIS</string>
         <bool name="config_prefer_2g_bool">false</bool>
         <bool name="config_support_wifi_customization">true</bool>
+    </cust_feature>
+    <cust_feature mcc="260" mnc="06">
+        <bool name="config_show_vowifi_qs">true</bool>
+        <string name="spn_override_name">PLAY</string>
+        <map name="plmn_network_display_rule">
+            <item name="network_display_config">4,3,PLAY</item>
+        </map>
     </cust_feature>
     <cust_feature mcc="376" mnc="360">
         <string name="spn_override_name">IslandCom TCI</string>
@@ -3954,6 +3986,10 @@
         <string name="spn_override_name">VIVA BH</string>
     </cust_feature>
     <cust_feature mcc="724" mnc="11">
+        <string-array name="preferred_network_type_list">
+            <item>32,preferred_network_type_pref_entries_5g_preferred</item>
+            <item>9,preferred_network_type_pref_entries_4g_preferred</item>
+        </string-array>
         <bool name="config_operator_disable_imsRegOpt">true</bool>
         <string name="spn_override_name">VIVO</string>
         <bool name="config_status_bar_show_mobile_type_when_wifi_on">true</bool>
@@ -4055,6 +4091,7 @@
         <string name="spn_override_name">vodafone ES</string>
         <bool name="support_convert_ussd_mode">true</bool>
         <bool name="support_fdn_data_enable">true</bool>
+        <bool name="config_show_datatraffic_dialog">true</bool>
         <bool name="config_statusbar_hide_volte">true</bool>
     </cust_feature>
     <cust_feature mcc="358" mnc="050">
@@ -4082,7 +4119,6 @@
         <string name="spn_override_name">VIDEOCON</string>
     </cust_feature>
     <cust_feature mcc="460" mnc="02">
-        <bool name="support_fdn_data_enable">true</bool>
         <string name="spn_override_name">CHINA MOBILE</string>
     </cust_feature>
     <cust_feature mcc="614" mnc="04">
@@ -4320,14 +4356,17 @@
     <cust_feature mcc="424" mnc="03">
         <string name="spn_override_name">du</string>
     </cust_feature>
-    <cust_feature mcc="621" mnc="24">
-        <string name="spn_override_name">Spectranet</string>
-    </cust_feature>
     <cust_feature mcc="623" mnc="04">
         <string name="spn_override_name">NationLink</string>
     </cust_feature>
     <cust_feature mcc="405" mnc="843">
         <string name="spn_override_name">VIDEOCON</string>
+    </cust_feature>
+    <cust_feature mcc="621" mnc="24">
+        <string-array name="manual_network_using_spn">
+            <item>62124</item>
+        </string-array>
+        <string name="spn_override_name">Spectranet</string>
     </cust_feature>
     <cust_feature mcc="722" mnc="10">
         <string name="spn_override_name">Movistar</string>
@@ -4339,12 +4378,16 @@
         <string name="spn_override_name">FLOW</string>
     </cust_feature>
     <cust_feature mcc="515" mnc="02">
+        <map name="manual_network_spn_rule">
+            <item name="51501">3,G Starlink</item>
+        </map>
         <map name="manual_network_title_rule">
             <item name="51501">2,G Starlink</item>
         </map>
         <string name="spn_override_name">GLOBE</string>
     </cust_feature>
     <cust_feature mcc="460" mnc="00">
+        <bool name="lab_white_sim_hplmn_list">true</bool>
         <string name="spn_override_name">CHINA MOBILE</string>
     </cust_feature>
     <cust_feature mcc="280" mnc="20">
@@ -4539,6 +4582,9 @@
         <string name="spn_override_name">IND airtel</string>
     </cust_feature>
     <cust_feature mcc="262" mnc="02">
+        <map name="config_data_type_name_mcc_mnc">
+            <item name="11">5G+</item>
+        </map>
         <string name="spn_override_name">vodafone.de</string>
         <bool name="support_convert_ussd_mode">true</bool>
         <bool name="empty_initial_attach_apn">true</bool>
@@ -4806,6 +4852,7 @@
         <string name="spn_override_name">TATA DOCOMO</string>
     </cust_feature>
     <cust_feature mcc="740" mnc="00">
+        <bool name="spn_show_pnn_or_operator_name">true</bool>
         <bool name="is_only_show_plmn">true</bool>
         <bool name="config_operator_disable_imsRegOpt">true</bool>
         <map name="config_data_type_name_mcc_mnc">

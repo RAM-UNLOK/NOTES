@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <zero-volume-remind-packages>
+        <package name="tv.danmaku.bili"/>
+    </zero-volume-remind-packages>
+    <valid-gps-zero-volume-remind-packages>
+        <package name="com.autonavi.minimap"/>
+    </valid-gps-zero-volume-remind-packages>
+</config>

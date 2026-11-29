@@ -162,6 +162,7 @@ on post-fs-data
 #Thermal
     mkdir /data/vendor/thermal 0771 root system
     mkdir /data/vendor/thermal/config 0771 root system
+    mkdir /data/vendor/thermal/log 0771 root system
     chown system system /sys/class/thermal/thermal_message/sconfig
     chown system system /sys/class/thermal/thermal_message/boost
     chown system system /sys/class/thermal/thermal_message/temp_state
@@ -187,6 +188,11 @@ on post-fs-data
     chmod 0444 /sys/kernel/thermal/cpu_atc
     chown system system /sys/kernel/thermal/gpu_atc
     chmod 0444 /sys/kernel/thermal/gpu_atc
+    chown system system /sys/class/thermal/thermal_message/therm_log_enable
+    chown system system /sys/class/thermal/thermal_message/foreground_app_name
+    chown system system /sys/class/thermal/thermal_message/config_daily_track
+    chown system system /sys/class/thermal/thermal_message/boost_daily_track
+    chown system system /sys/class/thermal/thermal_message/boost_perapp_track
 
 # MIUI ADD: Performance_BoostFramework
     chown system system /sys/module/perf_helper/mimd/mimdtrigger
@@ -200,6 +206,11 @@ on post-fs-data
     chown root system /sys/powersave/boost
     chmod 0664 /sys/powersave/boost
 # END Power_PowerSaveModeV2
+
+    chown root system /dev/xr_perf_actuator
+    chmod 666 /dev/xr_perf_actuator
+    chown root system /dev/xr_fbt
+    chmod 666 /dev/xr_fbt
 
 # MIUI ADD: Power_UnionPowerCore
     chown root system /sys/unionpower/frame_jank

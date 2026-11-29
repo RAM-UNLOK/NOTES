@@ -201,17 +201,6 @@
       "packageName": "com.taobao.taobao",
       "enabledViewConfigList": [
         {
-          "activityName": "com.taobao.taolive.room.TaoLiveVideoActivity",
-          "config": [
-            {
-              "className": "*",
-              "idResourceName": "*",
-              "autoHandwritingEnabled": false,
-              "comment": "淘宝直播间整个页面，因为手写笔点击无法唤出输入框/BUGOS2-32712"
-            }
-          ]
-        },
-        {
           "activityName": "com.taobao.tao.TBMainActivity",
           "config": [
             {
@@ -333,16 +322,44 @@
       ]
     },
     {
-      "packageName": "com.fenbi.android.zenglish",
-      "enabledViewConfigList": [
+      "packageName": "com.fenbi.android.zenglish.hd",
+      "expandViewConfigList": [
         {
-          "activityName": "com.fenbi.android.zebraenglish.authlogin.activity.LoginGuideActivity",
+          "activityName": "com.fenbi.android.zebraenglish.login.activity.LoginActivity",
           "config": [
             {
               "className": "EditText",
               "idResourceName": "id/input",
-              "autoHandwritingEnabled": false,
-              "comment": "斑马AI验证码书写区域为空，验证码输入框加黑处理/BUGOS2-183881"
+              "expandViewInfoList": [
+                {
+                  "idResourceName": "*",
+                  "className": "VerificationInput",
+                  "level": 2
+                }
+              ],
+              "comment": "斑马AI验证码书写区域为空，扩展验证码输入框可写区域/ISS-202609-00004021A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "packageName": "com.fenbi.android.zenglish",
+      "expandViewConfigList": [
+        {
+          "activityName": "com.fenbi.android.zebraenglish.login.activity.LoginActivity",
+          "config": [
+            {
+              "className": "EditText",
+              "idResourceName": "id/input",
+              "expandViewInfoList": [
+                {
+                  "idResourceName": "*",
+                  "className": "VerificationInput",
+                  "level": 2
+                }
+              ],
+              "comment": "斑马AI验证码书写区域为空，扩展验证码输入框可写区域/ISS-202609-00004021A"
             }
           ]
         }
@@ -456,6 +473,16 @@
               "idResourceName": "id/web_view",
               "className": "RichEditorWebView",
               "comment": "笔记富文本编辑框，使用webview实现，不支持撤销重做笔势，加黑处理/BUGOS2-22076"
+            }
+          ]
+        },
+        {
+          "activityName": "com.miui.notes.notesui.feature.note.presentation.list.AINoteListActivity",
+          "config": [
+            {
+              "idResourceName": "*",
+              "className": "*",
+              "comment": "笔记富文本编辑框，使用webview实现，不支持撤销重做笔势，加黑处理/ISS-202607-00005701A"
             }
           ]
         }
@@ -650,15 +677,113 @@
     },
     {
       "packageName": "com.UCMobile",
-      "enabledViewConfigList": [
+      "expandViewConfigList": [
         {
           "activityName": "com.uc.browser.InnerUCMobile",
           "config": [
             {
+              "idResourceName": "*",
               "className": "NewEditText",
+              "expandViewInfoList": [
+                {
+                  "idResourceName": "id/edittext",
+                  "className": "EditTextCandidateForSearch",
+                  "level": 1,
+                  "ignoreHitRegion": true
+                }
+              ]
+            },
+            {
+              "idResourceName": "*",
+              "className": "i",
+              "expandViewInfoList": [
+                {
+                  "idResourceName": "*",
+                  "className": "i",
+                  "level": 0,
+                  "ignoreHitRegion": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "packageName": "com.smile.gifmaker",
+      "enabledViewConfigList": [
+        {
+          "activityName": "com.yxcorp.gifshow.webview.pad.KwaiYodaWebViewActivityTablet",
+          "config": [
+            {
+              "className": "*",
               "idResourceName": "*",
               "autoHandwritingEnabled": false,
-              "comment": "UC浏览器首页搜索框无法书写，强制加黑，BUGOS2-535863"
+              "comment": "快手平板Yoda WebView页面无法书写，强制加黑"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "packageName": "com.larus.nova",
+      "deferFirstFocusConfigList": [
+        {
+          "activityName": "com.larus.home.impl.MainActivity",
+          "config": [
+            {
+              "idResourceName": "id/input_text",
+              "className": "ChatInputText",
+              "comment": "豆包对话页输入框，笔首次未聚焦落笔微抖被随手写吞掉单击，延迟到第二次落笔再起笔/MUT-641634"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "packageName": "com.microsoft.emmx",
+      "enabledViewConfigList": [
+        {
+          "activityName": "com.microsoft.authentication.internal.OneAuthNavigationActivity",
+          "config": [
+            {
+              "className": "*",
+              "idResourceName": "*",
+              "autoHandwritingEnabled": false,
+              "comment": "Edge浏览器Microsoft登录页面属webview，无法书写，加黑处理/BUGOS2-851404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "packageName": "com.tencent.mm",
+      "boundsOffsetConfigList": [
+        {
+          "activityName": "com.tencent.mm.ui.chatting.ChattingUI",
+          "config": [
+            {
+              "className": "MMEditText",
+              "idResourceName": "*",
+              "offsetLeftDp": "10",
+              "offsetTopDp": "10",
+              "offsetRightDp": "10",
+              "offsetBottomDp": "40",
+              "comment": "微信聊天页面对话框默认扩展热区遮挡底部消息，用户尝试用笔长按消息进行操作却误触随手写，此处缩小顶部扩展热区至10dp/ISS-202607-00095436A"
+            }
+          ]
+        },
+        {
+          "activityName": "com.tencent.mm.plugin.finder.ui.FinderHomeUI",
+          "config": [
+            {
+              "className": "FinderCommentEditText",
+              "idResourceName": "*",
+              "offsetLeftDp": "10",
+              "offsetTopDp": "10",
+              "offsetRightDp": "10",
+              "offsetBottomDp": "40",
+              "comment": "微信视频号评论区页面对话框默认扩展热区遮挡底部消息，用户尝试用笔在评论区滑动却误触随手写，此处缩小顶部扩展热区/ISS-202607-00029306A"
             }
           ]
         }

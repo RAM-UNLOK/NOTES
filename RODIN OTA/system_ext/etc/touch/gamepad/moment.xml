@@ -1,0 +1,740 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- item内容以byte解析,大小不能超过255 , 16进制-->
+<resources>
+    <string-array name="high_light_moments" translatable="false">
+        <item>assist-true-0</item>    <!-- 助攻: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+        <item>first_blood-true-1</item>    <!-- 一血: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+        <item>kill-true-2</item>    <!-- 普通击杀: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+        <item>double_kill-true-3</item>    <!-- 双杀: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+        <item>triple_kill-true-4</item>    <!-- 三杀: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+        <item>quadra_kill-true-5</item>    <!-- 四杀: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+        <item>penta_kill-true-6</item>    <!-- 五杀: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+        <item>hexa_kill-true-7</item>    <!-- 六杀: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+        <item>septa_kill-true-8</item>    <!-- 七杀: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+        <item>octa_kill-true-9</item>    <!-- 八杀: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+        <item>sharpness-true-B</item>    <!-- 锋芒毕露: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+        <item>invincible-true-C</item>    <!-- 无坚不摧: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+        <item>unstoppable-true-D</item>    <!-- 无人能档: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+        <item>overwhelm-true-E</item>    <!-- 横扫千军: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+        <item>matchless-true-F</item>    <!-- 天下无双: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+        <item>victory-true-10</item>    <!-- 对局成功: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+        <item>defeat-false-11</item>    <!-- 对局失败: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+        <item>dominator-true-12</item>    <!-- 击杀暴君: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+        <item>storm_dragon-true-13</item>    <!-- 击杀风暴龙王: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+        <item>overlord-true-14</item>    <!-- 击杀主宰: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+        <item>debug-true-FF</item>    <!-- debug用: 高光名称,  true: 使能此时刻,  0: TGPA下发的value -->
+    </string-array>
+    <!-- 助攻 -->
+    <string-array name="assist" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>18</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>0F</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+        <!-- 灯效 -->
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- mode, 00:常亮, 01:呼吸 -->
+
+        <item>00</item>      <!-- color; 颜色-byte4-->
+        <item>01</item>      <!-- color, 颜色-byte3-->
+        <item>FF</item>      <!-- color, 颜色-byte2-->
+        <item>AA</item>      <!-- color, 颜色-byte1-->
+
+        <item>00</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>C8</item>    <!-- lightUpTimeL, 亮灯时长低字节 -->
+
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>00</item>    <!-- lightDownTimeL, 灭灯时长低字节 -->
+
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>01</item>    <!-- repeat, 重复次数 -->
+        <!-- 震效 -->
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- vibrationTimeH 震动时间高字节 -->
+        <item>C8</item>    <!-- vibrationTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- vibrationDownTimeH 停震时间高字节 -->
+        <item>00</item>    <!-- vibrationDownTimeL 停震时间低字节 -->
+        <item>FF</item>    <!-- amplitude 振幅, 0 - 255 -->
+        <item>01</item>      <!-- repeat, 重复次数 -->
+
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+    <!-- 一血 -->
+    <string-array name="first_blood" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>18</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>0F</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- mode, 00:常亮, 01:呼吸 -->
+
+        <item>00</item>      <!-- color; 颜色-byte4-->
+        <item>5E</item>      <!-- color, 颜色-byte3-->
+        <item>17</item>      <!-- color, 颜色-byte2-->
+        <item>EB</item>      <!-- color, 颜色-byte1-->
+
+        <item>00</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>C8</item>    <!-- lightUpTimeL, 亮灯时长低字节 -->
+
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>00</item>    <!-- lightDownTimeL, 灭灯时长低字节 -->
+
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>1</item>      <!-- repeat, 重复次数 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- vibrationTimeH 震动时间高字节 -->
+        <item>C8</item>    <!-- vibrationTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- vibrationDownTimeH 停震时间高字节 -->
+        <item>00</item>    <!-- vibrationDownTimeL 停震时间低字节 -->
+        <item>FF</item>    <!-- amplitude 振幅, 0 - 255 -->
+        <item>01</item>      <!-- repeat, 重复次数 -->
+
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+    <!-- 普通击杀 -->
+    <string-array name="kill" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>18</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>0F</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- mode, 00:常亮, 01:呼吸 -->
+
+        <item>00</item>      <!-- color; 颜色-byte4-->
+        <item>5E</item>      <!-- color, 颜色-byte3-->
+        <item>17</item>      <!-- color, 颜色-byte2-->
+        <item>EB</item>      <!-- color, 颜色-byte1-->
+
+        <item>00</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>C8</item>    <!-- lightUpTimeL, 亮灯时长低字节 -->
+
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>00</item>    <!-- lightDownTimeL, 灭灯时长低字节 -->
+
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>01</item>      <!-- repeat, 重复次数 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- vibrationTimeH 震动时间高字节 -->
+        <item>C8</item>    <!-- vibrationTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- vibrationDownTimeH 停震时间高字节 -->
+        <item>00</item>    <!-- vibrationDownTimeL 停震时间低字节 -->
+        <item>FF</item>    <!-- amplitude 振幅, 0 - 255 -->
+        <item>01</item>      <!-- repeat, 重复次数 -->
+
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+    <!-- 双杀 -->
+    <string-array name="double_kill" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>18</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>0F</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- mode, 00:常亮, 01:呼吸 -->
+
+        <item>00</item>      <!-- color; 颜色-byte4-->
+        <item>FC</item>      <!-- color, 颜色-byte3-->
+        <item>7B</item>      <!-- color, 颜色-byte2-->
+        <item>9B</item>      <!-- color, 颜色-byte1-->
+
+        <item>00</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>64</item>    <!-- lightUpTimeL, 亮灯时长低字节 -->
+
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>96</item>    <!-- lightDownTimeL, 灭灯时长低字节 -->
+
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>02</item>      <!-- repeat, 重复次数 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- vibrationTimeH 震动时间高字节 -->
+        <item>64</item>    <!-- vibrationTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- vibrationDownTimeH 停震时间高字节 -->
+        <item>96</item>    <!-- vibrationDownTimeL 停震时间低字节 -->
+        <item>FF</item>    <!-- amplitude 振幅, 0 - 255 -->
+        <item>02</item>      <!-- repeat, 重复次数 -->
+
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+    <!-- 三杀 -->
+    <string-array name="triple_kill" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>18</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>0F</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- mode, 00:常亮, 01:呼吸 -->
+
+        <item>00</item>      <!-- color; 颜色-byte4-->
+        <item>FC</item>      <!-- color, 颜色-byte3-->
+        <item>7B</item>      <!-- color, 颜色-byte2-->
+        <item>9B</item>      <!-- color, 颜色-byte1-->
+
+        <item>00</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>64</item>    <!-- lightUpTimeL, 亮灯时长低字节 -->
+
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>96</item>    <!-- lightDownTimeL, 灭灯时长低字节 -->
+
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>2</item>      <!-- repeat, 重复次数 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- vibrationTimeH 震动时间高字节 -->
+        <item>64</item>    <!-- vibrationTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- vibrationDownTimeH 停震时间高字节 -->
+        <item>96</item>    <!-- vibrationDownTimeL 停震时间低字节 -->
+        <item>FF</item>    <!-- amplitude 振幅, 0 - 255 -->
+        <item>2</item>      <!-- repeat, 重复次数 -->
+
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+    <!-- 四杀 -->
+    <string-array name="quadra_kill" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>18</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>0F</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- mode, 00:常亮, 01:呼吸 -->
+
+        <item>00</item>      <!-- color; 颜色-byte4-->
+        <item>FF</item>      <!-- color, 颜色-byte3-->
+        <item>01</item>      <!-- color, 颜色-byte2-->
+        <item>D5</item>      <!-- color, 颜色-byte1-->
+
+        <item>00</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>64</item>    <!-- lightUpTimeL, 亮灯时长低字节 -->
+
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>64</item>    <!-- lightDownTimeL, 灭灯时长低字节 -->
+
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>3</item>      <!-- repeat, 重复次数 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- vibrationTimeH 震动时间高字节 -->
+        <item>64</item>    <!-- vibrationTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- vibrationDownTimeH 停震时间高字节 -->
+        <item>64</item>    <!-- vibrationDownTimeL 停震时间低字节 -->
+        <item>FF</item>    <!-- amplitude 振幅, 0 - 255 -->
+        <item>3</item>      <!-- repeat, 重复次数 -->
+
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+    <!-- 五杀 -->
+    <string-array name="penta_kill" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>18</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>0F</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- mode, 00:常亮, 01:呼吸 -->
+
+        <item>00</item>      <!-- color; 颜色-byte4-->
+        <item>FF</item>      <!-- color, 颜色-byte3-->
+        <item>00</item>      <!-- color, 颜色-byte2-->
+        <item>00</item>      <!-- color, 颜色-byte1-->
+
+        <item>02</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>BC</item>    <!-- lightUpTimeL, 亮灯时长低字节 -->
+
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>00</item>    <!-- lightDownTimeL, 灭灯时长低字节 -->
+
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>01</item>      <!-- repeat, 重复次数 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>02</item>      <!-- vibrationTimeH 震动时间高字节 -->
+        <item>BC</item>    <!-- vibrationTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- vibrationDownTimeH 停震时间高字节 -->
+        <item>00</item>    <!-- vibrationDownTimeL 停震时间低字节 -->
+        <item>FF</item>    <!-- amplitude 振幅, 0 - 255 -->
+        <item>01</item>      <!-- repeat, 重复次数 -->
+
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+    <!-- 六杀 -->
+    <string-array name="hexa_kill" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>18</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>0F</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- mode, 00:常亮, 01:呼吸 -->
+
+        <item>00</item>      <!-- color; 颜色-byte4-->
+        <item>FF</item>      <!-- color, 颜色-byte3-->
+        <item>00</item>      <!-- color, 颜色-byte2-->
+        <item>00</item>      <!-- color, 颜色-byte1-->
+
+        <item>02</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>BC</item>    <!-- lightUpTimeL, 亮灯时长低字节 -->
+
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>00</item>    <!-- lightDownTimeL, 灭灯时长低字节 -->
+
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>01</item>      <!-- repeat, 重复次数 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>02</item>      <!-- vibrationTimeH 震动时间高字节 -->
+        <item>BC</item>    <!-- vibrationTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- vibrationDownTimeH 停震时间高字节 -->
+        <item>00</item>    <!-- vibrationDownTimeL 停震时间低字节 -->
+        <item>FF</item>    <!-- amplitude 振幅, 0 - 255 -->
+        <item>01</item>      <!-- repeat, 重复次数 -->
+
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+    <!-- 七杀 -->
+    <string-array name="septa_kill" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>18</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>0F</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- mode, 00:常亮, 01:呼吸 -->
+
+        <item>00</item>      <!-- color; 颜色-byte4-->
+        <item>FF</item>      <!-- color, 颜色-byte3-->
+        <item>00</item>      <!-- color, 颜色-byte2-->
+        <item>00</item>      <!-- color, 颜色-byte1-->
+
+        <item>02</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>BC</item>    <!-- lightUpTimeL, 亮灯时长低字节 -->
+
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>00</item>    <!-- lightDownTimeL, 灭灯时长低字节 -->
+
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>01</item>      <!-- repeat, 重复次数 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>02</item>      <!-- vibrationTimeH 震动时间高字节 -->
+        <item>BC</item>    <!-- vibrationTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- vibrationDownTimeH 停震时间高字节 -->
+        <item>00</item>    <!-- vibrationDownTimeL 停震时间低字节 -->
+        <item>FF</item>    <!-- amplitude 振幅, 0 - 255 -->
+        <item>01</item>      <!-- repeat, 重复次数 -->
+
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+    <!-- 八杀 -->
+    <string-array name="octa_kill" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>18</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>0F</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- mode, 00:常亮, 01:呼吸 -->
+
+        <item>00</item>      <!-- color; 颜色-byte4-->
+        <item>FF</item>      <!-- color, 颜色-byte3-->
+        <item>00</item>      <!-- color, 颜色-byte2-->
+        <item>00</item>      <!-- color, 颜色-byte1-->
+
+        <item>02</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>BC</item>    <!-- lightUpTimeL, 亮灯时长低字节 -->
+
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>00</item>    <!-- lightDownTimeL, 灭灯时长低字节 -->
+
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>01</item>      <!-- repeat, 重复次数 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>02</item>      <!-- vibrationTimeH 震动时间高字节 -->
+        <item>BC</item>    <!-- vibrationTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- vibrationDownTimeH 停震时间高字节 -->
+        <item>00</item>    <!-- vibrationDownTimeL 停震时间低字节 -->
+        <item>FF</item>    <!-- amplitude 振幅, 0 - 255 -->
+        <item>01</item>      <!-- repeat, 重复次数 -->
+
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+    <!-- 锋芒毕露 -->
+    <string-array name="sharpness" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>18</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>0F</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- mode, 00:常亮, 01:呼吸 -->
+
+        <item>00</item>      <!-- color; 颜色-byte4-->
+        <item>FC</item>      <!-- color, 颜色-byte3-->
+        <item>7B</item>      <!-- color, 颜色-byte2-->
+        <item>9B</item>      <!-- color, 颜色-byte1-->
+
+        <item>00</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>64</item>    <!-- lightUpTimeL, 亮灯时长低字节 -->
+
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>96</item>    <!-- lightDownTimeL, 灭灯时长低字节 -->
+
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>02</item>      <!-- repeat, 重复次数 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- vibrationTimeH 震动时间高字节 -->
+        <item>64</item>    <!-- vibrationTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- vibrationDownTimeH 停震时间高字节 -->
+        <item>96</item>    <!-- vibrationDownTimeL 停震时间低字节 -->
+        <item>FF</item>    <!-- amplitude 振幅, 0 - 255 -->
+        <item>02</item>      <!-- repeat, 重复次数 -->
+
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+    <!-- 无坚不摧 -->
+    <string-array name="invincible" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>18</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>0F</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- mode, 00:常亮, 01:呼吸 -->
+
+        <item>00</item>      <!-- color; 颜色-byte4-->
+        <item>FC</item>      <!-- color, 颜色-byte3-->
+        <item>7B</item>      <!-- color, 颜色-byte2-->
+        <item>9B</item>      <!-- color, 颜色-byte1-->
+
+        <item>00</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>64</item>    <!-- lightUpTimeL, 亮灯时长低字节 -->
+
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>96</item>    <!-- lightDownTimeL, 灭灯时长低字节 -->
+
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>02</item>      <!-- repeat, 重复次数 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- vibrationTimeH 震动时间高字节 -->
+        <item>64</item>    <!-- vibrationTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- vibrationDownTimeH 停震时间高字节 -->
+        <item>96</item>    <!-- vibrationDownTimeL 停震时间低字节 -->
+        <item>FF</item>    <!-- amplitude 振幅, 0 - 255 -->
+        <item>02</item>      <!-- repeat, 重复次数 -->
+
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+    <!-- 无人能档 -->
+    <string-array name="unstoppable" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>18</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>0F</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- mode, 00:常亮, 01:呼吸 -->
+
+        <item>00</item>      <!-- color; 颜色-byte4-->
+        <item>FC</item>      <!-- color, 颜色-byte3-->
+        <item>7B</item>      <!-- color, 颜色-byte2-->
+        <item>9B</item>      <!-- color, 颜色-byte1-->
+
+        <item>00</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>64</item>    <!-- lightUpTimeL, 亮灯时长低字节 -->
+
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>96</item>    <!-- lightDownTimeL, 灭灯时长低字节 -->
+
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>02</item>      <!-- repeat, 重复次数 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- vibrationTimeH 震动时间高字节 -->
+        <item>64</item>    <!-- vibrationTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- vibrationDownTimeH 停震时间高字节 -->
+        <item>96</item>    <!-- vibrationDownTimeL 停震时间低字节 -->
+        <item>FF</item>    <!-- amplitude 振幅, 0 - 255 -->
+        <item>02</item>      <!-- repeat, 重复次数 -->
+
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+    <!-- 横扫千军 -->
+    <string-array name="overwhelm" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>18</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>0F</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- mode, 00:常亮, 01:呼吸 -->
+
+        <item>00</item>      <!-- color; 颜色-byte4-->
+        <item>FF</item>      <!-- color, 颜色-byte3-->
+        <item>01</item>      <!-- color, 颜色-byte2-->
+        <item>D5</item>      <!-- color, 颜色-byte1-->
+
+        <item>00</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>64</item>    <!-- lightUpTimeL, 亮灯时长低字节 -->
+
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>64</item>    <!-- lightDownTimeL, 灭灯时长低字节 -->
+
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>3</item>      <!-- repeat, 重复次数 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- vibrationTimeH 震动时间高字节 -->
+        <item>64</item>    <!-- vibrationTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- vibrationDownTimeH 停震时间高字节 -->
+        <item>64</item>    <!-- vibrationDownTimeL 停震时间低字节 -->
+        <item>FF</item>    <!-- amplitude 振幅, 0 - 255 -->
+        <item>3</item>      <!-- repeat, 重复次数 -->
+
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+    <!-- 天下无双 -->
+    <string-array name="matchless" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>18</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>0F</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- mode, 00:常亮, 01:呼吸 -->
+
+        <item>00</item>      <!-- color; 颜色-byte4-->
+        <item>FF</item>      <!-- color, 颜色-byte3-->
+        <item>01</item>      <!-- color, 颜色-byte2-->
+        <item>D5</item>      <!-- color, 颜色-byte1-->
+
+        <item>00</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>64</item>    <!-- lightUpTimeL, 亮灯时长低字节 -->
+
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>64</item>    <!-- lightDownTimeL, 灭灯时长低字节 -->
+
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>3</item>      <!-- repeat, 重复次数 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- vibrationTimeH 震动时间高字节 -->
+        <item>64</item>    <!-- vibrationTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- vibrationDownTimeH 停震时间高字节 -->
+        <item>64</item>    <!-- vibrationDownTimeL 停震时间低字节 -->
+        <item>FF</item>    <!-- amplitude 振幅, 0 - 255 -->
+        <item>3</item>      <!-- repeat, 重复次数 -->
+
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+    <!-- 对局成功 -->
+    <string-array name="victory" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>18</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>0F</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>01</item>      <!-- mode, 00:常亮, 01:呼吸 -->
+
+        <item>00</item>      <!-- color; 颜色-byte4-->
+        <item>01</item>      <!-- color, 颜色-byte3-->
+        <item>FF</item>      <!-- color, 颜色-byte2-->
+        <item>AA</item>      <!-- color, 颜色-byte1-->
+
+        <item>05</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>14</item>    <!-- lightUpTimeL, 亮灯时长低字节 -->
+
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>0</item>    <!-- lightDownTimeL, 灭灯时长低字节 -->
+
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>01</item>      <!-- repeat, 重复次数 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>05</item>      <!-- vibrationTimeH 震动时间高字节 -->
+        <item>14</item>    <!-- vibrationTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- vibrationDownTimeH 停震时间高字节 -->
+        <item>00</item>    <!-- vibrationDownTimeL 停震时间低字节 -->
+        <item>FF</item>    <!-- amplitude 振幅, 0 - 255 -->
+        <item>01</item>      <!-- repeat, 重复次数 -->
+
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+    <!-- 对局失败 -->
+    <string-array name="defeat" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>18</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>0F</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- mode, 00:常亮, 01:呼吸 -->
+
+        <item>00</item>      <!-- color; 颜色-byte4-->
+        <item>00</item>      <!-- color, 颜色-byte3-->
+        <item>00</item>      <!-- color, 颜色-byte2-->
+        <item>F5</item>      <!-- color, 颜色-byte1-->
+
+        <item>02</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>58</item>    <!-- lightUpTimeL, 亮灯时长低字节 -->
+
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>00</item>    <!-- lightDownTimeL, 灭灯时长低字节 -->
+
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>1</item>      <!-- repeat, 重复次数 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>02</item>      <!-- vibrationTimeH 震动时间高字节 -->
+        <item>58</item>    <!-- vibrationTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- vibrationDownTimeH 停震时间高字节 -->
+        <item>00</item>    <!-- vibrationDownTimeL 停震时间低字节 -->
+        <item>FF</item>    <!-- amplitude 振幅, 0 - 255 -->
+        <item>1</item>      <!-- repeat, 重复次数 -->
+
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+    <!-- 击杀暴君 -->
+    <string-array name="dominator" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>18</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>0F</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- mode, 00:常亮, 01:呼吸 -->
+
+        <item>00</item>      <!-- color; 颜色-byte4-->
+        <item>FC</item>      <!-- color, 颜色-byte3-->
+        <item>7B</item>      <!-- color, 颜色-byte2-->
+        <item>9B</item>      <!-- color, 颜色-byte1-->
+
+        <item>00</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>64</item>    <!-- lightUpTimeL, 亮灯时长低字节 -->
+
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>96</item>    <!-- lightDownTimeL, 灭灯时长低字节 -->
+
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>02</item>      <!-- repeat, 重复次数 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- vibrationTimeH 震动时间高字节 -->
+        <item>64</item>    <!-- vibrationTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- vibrationDownTimeH 停震时间高字节 -->
+        <item>96</item>    <!-- vibrationDownTimeL 停震时间低字节 -->
+        <item>FF</item>    <!-- amplitude 振幅, 0 - 255 -->
+        <item>02</item>      <!-- repeat, 重复次数 -->
+
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+    <!-- 击杀风暴龙王 -->
+    <string-array name="storm_dragon" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>18</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>0F</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- mode, 00:常亮, 01:呼吸 -->
+
+        <item>00</item>      <!-- color; 颜色-byte4-->
+        <item>FC</item>      <!-- color, 颜色-byte3-->
+        <item>7B</item>      <!-- color, 颜色-byte2-->
+        <item>9B</item>      <!-- color, 颜色-byte1-->
+
+        <item>00</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>64</item>    <!-- lightUpTimeL, 亮灯时长低字节 -->
+
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>96</item>    <!-- lightDownTimeL, 灭灯时长低字节 -->
+
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>02</item>      <!-- repeat, 重复次数 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- vibrationTimeH 震动时间高字节 -->
+        <item>64</item>    <!-- vibrationTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- vibrationDownTimeH 停震时间高字节 -->
+        <item>96</item>    <!-- vibrationDownTimeL 停震时间低字节 -->
+        <item>FF</item>    <!-- amplitude 振幅, 0 - 255 -->
+        <item>02</item>      <!-- repeat, 重复次数 -->
+
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+    <!-- 击杀主宰 -->
+    <string-array name="overlord" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>18</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>0F</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- mode, 00:常亮, 01:呼吸 -->
+
+        <item>00</item>      <!-- color; 颜色-byte4-->
+        <item>FC</item>      <!-- color, 颜色-byte3-->
+        <item>7B</item>      <!-- color, 颜色-byte2-->
+        <item>9B</item>      <!-- color, 颜色-byte1-->
+
+        <item>00</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>64</item>    <!-- lightUpTimeL, 亮灯时长低字节 -->
+
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>96</item>    <!-- lightDownTimeL, 灭灯时长低字节 -->
+
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>02</item>      <!-- repeat, 重复次数 -->
+
+        <item>00</item>      <!-- valid, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- vibrationTimeH 震动时间高字节 -->
+        <item>64</item>    <!-- vibrationTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- vibrationDownTimeH 停震时间高字节 -->
+        <item>96</item>    <!-- vibrationDownTimeL 停震时间低字节 -->
+        <item>FF</item>    <!-- amplitude 振幅, 0 - 255 -->
+        <item>02</item>      <!-- repeat, 重复次数 -->
+
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+    <string-array name="debug" translatable="false">
+        <item>AB</item>      <!-- protocol, 包头 -->
+        <item>18</item>      <!-- length,整个数据长度, 包含包头和校验 -->
+        <item>0F</item>      <!-- cmdH, 命令编号 -->
+        <item>01</item>      <!-- cmdL, 命令编号 -->
+
+        <item>01</item>      <!-- validLed, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- modeLed, 00:常亮, 01:呼吸 -->
+
+        <item>00</item>      <!-- color4; 颜色-byte4-->
+        <item>01</item>      <!-- color3, 颜色-byte3-->
+        <item>FF</item>      <!-- color2, 颜色-byte2-->
+        <item>AA</item>      <!-- color1, 颜色-byte1-->
+
+        <item>00</item>    <!-- lightUpTimeH, 亮灯时长高字节 -->
+        <item>64</item>    <!-- lightUpTimeL, 亮灯时长低字节 -->
+
+        <item>00</item>    <!-- lightDownTimeH, 灭灯时长高字节 -->
+        <item>64</item>    <!-- lightDownTimeL, 灭灯时长低字节 -->
+
+        <item>64</item>    <!-- luminance, 亮度值百分比, 呼吸: 从灭到固定最大亮度值呼吸; 常亮: 固定亮度 -->
+        <item>1</item>      <!-- repeatLed, 重复次数 -->
+
+        <item>01</item>      <!-- validVibrator, 是否执行, 0:不执行， 1：执行 -->
+        <item>00</item>      <!-- vibrationUpTimeH 震动时间高字节 -->
+        <item>64</item>    <!-- vibrationUpTimeL 震动时间低字节 -->
+        <item>00</item>      <!-- vibrationDownTimeH 停震时间高字节 -->
+        <item>64</item>    <!-- vibrationDownTimeL 停震时间低字节 -->
+        <item>FF</item>    <!-- amplitude 振幅, 0 - 255 -->
+        <item>1</item>      <!-- repeatVibrator, 重复次数 -->
+
+        <item>0</item>      <!-- sum, 校验码,无需填写,代码自动计算生成 -->
+    </string-array>
+</resources>

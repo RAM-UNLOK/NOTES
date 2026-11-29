@@ -1,0 +1,29 @@
+<rule key="0x4900111">
+    <bytecodes>
+        <!-- aget-char x0 x1 x2 -->
+        <bytecode hex="0x4900111" />
+    </bytecodes>
+    <natives>
+        <!-- add32_i tmp x1 #12 -->
+        <native hex="0x11003008" />
+        <!-- ldrh_r_l1 x0 tmp x2 -->
+        <native hex="0x78607900" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="32" />
+        </patch>
+        <patch width="5">
+            <location offset="5" />
+        </patch>
+        <patch width="5">
+            <location offset="48" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+        <constraint type="0" value="2" indexes="0x00000004" />
+    </constraints>
+    <stackmaps />
+</rule>

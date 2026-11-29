@@ -4,20 +4,20 @@
   <ui>
     <lifecycle>
       <action type="onCreate">
-        <if condition="getPlatform();=mt6881">
-          <cmd name="read_cmd" cmd_type="at_cmd">AT+EANTFRCTUNER?;+EANTFRCTUNER:&lt;15&gt;[,lte_ii,],&lt;15&gt;[,nr_ii,]</cmd>
+        <if condition="getPlatform();=mt6858,mt6993,mt6899,mt6991,mt6878,mt6897,mt6989">
+          <cmd name="read_cmd" cmd_type="at_cmd">AT+EANTFRCTUNER?;+EANTFRCTUNER:&lt;12&gt;[,lte_ii,],&lt;12&gt;[,nr_ii,]</cmd>
         </if>
         <else>
-          <cmd name="read_cmd" cmd_type="at_cmd">AT+EANTFRCTUNER?;+EANTFRCTUNER:&lt;12&gt;[,lte_ii,],&lt;12&gt;[,nr_ii,]</cmd>
+          <cmd name="read_cmd" cmd_type="at_cmd">AT+EANTFRCTUNER?;+EANTFRCTUNER:&lt;15&gt;[,lte_ii,],&lt;15&gt;[,nr_ii,]</cmd>
         </else>
       </action>
     </lifecycle>
     <element ui_type="GroupView" label="LTE">
       <grid>outside</grid>
-      <sub_element batch_element="lte0~11" column="3"/>
+      <sub_element batch_element="lte0~14" column="3"/>
       <element ui_type="Spinner" label="ANT" >
         <field>lte</field>
-        <default>0</default>
+        <default>7</default>
         <options batch_range="0~5">
           <option index="6" label="CLAT" value="6" />
           <option index="7" label="Disable" value="-1" />
@@ -28,10 +28,10 @@
     <element ui_type="GroupView" label="NR">
       <slave_id>nr_group</slave_id>
       <grid>outside</grid>
-      <sub_element batch_element="nr0~11" column="3"/>
+      <sub_element batch_element="nr0~14" column="3"/>
       <element ui_type="Spinner" label="ANT" >
         <field>nr</field>
-        <default>0</default>
+        <default>7</default>
         <options batch_range="0~5">
           <option index="6" label="CLAT" value="6" />
           <option index="7" label="Disable" value="-1" />
@@ -56,16 +56,16 @@
       <sub_element column="2"/>
       <element ui_type="Button" label="Read">
         <action>
-        <if condition="getPlatform();=mt6881">
-          <cmd name="read_cmd" cmd_type="at_cmd">AT+EANTFRCTUNER?;+EANTFRCTUNER:&lt;15&gt;[,lte_ii,],&lt;15&gt;[,nr_ii,]</cmd>
+        <if condition="getPlatform();=mt6858,mt6993,mt6899,mt6991,mt6878,mt6897,mt6989">
+          <cmd name="read_cmd" cmd_type="at_cmd">AT+EANTFRCTUNER?;+EANTFRCTUNER:&lt;12&gt;[,lte_ii,],&lt;12&gt;[,nr_ii,]</cmd>
         </if>
         <else>
-          <cmd name="read_cmd" cmd_type="at_cmd">AT+EANTFRCTUNER?;+EANTFRCTUNER:&lt;12&gt;[,lte_ii,],&lt;12&gt;[,nr_ii,]</cmd>
+          <cmd name="read_cmd" cmd_type="at_cmd">AT+EANTFRCTUNER?;+EANTFRCTUNER:&lt;15&gt;[,lte_ii,],&lt;15&gt;[,nr_ii,]</cmd>
         </else>
         </action>
       </element>
       <element ui_type="Button" label="Write">
-        <action batch_range="0~11">
+        <action batch_range="0~14">
           <if condition="lte_ii&lt;0,1,2,3,4,5,6,-1">
            <cmd name="init_ant_lte_cmd" cmd_type="at_cmd">AT+EANTFRCTUNER=_ii,127,0</cmd>
            <cmd name="set_ant_lte_cmd" cmd_type="at_cmd">AT+EANTFRCTUNER=_ii,lte_ii,0</cmd>
@@ -92,7 +92,7 @@
         </options>
       </element>
       <element ui_type="Button" label="Write All">
-        <action batch_range="0~11">
+        <action batch_range="0~14">
           <if condition="conditionAll&lt;0,1,2,3,4,5,6,-1">
             <cmd cmd_type="at_cmd" name="init_ant_all_cmd">AT+EANTFRCTUNER=_ii,127,0</cmd>
             <cmd cmd_type="at_cmd" name="set_ant_all_cmd">AT+EANTFRCTUNER=_ii,conditionAll,0</cmd>

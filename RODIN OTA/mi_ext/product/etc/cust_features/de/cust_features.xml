@@ -3,5 +3,6 @@
     <cust_feature>
         <bool name="unsupport_call_recording_gl">true</bool>
         <integer name="config_operator_cust_wifi">1</integer>
+        <bool name="config_show_written_offer">true</bool>
     </cust_feature>
 </cust_features>

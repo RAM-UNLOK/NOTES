@@ -1,0 +1,23 @@
+<rule key="0x8a00021">
+    <bytecodes>
+        <!-- double-to-int x0 d1 -->
+        <bytecode hex="0x8a00021" />
+    </bytecodes>
+    <natives>
+        <!-- fcvtd2i x0 d1 -->
+        <native hex="0x1e780000" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="0" />
+        </patch>
+        <patch width="5">
+            <location offset="5" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+    </constraints>
+    <stackmaps />
+</rule>

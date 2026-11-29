@@ -1,0 +1,27 @@
+<rule key="0xac00222">
+    <bytecodes>
+        <!-- sub-double d0 d1 d2 -->
+        <bytecode hex="0xac00222" />
+    </bytecodes>
+    <natives>
+        <!-- fsub64 d0 d1 d2 -->
+        <native hex="0x1e603800" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="0" />
+        </patch>
+        <patch width="5">
+            <location offset="5" />
+        </patch>
+        <patch width="5">
+            <location offset="16" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+        <constraint type="0" value="2" indexes="0x00000004" />
+    </constraints>
+    <stackmaps />
+</rule>

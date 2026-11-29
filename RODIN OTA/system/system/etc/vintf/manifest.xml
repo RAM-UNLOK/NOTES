@@ -3,16 +3,6 @@
         system/libhidl/vintfdata/manifest.xml
 -->
 <manifest version="9.0" type="framework">
-    <hal format="hidl" max-level="6">
-        <name>android.frameworks.displayservice</name>
-        <transport>hwbinder</transport>
-        <fqname>@1.0::IDisplayService/default</fqname>
-    </hal>
-    <hal format="hidl" max-level="5">
-        <name>android.frameworks.schedulerservice</name>
-        <transport>hwbinder</transport>
-        <fqname>@1.0::ISchedulingPolicyService/default</fqname>
-    </hal>
     <hal format="aidl">
         <name>android.frameworks.sensorservice</name>
         <fqname>ISensorManager/default</fqname>
@@ -50,5 +40,7 @@
         <version>34</version>
         <version>35</version>
         <version>36</version>
+        <version>37</version>
+        <version>CinnamonBun</version>
     </system-sdk>
 </manifest>

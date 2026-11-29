@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- MIUI ADD: Telephony_DecoupledXring-->
+<!-- MIUI ADD: Telephony_MiuiTelephonyFrame-->
 <!--
 This XML file declares which signature|privileged permissions should be granted to privileged
 applications that come with the platform
@@ -38,4 +38,4 @@ applications that come with the platform
     </privapp-permissions>
 
 </permissions>
-<!-- END Telephony_DecoupledXring-->
+<!-- END Telephony_MiuiTelephonyFrame-->

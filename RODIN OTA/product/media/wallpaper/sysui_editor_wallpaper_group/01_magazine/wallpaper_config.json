@@ -8,8 +8,6 @@
         {
             "thumbPath": "./magazine01.jpg",
             "originPath": "./magazine01.jpg",
-            "maskPath": "./magazine01_mask.jpg",
-            "mattingMode": 2,
             "type": "wallpaper"
         },
         {

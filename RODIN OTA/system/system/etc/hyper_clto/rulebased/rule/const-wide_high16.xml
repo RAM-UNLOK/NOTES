@@ -1,0 +1,23 @@
+<rule key="0x1900031">
+    <bytecodes>
+        <!-- const-wide/high16 x0 i1 -->
+        <bytecode hex="0x1900031" />
+    </bytecodes>
+    <natives>
+        <!-- movz64_l48 x0 i1 -->
+        <native hex="0xd2e00000" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="0" />
+        </patch>
+        <patch width="16">
+            <location offset="5" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+    </constraints>
+    <stackmaps />
+</rule>

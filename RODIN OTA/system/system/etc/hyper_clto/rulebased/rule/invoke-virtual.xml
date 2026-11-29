@@ -1,0 +1,29 @@
+<rule key="0x6e00033">
+    <bytecodes>
+        <!-- invoke-virtual i0 i1 -->
+        <bytecode hex="0x6e00033" />
+    </bytecodes>
+    <natives>
+        <!-- ldr64 X0 X0 i0 -->
+        <native hex="0xf9400000" />
+        <!-- ldr64 lr X0 i1 -->
+        <native hex="0xf940001e" />
+        <!-- blr lr -->
+        <native hex="0xd63f03c0" />
+    </natives>
+    <patches>
+        <patch width="12">
+            <location offset="10" />
+        </patch>
+        <patch width="12">
+            <location offset="42" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+    </constraints>
+    <stackmaps>
+        <stackmap dex="0" offset="12" />
+    </stackmaps>
+</rule>

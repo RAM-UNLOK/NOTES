@@ -1,0 +1,23 @@
+<rule key="0x100052">
+    <bytecodes>
+        <!-- move d0 s1 -->
+        <bytecode hex="0x100052" />
+    </bytecodes>
+    <natives>
+        <!-- fldr32 d0 sp s1 -->
+        <native hex="0xbd4003e0" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="0" />
+        </patch>
+        <patch width="12">
+            <location offset="10" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+    </constraints>
+    <stackmaps />
+</rule>

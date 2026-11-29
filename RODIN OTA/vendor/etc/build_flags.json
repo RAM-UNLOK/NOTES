@@ -2038,7 +2038,7 @@
       },
       "value": {
         "Val": {
-          "StringValue": "global"
+          "StringValue": "eea"
         }
       }
     },
@@ -2110,7 +2110,7 @@
       },
       "value": {
         "Val": {
-          "StringValue": "2026-10-01"
+          "StringValue": "2026-11-01"
         }
       }
     },

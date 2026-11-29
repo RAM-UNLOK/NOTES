@@ -1,0 +1,33 @@
+<rule key="0xed00131">
+    <bytecodes>
+        <!-- write-barrier x0 i1 x2 -->
+        <bytecode hex="0xed00131" />
+    </bytecodes>
+    <natives>
+        <!-- cbz32 x0 #4 -->
+        <native hex="0x34000080" />
+        <!-- ldr64 ip0 tr i1 -->
+        <native hex="0xf9400270" />
+        <!-- lsr32_i ip1 x2 #10 -->
+        <native hex="0x530a7c11" />
+        <!-- strb_r ip0 ip0 ip1 -->
+        <native hex="0x38316a10" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="0" />
+        </patch>
+        <patch width="12">
+            <location offset="42" />
+        </patch>
+        <patch width="5">
+            <location offset="69" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+        <constraint type="0" value="2" indexes="0x00000004" />
+    </constraints>
+    <stackmaps />
+</rule>

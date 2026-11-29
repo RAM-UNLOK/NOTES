@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- MIUI ADD: Telephony_MiuiTelephonyFrame-->
 <permissions>
     <privapp-permissions package="com.android.phone">
         <permission name="android.permission.NFC" />
         <permission name="android.permission.SECURE_ELEMENT_PRIVILEGED_OPERATION" />
     </privapp-permissions>
 </permissions>
+<!-- END Telephony_MiuiTelephonyFrame-->

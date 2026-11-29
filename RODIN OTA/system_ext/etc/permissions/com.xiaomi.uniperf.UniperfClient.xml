@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--MIUI ADD: Performance_BoostFramework-->
+<permissions>
+    <library name="com.xiaomi.uniperf.UniperfClient"
+            file="/system_ext/framework/UniperfClient.jar" />
+</permissions>
+<!--END Performance_BoostFramework-->

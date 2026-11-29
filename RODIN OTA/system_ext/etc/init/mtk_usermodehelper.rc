@@ -1,2 +1,0 @@
-on early-init
-    write /proc/sys/kernel/poweroff_cmd "/bin/reboot -p"

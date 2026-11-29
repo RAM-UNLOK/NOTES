@@ -26,4 +26,8 @@
     <remove-aer-feature-device device="flourite_p" />  <!--P16UP, PROJFEAT-692607-->
     <remove-aer-feature-device device="kunzite_p" />  <!--P17P, LCFEAT-136989-->
     <remove-aer-feature-device device="guitar_p" />  <!--P85P, LCFEAT-301416-->
+    <remove-aer-feature-device device="leedsa_p" />  <!--leedsa_p, WTFEAT-140420-->
+    <remove-aer-feature-device device="mist_p" />  <!--P19P, BUGOS2-842608-->
+    <remove-aer-feature-device device="iolite_p" />  <!--MOSCOWP, HQFEAT-354359-->
+    <remove-aer-feature-device device="steppe_p" />  <!--LEEDSP, WTFEAT-261383-->
 </config>

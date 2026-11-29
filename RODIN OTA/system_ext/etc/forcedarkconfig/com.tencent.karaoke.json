@@ -79,30 +79,6 @@
           ]
         },
         {
-          "viewName": "com.tencent.mtt.hippy.views.image.HippyImageView",
-          "forceDark": true,
-          "usage": 103,
-          "backgroundUsage": 103,
-          "conditions": [
-            {
-              "parent": 0,
-              "viewName": "com.tencent.mtt.hippy.views.view.HippyViewGroup",
-              "index": -1
-            },
-            {
-              "parent": 2,
-              "viewName": "com.tencent.mtt.hippy.HippyRootView",
-              "index": -1
-            },
-            {
-              "parent": 7,
-              "viewName": "androidx.appcompat.widget.ContentFrameLayout",
-              "index": -1,
-              "id": "content"
-            }
-          ]
-        },
-        {
           "viewName": "kk.design.KKImageView",
           "forceDark": false,
           "conditions": [

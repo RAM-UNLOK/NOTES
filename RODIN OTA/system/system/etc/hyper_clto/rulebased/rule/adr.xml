@@ -1,0 +1,13 @@
+<rule key="0xf200000">
+    <bytecodes>
+        <!-- adr -->
+        <bytecode hex="0xf200000" />
+    </bytecodes>
+    <natives>
+        <!-- adr lr #3 -->
+        <native hex="0x1000007e" />
+    </natives>
+    <patches />
+    <constraints />
+    <stackmaps />
+</rule>

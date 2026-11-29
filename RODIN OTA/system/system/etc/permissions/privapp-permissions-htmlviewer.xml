@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permissions>
+    <!-- MIUI ADD: OTA_PROVISION
+         SettingsBannerManager 注册 banner 时要写 Settings.Secure，需要
+         WRITE_SECURE_SETTINGS。随 HTMLViewer 一起进 ROM，见 Android.mk -->
+    <privapp-permissions package="com.android.htmlviewer">
+        <permission name="android.permission.WRITE_SECURE_SETTINGS" />
+    </privapp-permissions>
+    <!-- END OTA_PROVISION -->
+</permissions>

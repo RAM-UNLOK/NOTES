@@ -1,0 +1,12 @@
+{
+    "NOT_ISSUE_LIST":{
+        "NonError" : [0]
+    },
+    "SANITY_TEMPORARY_BLACKLIST":{
+        "NonError" : [0]
+    },
+    "TOMBSTONE_FUNCTION":{
+        "isEnable": false
+    },
+    "CURRENT_STAGE" : 0
+}

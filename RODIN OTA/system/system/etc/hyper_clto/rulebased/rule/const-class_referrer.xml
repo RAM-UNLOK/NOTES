@@ -1,0 +1,25 @@
+<rule key="0x1c00004">
+    <bytecodes>
+        <!-- const-class l0 -->
+        <bytecode hex="0x1c00004" />
+    </bytecodes>
+    <natives>
+        <!-- ldr64 tmp sp #0 -->
+        <native hex="0xf94003e8" />
+        <!-- adr lr #3 -->
+        <native hex="0x1000007e" />
+        <!-- ldr32 X0 tmp #0 -->
+        <native hex="0xb9400100" />
+        <!-- cbnz64 mark l0 -->
+        <native hex="0xb5000014" />
+    </natives>
+    <patches>
+        <patch width="19">
+            <location offset="101" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+    </constraints>
+    <stackmaps />
+</rule>

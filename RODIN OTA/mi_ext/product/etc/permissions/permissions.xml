@@ -1,0 +1,7 @@
+<?xml version="1.0" ?>
+<permissions>
+   <privapp-permissions package="com.microsoft.appmanager">
+        <permission name="android.permission.LOCAL_MAC_ADDRESS"/>
+        <permission name="android.permission.MANAGE_WIFI_NETWORK_SELECTION"/>
+    </privapp-permissions>
+</permissions>

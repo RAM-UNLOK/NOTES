@@ -1,0 +1,30 @@
+<rule key="0x1400331">
+    <bytecodes>
+        <!-- const x0 i1 i2 -->
+        <bytecode hex="0x1400331" />
+    </bytecodes>
+    <natives>
+        <!-- movz32_l16 x0 i1 -->
+        <native hex="0x52a00000" />
+        <!-- movk32 x0 i2 -->
+        <native hex="0x72800000" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="0" />
+            <location offset="32" />
+        </patch>
+        <patch width="16">
+            <location offset="5" />
+        </patch>
+        <patch width="16">
+            <location offset="37" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+        <constraint type="0" value="2" indexes="0x00000004" />
+    </constraints>
+    <stackmaps />
+</rule>

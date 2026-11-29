@@ -26,6 +26,102 @@
     },
     {
       "flag_declaration": {
+        "name": "RELEASE_ACONFIG_DEFAULT_ALLOW_JAVA_IMPL_INTERFACE_REMOVAL",
+        "namespace": "system_performance",
+        "description": "When true, default to allowing removal of unnecessary internal Java aconfig codegen whenever possible.",
+        "value": {
+          "Val": {
+            "UnspecifiedValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_ACONFIG_FINALIZE_NON_API_FLAGS",
+        "namespace": "core_experiments_team_internal",
+        "description": "When true, non-API exported flags will be provided to record-finalized-flags.",
+        "value": {
+          "Val": {
+            "BoolValue": true
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_ACONFIG_FINGERPRINT_CPP",
+        "namespace": "core_experiments_team_internal",
+        "description": "Control checking the fingerprint in the cpp codegen.",
+        "value": {
+          "Val": {
+            "UnspecifiedValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_ACONFIG_FINGERPRINT_RUST",
+        "namespace": "core_experiments_team_internal",
+        "description": "Control checking the fingerprint in the rust codegen.",
+        "value": {
+          "Val": {
+            "UnspecifiedValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
         "name": "RELEASE_ACONFIG_FLAG_DEFAULT_PERMISSION",
         "namespace": "android_UNKNOWN",
         "description": "The default permission for all flags",
@@ -50,12 +146,78 @@
     },
     {
       "flag_declaration": {
+        "name": "RELEASE_ACONFIG_INCLUDE_CONTACTS_PICKER_APP",
+        "namespace": "profile_experiences",
+        "description": "Enables preinstallation of the system ContactsPicker app.",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_ACONFIG_INCLUDE_EYE_DROPPER_APP",
+        "namespace": "web_apps_on_chromeos_and_android",
+        "description": "Enables preinstallation of the system EyeDropper app.",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
         "name": "RELEASE_ACONFIG_NEW_EXPORTED",
         "namespace": "core_experiments_team_internal",
         "description": "Control if generated exported java flag library read from new storage.",
         "value": {
           "Val": {
             "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_ACONFIG_OPTIMIZE_READ_ONLY_JAVA",
+        "namespace": "system_performance",
+        "description": "When true, read-only Java flag reads will return their default value directly, bypassing any test override support.",
+        "value": {
+          "Val": {
+            "UnspecifiedValue": false
           }
         },
         "workflow": 1,
@@ -98,8 +260,56 @@
     },
     {
       "flag_declaration": {
+        "name": "RELEASE_ACONFIG_STORAGE_VERSION",
+        "namespace": "core_experiments_team_internal",
+        "description": "Control storage file version for aconfig flags.",
+        "value": {
+          "Val": {
+            "StringValue": "2"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_ACONFIG_SUPPORT_MINOR_SDK",
+        "namespace": "core_experiments_team_internal",
+        "description": "Control checking the full SDK level for exported flags guarding finalized APIs.",
+        "value": {
+          "Val": {
+            "UnspecifiedValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
         "name": "RELEASE_ACONFIG_VALUE_SETS",
-        "namespace": "android_UNKNOWN",
+        "namespace": "build",
         "description": "Aconfig value sets assembled by release-config",
         "value": {
           "Val": {
@@ -116,7 +326,7 @@
       },
       "value": {
         "Val": {
-          "StringValue": "aconfig_value_set-platform_build_release-root aconfig_value_set-platform_build_release-ap3a aconfig_value_set-platform_build_release-ap4a aconfig_value_set-platform_build_release-bp1a aconfig_value_set-platform_build_release-bp2a aconfig_value_set-missi-mtk aconfig_value_set-missi-final"
+          "StringValue": "aconfig_value_set-platform_build_release-ap3a aconfig_value_set-platform_build_release-ap4a aconfig_value_set-platform_build_release-bp1a aconfig_value_set-platform_build_release-bp2a aconfig_value_set-platform_build_release-bp3a aconfig_value_set-platform_build_release-user aconfig_value_set-platform_build_release-bp4a aconfig_value_set-platform_build_release-mainline_2026_01 aconfig_value_set-platform_build_release-mainline_2026_02 aconfig_value_set-platform_build_release-cp1a aconfig_value_set-platform_build_release-mainline_2026_03 aconfig_value_set-platform_build_release-mainline_2026_04 aconfig_value_set-platform_build_release-cp2a aconfig_value_set-missi-final"
         }
       }
     },
@@ -146,6 +356,51 @@
     },
     {
       "flag_declaration": {
+        "name": "RELEASE_AISEAL_FRAMEWORK",
+        "namespace": "virtualization",
+        "description": "Adds AiSeal framework APIs to the system. AiSeal provides services for AI applications to store and process personal data inside pVM.",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_ANOMALY_DETECTOR",
+        "namespace": "backstage_power",
+        "description": "Flag will control the release of the anomaly detector inside the Profiling module apex.",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
         "name": "RELEASE_APEX_BOOT_JARS_PREBUILT_EXCLUDED_LIST",
         "namespace": "android_UNKNOWN",
         "description": "jars need to be excluded from Apex Boot Jars for targets with mainline prebuilts enabled.",
@@ -165,6 +420,31 @@
       "value": {
         "Val": {
           "StringValue": ""
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_APEX_CODECS",
+        "namespace": "codec_fwk",
+        "description": "If true, then the ApexCodecs is enabled",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor",
+          "com.android.media.swcodec"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
         }
       }
     },
@@ -262,28 +542,6 @@
         "Val": {
           "StringValue": "art.google.contributions.prebuilt"
         }
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_APEX_CONTRIBUTIONS_BLUETOOTH",
-        "namespace": "android_UNKNOWN",
-        "description": "Specify whether to use prebuilts or source this module",
-        "value": {
-          "Val": {
-            "UnspecifiedValue": false
-          }
-        },
-        "workflow": 3,
-        "containers": [
-          "product",
-          "system",
-          "system_ext",
-          "vendor"
-        ]
-      },
-      "value": {
-        "Val": null
       }
     },
     {
@@ -425,7 +683,9 @@
         ]
       },
       "value": {
-        "Val": null
+        "Val": {
+          "StringValue": "crashrecovery.google.contributions.prebuilt"
+        }
       }
     },
     {
@@ -670,28 +930,6 @@
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_APEX_CONTRIBUTIONS_NFC",
-        "namespace": "android_UNKNOWN",
-        "description": "Specify whether to use prebuilts or source this module",
-        "value": {
-          "Val": {
-            "UnspecifiedValue": false
-          }
-        },
-        "workflow": 3,
-        "containers": [
-          "product",
-          "system",
-          "system_ext",
-          "vendor"
-        ]
-      },
-      "value": {
-        "Val": null
-      }
-    },
-    {
-      "flag_declaration": {
         "name": "RELEASE_APEX_CONTRIBUTIONS_ONDEVICEPERSONALIZATION",
         "namespace": "android_UNKNOWN",
         "description": "Specify whether to use prebuilts or source this module",
@@ -740,25 +978,6 @@
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_APEX_CONTRIBUTIONS_PRIMARY_LIBS",
-        "namespace": "android_UNKNOWN",
-        "description": "flag to enable prebuilts for primary libs module (DCLA)",
-        "value": {
-          "Val": {
-            "UnspecifiedValue": false
-          }
-        },
-        "workflow": 3,
-        "containers": [
-          "system"
-        ]
-      },
-      "value": {
-        "Val": null
-      }
-    },
-    {
-      "flag_declaration": {
         "name": "RELEASE_APEX_CONTRIBUTIONS_PROFILING",
         "namespace": "android_UNKNOWN",
         "description": "Specify whether to use prebuilts or source this module",
@@ -776,7 +995,9 @@
         ]
       },
       "value": {
-        "Val": null
+        "Val": {
+          "StringValue": "profiling.google.contributions.prebuilt"
+        }
       }
     },
     {
@@ -925,25 +1146,6 @@
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_APEX_CONTRIBUTIONS_TELEMETRY_TVP",
-        "namespace": "android_UNKNOWN",
-        "description": "flag to enable prebuilts for mainline telemetry tvp",
-        "value": {
-          "Val": {
-            "UnspecifiedValue": false
-          }
-        },
-        "workflow": 3,
-        "containers": [
-          "system"
-        ]
-      },
-      "value": {
-        "Val": null
-      }
-    },
-    {
-      "flag_declaration": {
         "name": "RELEASE_APEX_CONTRIBUTIONS_TZDATA",
         "namespace": "android_UNKNOWN",
         "description": "Specify whether to use prebuilts or source this module",
@@ -985,7 +1187,9 @@
         ]
       },
       "value": {
-        "Val": null
+        "Val": {
+          "StringValue": "uprobestats.google.contributions.prebuilt"
+        }
       }
     },
     {
@@ -1038,9 +1242,9 @@
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_APEX_MOUNT_DATA_APEX_EARLY",
-        "namespace": "android_UNKNOWN",
-        "description": "Mounts Data APEXes in apexd-bootstrap stage",
+        "name": "RELEASE_ART_COMPILE_APP_SEARCH_SERVICE_SPEED_PROFILE",
+        "namespace": "art_performance",
+        "description": "b/241823638: Flag to enable ART Speed Profile compilation for AppSearch module service.",
         "value": {
           "Val": {
             "BoolValue": false
@@ -1053,39 +1257,18 @@
       },
       "value": {
         "Val": {
-          "BoolValue": false
+          "BoolValue": true
         }
       }
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_APEX_USE_EROFS_PREINSTALLED",
-        "namespace": "android_UNKNOWN",
-        "description": "Uses erofs as a default file system for preinstalled/bundled APEXes.",
+        "name": "RELEASE_ART_COMPILE_BCP_APEX_SPEED_PROFILE",
+        "namespace": "art_cloud",
+        "description": "b/342163020: Flag to enable ART Speed Profile compilation for BCP Apex modules.",
         "value": {
           "Val": {
-            "BoolValue": false
-          }
-        },
-        "workflow": 1,
-        "containers": [
-          "system"
-        ]
-      },
-      "value": {
-        "Val": {
-          "BoolValue": false
-        }
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_APKCERTS_INSTALL_ONLY",
-        "namespace": "android_UNKNOWN",
-        "description": "If true, the entries in apkcerts.txt will be limited to the list of installed apps.",
-        "value": {
-          "Val": {
-            "BoolValue": false
+            "UnspecifiedValue": false
           }
         },
         "workflow": 1,
@@ -1098,15 +1281,15 @@
       },
       "value": {
         "Val": {
-          "BoolValue": false
+          "BoolValue": true
         }
       }
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_APPSEARCH_ENABLE_ISOLATED_STORAGE",
-        "namespace": "appsearch",
-        "description": "Use isolated storage for user data.",
+        "name": "RELEASE_ART_COMPILE_CONNECTIVITY_SERVICE_SPEED_PROFILE",
+        "namespace": "art_cloud",
+        "description": "b/241823638: Flag to enable ART Speed Profile compilation for Connectivity module service.",
         "value": {
           "Val": {
             "BoolValue": false
@@ -1119,7 +1302,7 @@
       },
       "value": {
         "Val": {
-          "BoolValue": false
+          "BoolValue": true
         }
       }
     },
@@ -1171,7 +1354,7 @@
     {
       "flag_declaration": {
         "name": "RELEASE_AVF_ALLOW_PREINSTALLED_APPS",
-        "namespace": "android_platform_virtualization",
+        "namespace": "virtualization",
         "description": "Enables acces to the AVF APIs to pre-installed apps.",
         "value": {
           "Val": {
@@ -1191,8 +1374,29 @@
     },
     {
       "flag_declaration": {
+        "name": "RELEASE_AVF_ENABLE_ADVANCE_MULTITENANCY",
+        "namespace": "virtualization",
+        "description": "Support for multiple payloads to share the pVM environment while preserving the security boundary between them (b/416251610)",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
         "name": "RELEASE_AVF_ENABLE_DEVICE_ASSIGNMENT",
-        "namespace": "android_platform_virtualization",
+        "namespace": "virtualization",
         "description": "Enables assigning hardware devices to the guest VMs. If this flag is enabled, then RELEASE_AVF_ENABLE_MICRODROID_VENDOR_MODULES must also be enabled.",
         "value": {
           "Val": {
@@ -1216,7 +1420,7 @@
     {
       "flag_declaration": {
         "name": "RELEASE_AVF_ENABLE_DICE_CHANGES",
-        "namespace": "android_platform_virtualization",
+        "namespace": "virtualization",
         "description": "Enables new DICE functionality in Microdroid VMs.",
         "value": {
           "Val": {
@@ -1240,7 +1444,7 @@
     {
       "flag_declaration": {
         "name": "RELEASE_AVF_ENABLE_EARLY_VM",
-        "namespace": "android_platform_virtualization",
+        "namespace": "virtualization",
         "description": "Adds supports for VMs in the early boot, before /data mount.",
         "value": {
           "Val": {
@@ -1261,7 +1465,7 @@
     {
       "flag_declaration": {
         "name": "RELEASE_AVF_ENABLE_LLPVM_CHANGES",
-        "namespace": "android_platform_virtualization",
+        "namespace": "virtualization",
         "description": "Enables new llPvm functionality in Microdroid VMs.",
         "value": {
           "Val": {
@@ -1284,29 +1488,8 @@
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_AVF_ENABLE_MICROFUCHSIA",
-        "namespace": "android_platform_virtualization",
-        "description": "Allows microfuchsia to run on AVF.",
-        "value": {
-          "Val": {
-            "BoolValue": false
-          }
-        },
-        "workflow": 1,
-        "containers": [
-          "system"
-        ]
-      },
-      "value": {
-        "Val": {
-          "BoolValue": false
-        }
-      }
-    },
-    {
-      "flag_declaration": {
         "name": "RELEASE_AVF_ENABLE_MULTI_TENANT_MICRODROID_VM",
-        "namespace": "android_platform_virtualization",
+        "namespace": "virtualization",
         "description": "Enables running multiple payloads in the same Microdroid VM instance.",
         "value": {
           "Val": {
@@ -1327,7 +1510,7 @@
     {
       "flag_declaration": {
         "name": "RELEASE_AVF_ENABLE_NETWORK",
-        "namespace": "android_platform_virtualization",
+        "namespace": "virtualization",
         "description": "Adds supports for network functionality in VMs.",
         "value": {
           "Val": {
@@ -1348,7 +1531,7 @@
     {
       "flag_declaration": {
         "name": "RELEASE_AVF_ENABLE_REMOTE_ATTESTATION",
-        "namespace": "android_platform_virtualization",
+        "namespace": "virtualization",
         "description": "Enables pVM remote attestation in Microdroid VM.",
         "value": {
           "Val": {
@@ -1371,29 +1554,8 @@
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_AVF_ENABLE_TPU_ASSIGNABLE_DEVICE",
-        "namespace": "android_platform_virtualization",
-        "description": "Adds userspace support for assigning TPU device to pVMs",
-        "value": {
-          "Val": {
-            "BoolValue": false
-          }
-        },
-        "workflow": 1,
-        "containers": [
-          "system"
-        ]
-      },
-      "value": {
-        "Val": {
-          "BoolValue": false
-        }
-      }
-    },
-    {
-      "flag_declaration": {
         "name": "RELEASE_AVF_ENABLE_VENDOR_MODULES",
-        "namespace": "android_platform_virtualization",
+        "namespace": "virtualization",
         "description": "Enables loading vendor modules (both kernel \u0026 userspace) in Microdroid VM.",
         "value": {
           "Val": {
@@ -1417,7 +1579,7 @@
     {
       "flag_declaration": {
         "name": "RELEASE_AVF_ENABLE_VIRT_CPUFREQ",
-        "namespace": "android_platform_virtualization",
+        "namespace": "virtualization",
         "description": "Enables Virtual Cpufreq support in Microdroid VM.",
         "value": {
           "Val": {
@@ -1441,7 +1603,7 @@
     {
       "flag_declaration": {
         "name": "RELEASE_AVF_ENABLE_VM_TO_TEE_SERVICES_ALLOWLIST",
-        "namespace": "android_platform_virtualization",
+        "namespace": "virtualization",
         "description": "Support for allowing some vms to access vendor smc services (b/360102915)",
         "value": {
           "Val": {
@@ -1462,7 +1624,7 @@
     {
       "flag_declaration": {
         "name": "RELEASE_AVF_ENABLE_WIDEVINE_PVM",
-        "namespace": "android_platform_virtualization",
+        "namespace": "virtualization",
         "description": "Adds supports for Widevine pVM",
         "value": {
           "Val": {
@@ -1482,9 +1644,9 @@
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_AVF_FIX_VM_FILES_STORAGE_LOCATION_b359439878",
-        "namespace": "android_platform_virtualization",
-        "description": "Fixes bug in how VM files are stored in apps data directory (b/359439878)",
+        "name": "RELEASE_AVF_FORWARD_ROOT_OF_TRUST_PROPS_TO_SECURITY_VM",
+        "namespace": "virtualization",
+        "description": "Enables forwarding root of trust system properties to the security VM",
         "value": {
           "Val": {
             "BoolValue": false
@@ -1497,14 +1659,14 @@
       },
       "value": {
         "Val": {
-          "BoolValue": false
+          "BoolValue": true
         }
       }
     },
     {
       "flag_declaration": {
         "name": "RELEASE_AVF_IMPROVE_DEBUGGABLE_VMS",
-        "namespace": "android_platform_virtualization",
+        "namespace": "virtualization",
         "description": "Improvements to debuggable VMs (e.g. tracing in guest VMs, earlycon)",
         "value": {
           "Val": {
@@ -1525,7 +1687,7 @@
     {
       "flag_declaration": {
         "name": "RELEASE_AVF_MICRODROID_KERNEL_VERSION",
-        "namespace": "android_platform_virtualization",
+        "namespace": "virtualization",
         "description": "Specify which Microdroid kernel version to use for Microdroid VMs.",
         "value": {
           "Val": {
@@ -1546,7 +1708,7 @@
     {
       "flag_declaration": {
         "name": "RELEASE_AVF_SUPPORT_CUSTOM_VM_WITH_PARAVIRTUALIZED_DEVICES",
-        "namespace": "android_platform_virtualization",
+        "namespace": "virtualization",
         "description": "Enable running custom VMs with paravirtualized devices.",
         "value": {
           "Val": {
@@ -1570,7 +1732,7 @@
     {
       "flag_declaration": {
         "name": "RELEASE_AVF_SUPPORT_LONG_RUNNING_VMS",
-        "namespace": "android_platform_virtualization",
+        "namespace": "virtualization",
         "description": "Improves support for long running VMs",
         "value": {
           "Val": {
@@ -1590,17 +1752,16 @@
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_BASE_OS_AKITA",
-        "namespace": "android_UNKNOWN",
-        "description": "Use this flag to set ro.build.version.base_os or ro.build.version.emergency_base_os for AKITArelease build. The value is set to the last approved build for the device. This is required for the SMR/EMR build to be recognized by the Partner Approvals portal.",
+        "name": "RELEASE_AVF_VALIDATE_CLIENT_VM_USING_DICE_INFO",
+        "namespace": "virtualization",
+        "description": "Validate client VM using DICE component name and security version",
         "value": {
           "Val": {
-            "StringValue": ""
+            "BoolValue": false
           }
         },
-        "workflow": 3,
+        "workflow": 1,
         "containers": [
-          "product",
           "system",
           "system_ext",
           "vendor"
@@ -1608,21 +1769,21 @@
       },
       "value": {
         "Val": {
-          "StringValue": ""
+          "BoolValue": true
         }
       }
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_BASE_OS_BLUEJAY",
-        "namespace": "android_UNKNOWN",
-        "description": "Use this flag to set ro.build.version.base_os or ro.build.version.emergency_base_os for BLUEJAYrelease build. The value is set to the last approved build for the device. This is required for the SMR/EMR build to be recognized by the Partner Approvals portal.",
+        "name": "RELEASE_BALANCE_JAVAC_SRCJAR_SHARDS",
+        "namespace": "build",
+        "description": "Whether to balance javac srcjar shards",
         "value": {
           "Val": {
-            "StringValue": ""
+            "BoolValue": false
           }
         },
-        "workflow": 3,
+        "workflow": 1,
         "containers": [
           "product",
           "system",
@@ -1632,223 +1793,7 @@
       },
       "value": {
         "Val": {
-          "StringValue": ""
-        }
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_BASE_OS_CHEETAH",
-        "namespace": "android_UNKNOWN",
-        "description": "Use this flag to set ro.build.version.base_os or ro.build.version.emergency_base_os for CHEETAHrelease build. The value is set to the last approved build for the device. This is required for the SMR/EMR build to be recognized by the Partner Approvals portal.",
-        "value": {
-          "Val": {
-            "StringValue": ""
-          }
-        },
-        "workflow": 3,
-        "containers": [
-          "product",
-          "system",
-          "system_ext",
-          "vendor"
-        ]
-      },
-      "value": {
-        "Val": {
-          "StringValue": ""
-        }
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_BASE_OS_FELIX",
-        "namespace": "android_UNKNOWN",
-        "description": "Use this flag to set ro.build.version.base_os or ro.build.version.emergency_base_os for FELIXrelease build. The value is set to the last approved build for the device. This is required for the SMR/EMR build to be recognized by the Partner Approvals portal.",
-        "value": {
-          "Val": {
-            "StringValue": ""
-          }
-        },
-        "workflow": 3,
-        "containers": [
-          "product",
-          "system",
-          "system_ext",
-          "vendor"
-        ]
-      },
-      "value": {
-        "Val": {
-          "StringValue": ""
-        }
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_BASE_OS_HUSKY",
-        "namespace": "android_UNKNOWN",
-        "description": "Use this flag to set ro.build.version.base_os or ro.build.version.emergency_base_os for HUSKYrelease build. The value is set to the last approved build for the device. This is required for the SMR/EMR build to be recognized by the Partner Approvals portal.",
-        "value": {
-          "Val": {
-            "StringValue": ""
-          }
-        },
-        "workflow": 3,
-        "containers": [
-          "product",
-          "system",
-          "system_ext",
-          "vendor"
-        ]
-      },
-      "value": {
-        "Val": {
-          "StringValue": ""
-        }
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_BASE_OS_LYNX",
-        "namespace": "android_UNKNOWN",
-        "description": "Use this flag to set ro.build.version.base_os or ro.build.version.emergency_base_os for LYNXrelease build. The value is set to the last approved build for the device. This is required for the SMR/EMR build to be recognized by the Partner Approvals portal.",
-        "value": {
-          "Val": {
-            "StringValue": ""
-          }
-        },
-        "workflow": 3,
-        "containers": [
-          "product",
-          "system",
-          "system_ext",
-          "vendor"
-        ]
-      },
-      "value": {
-        "Val": {
-          "StringValue": ""
-        }
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_BASE_OS_ORIOLE",
-        "namespace": "android_UNKNOWN",
-        "description": "Use this flag to set ro.build.version.base_os or ro.build.version.emergency_base_os for ORIOLErelease build. The value is set to the last approved build for the device. This is required for the SMR/EMR build to be recognized by the Partner Approvals portal.",
-        "value": {
-          "Val": {
-            "StringValue": ""
-          }
-        },
-        "workflow": 3,
-        "containers": [
-          "product",
-          "system",
-          "system_ext",
-          "vendor"
-        ]
-      },
-      "value": {
-        "Val": {
-          "StringValue": ""
-        }
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_BASE_OS_PANTHER",
-        "namespace": "android_UNKNOWN",
-        "description": "Use this flag to set ro.build.version.base_os or ro.build.version.emergency_base_os for PANTHERrelease build. The value is set to the last approved build for the device. This is required for the SMR/EMR build to be recognized by the Partner Approvals portal.",
-        "value": {
-          "Val": {
-            "StringValue": ""
-          }
-        },
-        "workflow": 3,
-        "containers": [
-          "product",
-          "system",
-          "system_ext",
-          "vendor"
-        ]
-      },
-      "value": {
-        "Val": {
-          "StringValue": ""
-        }
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_BASE_OS_RAVEN",
-        "namespace": "android_UNKNOWN",
-        "description": "Use this flag to set ro.build.version.base_os or ro.build.version.emergency_base_os for RAVENrelease build. The value is set to the last approved build for the device. This is required for the SMR/EMR build to be recognized by the Partner Approvals portal.",
-        "value": {
-          "Val": {
-            "StringValue": ""
-          }
-        },
-        "workflow": 3,
-        "containers": [
-          "product",
-          "system",
-          "system_ext",
-          "vendor"
-        ]
-      },
-      "value": {
-        "Val": {
-          "StringValue": ""
-        }
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_BASE_OS_SHIBA",
-        "namespace": "android_UNKNOWN",
-        "description": "Use this flag to set ro.build.version.base_os or ro.build.version.emergency_base_os for SHIBArelease build. The value is set to the last approved build for the device. This is required for the SMR/EMR build to be recognized by the Partner Approvals portal.",
-        "value": {
-          "Val": {
-            "StringValue": ""
-          }
-        },
-        "workflow": 3,
-        "containers": [
-          "product",
-          "system",
-          "system_ext",
-          "vendor"
-        ]
-      },
-      "value": {
-        "Val": {
-          "StringValue": ""
-        }
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_BASE_OS_TANGORPRO",
-        "namespace": "android_UNKNOWN",
-        "description": "Use this flag to set ro.build.version.base_os or ro.build.version.emergency_base_os for TANGORPRO release build. The value is set to the last approved build for the device. This is required for the SMR/EMR build to be recognized by the Partner Approvals portal.",
-        "value": {
-          "Val": {
-            "StringValue": ""
-          }
-        },
-        "workflow": 3,
-        "containers": [
-          "product",
-          "system",
-          "system_ext",
-          "vendor"
-        ]
-      },
-      "value": {
-        "Val": {
-          "StringValue": ""
+          "BoolValue": true
         }
       }
     },
@@ -1878,9 +1823,9 @@
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_BLUETOOTH_SOCKET_SERVICE",
-        "namespace": "android_UNKNOWN",
-        "description": "Enables Bluetooth Socket Service",
+        "name": "RELEASE_BLUETOOTH_LPP_SERVICE_INSTANCE",
+        "namespace": "bluetooth",
+        "description": "Enables Bluetooth Low Power Processor Service Instance",
         "value": {
           "Val": {
             "BoolValue": false
@@ -1896,7 +1841,7 @@
       },
       "value": {
         "Val": {
-          "BoolValue": false
+          "BoolValue": true
         }
       }
     },
@@ -1920,7 +1865,7 @@
       },
       "value": {
         "Val": {
-          "StringValue": "202504"
+          "StringValue": "202604"
         }
       }
     },
@@ -1932,6 +1877,30 @@
         "value": {
           "Val": {
             "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_BOOTLOADER_DETERMINISTIC_AVB_SALT",
+        "namespace": "build",
+        "description": "If true, a deterministic salt will be used in the avb signed bootloader.img partitions.",
+        "value": {
+          "Val": {
+            "UnspecifiedValue": false
           }
         },
         "workflow": 1,
@@ -1971,6 +1940,54 @@
     },
     {
       "flag_declaration": {
+        "name": "RELEASE_BUILD_AFDO_PROFILE_VERSION",
+        "namespace": "llvm_and_toolchains",
+        "description": "Control which version of AFDO profiles is used",
+        "value": {
+          "Val": {
+            "StringValue": ""
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "15119254-next"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_BUILD_CLANG_VERSION",
+        "namespace": "llvm_and_toolchains",
+        "description": "Control which version of Clang is used to build the platform",
+        "value": {
+          "Val": {
+            "StringValue": ""
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "clang-r584948b"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
         "name": "RELEASE_BUILD_FLAGS_IN_PROTOBUF",
         "namespace": "android_UNKNOWN",
         "description": "Enable protobuf version of build flag processing. When true, the canonical source of truth for build flags is in the protobuf version of the data.",
@@ -2003,7 +2020,7 @@
             "BoolValue": true
           }
         },
-        "workflow": 3,
+        "workflow": 5,
         "containers": [
           "product",
           "system",
@@ -2036,33 +2053,16 @@
         ]
       },
       "value": {
-        "Val": null
+        "Val": {
+          "BoolValue": true
+        }
       }
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_CAR_FRAMEWORK_WATCHDOG_FLASHMEMORY_REFACTOR",
-        "namespace": "car_framework",
-        "description": "b/394348457: Controls CarWatchdog refactoring to extract flash memory protection feature.",
-        "value": {
-          "Val": {
-            "UnspecifiedValue": false
-          }
-        },
-        "workflow": 1,
-        "containers": [
-          "system"
-        ]
-      },
-      "value": {
-        "Val": null
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_CAR_SYS_EXP_TOS_RESTRICTIONS",
+        "name": "RELEASE_CAR_SYS_EXP_MUMD_SCALABLE_UI_DRIVER",
         "namespace": "car_sys_exp",
-        "description": "b/374362100: This flag controls the terms of service restriction experience in auto.",
+        "description": "b/439667547: This flag controls the enablement of ScalableUI for the driver in the MUMD configuration.",
         "value": {
           "Val": {
             "UnspecifiedValue": false
@@ -2071,33 +2071,33 @@
         "workflow": 1,
         "containers": [
           "system"
-        ]
-      },
-      "value": {
-        "Val": null
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_CRASHRECOVERY_FILE_MOVE",
-        "namespace": "android_UNKNOWN",
-        "description": "If true, then files are moved from platform to apex",
-        "value": {
-          "Val": {
-            "BoolValue": false
-          }
-        },
-        "workflow": 1,
-        "containers": [
-          "product",
-          "system",
-          "system_ext",
-          "vendor"
         ]
       },
       "value": {
         "Val": {
-          "BoolValue": false
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_CONSCRYPT_NSC",
+        "namespace": "network_security",
+        "description": "Build flag to control whether the NetworkSecurityConfig is provided by Conscrypt",
+        "value": {
+          "Val": {
+            "UnspecifiedValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "com.android.conscrypt",
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
         }
       }
     },
@@ -2176,14 +2176,14 @@
     {
       "flag_declaration": {
         "name": "RELEASE_DEFAULT_UPDATABLE_MODULE_VERSION",
-        "namespace": "android_UNKNOWN",
+        "namespace": "modularization",
         "description": "Use this flag to set version code for updatable apk and apex. This version code will be used only if the version field in module's manifest file is set to 0.",
         "value": {
           "Val": {
             "StringValue": "352090000"
           }
         },
-        "workflow": 3,
+        "workflow": 2,
         "containers": [
           "product",
           "system",
@@ -2193,18 +2193,18 @@
       },
       "value": {
         "Val": {
-          "StringValue": "360499999"
+          "StringValue": "370399999"
         }
       }
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_DEPRECATE_VNDK",
-        "namespace": "android_UNKNOWN",
-        "description": "feature flag to deprecate VNDK",
+        "name": "RELEASE_DEPRECATE_MAINLINE_R_SUPPORT",
+        "namespace": "modularization",
+        "description": "Controls whether Mainline has deprecated R platform support",
         "value": {
           "Val": {
-            "BoolValue": true
+            "UnspecifiedValue": false
           }
         },
         "workflow": 1,
@@ -2223,15 +2223,15 @@
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_DISABLE_SYSTEM_ACONFIGD_SOCKET",
+        "name": "RELEASE_DEPRECATE_VNDK",
         "namespace": "android_UNKNOWN",
-        "description": "Control if we should turn on system aconfigd socket.",
+        "description": "feature flag to deprecate VNDK",
         "value": {
           "Val": {
-            "BoolValue": false
+            "BoolValue": true
           }
         },
-        "workflow": 3,
+        "workflow": 1,
         "containers": [
           "product",
           "system",
@@ -2271,9 +2271,9 @@
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_DOCUMENTSUI_BUNDLE",
-        "namespace": "documentsui",
-        "description": "If true, then DocumentsUI is enabled as an apex",
+        "name": "RELEASE_DISABLE_WIFICOND",
+        "namespace": "wifi",
+        "description": "Disable wificond from running",
         "value": {
           "Val": {
             "UnspecifiedValue": false
@@ -2281,12 +2281,37 @@
         },
         "workflow": 1,
         "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_DTBO_DETERMINISTIC_AVB_SALT",
+        "namespace": "build",
+        "description": "If true, a deterministic salt will be used in the avb signed DTBO image.",
+        "value": {
+          "Val": {
+            "UnspecifiedValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
           "system",
+          "system_ext",
           "vendor"
         ]
       },
       "value": {
-        "Val": null
+        "Val": {
+          "BoolValue": true
+        }
       }
     },
     {
@@ -2306,75 +2331,28 @@
       },
       "value": {
         "Val": {
-          "BoolValue": false
+          "BoolValue": true
         }
       }
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_ENABLE_MAINLINE_ACONFIGD_SOCKET",
-        "namespace": "android_UNKNOWN",
-        "description": "Control if we should turn on mainline aconfigd socket.",
+        "name": "RELEASE_ENABLE_ON_DEVICE_ABUSE_DETECTION",
+        "namespace": "machine_learning",
+        "description": "This flag enables ODAD (On-Device Abuse Detection).",
         "value": {
           "Val": {
-            "BoolValue": false
+            "BoolValue": true
           }
         },
         "workflow": 1,
         "containers": [
-          "product",
-          "system",
-          "system_ext",
-          "vendor"
-        ]
-      },
-      "value": {
-        "Val": {
-          "BoolValue": false
-        }
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_EXPORTED_FLAG_CHECK",
-        "namespace": "core_experiments_team_internal",
-        "description": "Control checking exported flag only for API",
-        "value": {
-          "Val": {
-            "UnspecifiedValue": false
-          }
-        },
-        "workflow": 1,
-        "containers": [
-          "product",
-          "system",
-          "system_ext",
-          "vendor"
-        ]
-      },
-      "value": {
-        "Val": null
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_EXTERNAL_TC3_DEBUG",
-        "namespace": "android_UNKNOWN",
-        "description": "Enables assertions and verbose logging in libtextclassifier.",
-        "value": {
-          "Val": {
-            "BoolValue": false
-          }
-        },
-        "workflow": 3,
-        "containers": [
-          "product",
           "system"
         ]
       },
       "value": {
         "Val": {
-          "BoolValue": false
+          "BoolValue": true
         }
       }
     },
@@ -2400,25 +2378,6 @@
         "Val": {
           "BoolValue": true
         }
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_FRAMEWORK_NATIVE_POWER_NOTIFICATIONS",
-        "namespace": "car_framework",
-        "description": "b/377528743: Enables notifications to be sent to native listeners for power state changes",
-        "value": {
-          "Val": {
-            "UnspecifiedValue": false
-          }
-        },
-        "workflow": 1,
-        "containers": [
-          "system"
-        ]
-      },
-      "value": {
-        "Val": null
       }
     },
     {
@@ -2461,6 +2420,27 @@
           "system",
           "system_ext",
           "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_HC_MODULE_SERVICE_OPTIMIZATION",
+        "namespace": "health_fitness_aconfig",
+        "description": "This flag guards turning on code optimization to the Health Connect service",
+        "value": {
+          "Val": {
+            "UnspecifiedValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "system"
         ]
       },
       "value": {
@@ -2540,15 +2520,15 @@
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_IS_EMR",
-        "namespace": "android_UNKNOWN",
-        "description": "Set this flag to true to mark a release build as EMR (Emergency Maintenance Release).",
+        "name": "RELEASE_JARJAR_FLAGS_IN_FRAMEWORK",
+        "namespace": "core_experiments_team_internal",
+        "description": "Control whether to jarjar flags in the framework.",
         "value": {
           "Val": {
-            "BoolValue": false
+            "UnspecifiedValue": false
           }
         },
-        "workflow": 3,
+        "workflow": 1,
         "containers": [
           "product",
           "system",
@@ -2558,31 +2538,7 @@
       },
       "value": {
         "Val": {
-          "BoolValue": false
-        }
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_IS_SMR",
-        "namespace": "android_UNKNOWN",
-        "description": "Set this flag to true to mark a release build as SMR (Security Maintenance Release).",
-        "value": {
-          "Val": {
-            "BoolValue": false
-          }
-        },
-        "workflow": 3,
-        "containers": [
-          "product",
-          "system",
-          "system_ext",
-          "vendor"
-        ]
-      },
-      "value": {
-        "Val": {
-          "BoolValue": false
+          "BoolValue": true
         }
       }
     },
@@ -2612,33 +2568,51 @@
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_LARGE_SYSTEM_PROPERTY_NODE",
-        "namespace": "android_UNKNOWN",
-        "description": "Allow system property storage node to be 1M to accomodate aconfig flags.",
+        "name": "RELEASE_LIBBINDER_ADDSERVICE_CACHE",
+        "namespace": "system_performance",
+        "description": "Enables caching in libbinder when registering a service.",
         "value": {
           "Val": {
-            "BoolValue": false
+            "UnspecifiedValue": false
           }
         },
         "workflow": 1,
         "containers": [
-          "product",
-          "system",
-          "system_ext",
-          "vendor"
+          "system"
         ]
       },
       "value": {
         "Val": {
-          "BoolValue": false
+          "BoolValue": true
         }
       }
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_LIBBINDER_ADDSERVICE_CACHE",
+        "name": "RELEASE_LIBBINDER_BINDER_OBSERVER",
         "namespace": "system_performance",
-        "description": "Enables caching in libbinder when registering a service.",
+        "description": "Enables binder observer in libbinder",
+        "value": {
+          "Val": {
+            "UnspecifiedValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_LIBBINDER_BINDER_OBSERVER_V2",
+        "namespace": "system_performance",
+        "description": "Enables binder observer V2 in libbinder",
         "value": {
           "Val": {
             "UnspecifiedValue": false
@@ -2783,6 +2757,30 @@
     },
     {
       "flag_declaration": {
+        "name": "RELEASE_MAINLINE_BETA_NAMESPACE_CONFIG",
+        "namespace": "core_experiments_team_internal",
+        "description": "Mainline beta namespace configuration",
+        "value": {
+          "Val": {
+            "StringValue": "build/tools/aconfig/aconfig/config/mainline_beta_namespaces.json"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "build/tools/aconfig/aconfig/config/mainline_beta_namespaces.json"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
         "name": "RELEASE_MAINLINE_MODULE_PREBUILT_VERSION",
         "namespace": "android_UNKNOWN",
         "description": "The version of mainline prebuilts used when prebuilts are enabled.",
@@ -2802,49 +2800,6 @@
       "value": {
         "Val": {
           "StringValue": "mainline_module_prebuilt_nightly"
-        }
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_MEMORY_MANAGEMENT_DAEMON",
-        "namespace": "system_performance",
-        "description": "Enables Memory Management Daemon in system image.",
-        "value": {
-          "Val": {
-            "UnspecifiedValue": false
-          }
-        },
-        "workflow": 1,
-        "containers": [
-          "system"
-        ]
-      },
-      "value": {
-        "Val": null
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_MOVE_PDFRENDERER_TO_MODULE",
-        "namespace": "android_UNKNOWN",
-        "description": "If true, then files are moved from platform to apex",
-        "value": {
-          "Val": {
-            "BoolValue": false
-          }
-        },
-        "workflow": 1,
-        "containers": [
-          "product",
-          "system",
-          "system_ext",
-          "vendor"
-        ]
-      },
-      "value": {
-        "Val": {
-          "BoolValue": false
         }
       }
     },
@@ -2874,25 +2829,22 @@
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_NDK_ABI_MONITORED",
-        "namespace": "android_UNKNOWN",
-        "description": "Enables ABI monitoring of NDK libraries.",
+        "name": "RELEASE_NATIVE_FRAMEWORK_PROTOTYPE",
+        "namespace": "system_performance",
+        "description": "feature flag for including native framework prototype code",
         "value": {
           "Val": {
-            "BoolValue": false
+            "UnspecifiedValue": false
           }
         },
         "workflow": 1,
         "containers": [
-          "product",
-          "system",
-          "system_ext",
-          "vendor"
+          "system"
         ]
       },
       "value": {
         "Val": {
-          "BoolValue": false
+          "BoolValue": true
         }
       }
     },
@@ -2913,7 +2865,7 @@
       },
       "value": {
         "Val": {
-          "BoolValue": false
+          "BoolValue": true
         }
       }
     },
@@ -2940,9 +2892,9 @@
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_ONDEVICE_INTELLIGENCE_MODULE",
-        "namespace": "ondeviceintelligence",
-        "description": "If true, then files are moved from platform to apex",
+        "name": "RELEASE_NPUMANAGER_MODULE",
+        "namespace": "machine_learning",
+        "description": "If true, then npumanager module is enabled as an apex",
         "value": {
           "Val": {
             "BoolValue": false
@@ -2958,7 +2910,7 @@
       },
       "value": {
         "Val": {
-          "BoolValue": false
+          "BoolValue": true
         }
       }
     },
@@ -2979,7 +2931,7 @@
       },
       "value": {
         "Val": {
-          "StringValue": "2.047"
+          "StringValue": "2.051"
         }
       }
     },
@@ -3000,14 +2952,14 @@
       },
       "value": {
         "Val": {
-          "StringValue": "2.047"
+          "StringValue": "2.048"
         }
       }
     },
     {
       "flag_declaration": {
         "name": "RELEASE_PACKAGE_HEBREW_FONT_VERSION",
-        "namespace": "android_UNKNOWN",
+        "namespace": "text",
         "description": "Version of the Hebrew font file.",
         "value": {
           "Val": {
@@ -3021,7 +2973,7 @@
       },
       "value": {
         "Val": {
-          "StringValue": "1.04"
+          "StringValue": "3.001"
         }
       }
     },
@@ -3049,11 +3001,11 @@
     {
       "flag_declaration": {
         "name": "RELEASE_PACKAGE_LIBSQLITE3",
-        "namespace": "android_UNKNOWN",
+        "namespace": "system_performance",
         "description": "The sqlite release.",
         "value": {
           "Val": {
-            "StringValue": "3420000"
+            "StringValue": "3440300"
           }
         },
         "workflow": 2,
@@ -3063,7 +3015,7 @@
       },
       "value": {
         "Val": {
-          "StringValue": "3440300"
+          "StringValue": "3500600"
         }
       }
     },
@@ -3087,7 +3039,7 @@
       },
       "value": {
         "Val": {
-          "StringValue": "CombinedMessageQueue/MessageQueue.java"
+          "StringValue": "CombinedDeliMessageQueue/*.java"
         }
       }
     },
@@ -3114,6 +3066,153 @@
     },
     {
       "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_NASKH_ARABIC_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Naskh Arabic font.",
+        "value": {
+          "Val": {
+            "StringValue": "1.070"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "1.070"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SANS_ARMENIAN_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Sans Armenian font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.005"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.008"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SANS_DEVANAGARI_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Sans Devanagari font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.000"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.006"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SANS_ETHIOPIC_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Sans Ethiopic font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.000"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.102"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SANS_GUJARATI_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Sans Gujarati font.",
+        "value": {
+          "Val": {
+            "StringValue": "1.030"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.106"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SANS_GURMUKHI_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Sans Gurmukhi font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.001"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.004"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SANS_KANNADA_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Sans Kannada font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.001"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.006"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
         "name": "RELEASE_PACKAGE_NOTO_SANS_KHMER_VERSION",
         "namespace": "text",
         "description": "Version of the Noto Sans Khmer font.",
@@ -3130,6 +3229,468 @@
       "value": {
         "Val": {
           "StringValue": "2.004"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SANS_LAO_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Sans Lao font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.001"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.003"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SANS_MALAYALAM_UI_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Sans Malayalam UI font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.103"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.104"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SANS_MALAYALAM_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Sans Malayalam font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.001"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.104"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SANS_MYANMAR_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Sans Myanmar font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.001"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.001"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SANS_ORIYA_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Sans Oriya font.",
+        "value": {
+          "Val": {
+            "StringValue": "1.010"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "1.010"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SANS_SINHALA_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Sans Sinhala font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.001"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.006"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SANS_TAMIL_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Sans Tamil font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.001"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.004"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SANS_TELUGU_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Sans Telugu font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.004"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.005"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SERIF_ARMENIAN_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Serif Armenian font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.005"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.008"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SERIF_DEVANAGARI_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Serif Devanagari font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.001"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.006"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SERIF_ETHIOPIC_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Serif Ethiopic font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.000"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.102"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SERIF_GUJARATI_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Serif Gujarati font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.002"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.106"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SERIF_GURMUKHI_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Serif Gurmukhi font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.001"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.004"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SERIF_HEBREW_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Serif Hebrew font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.002"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.004"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SERIF_KANNADA_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Serif Kannada font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.002"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.005"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SERIF_KHMER_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Serif Khmer font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.001"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.004"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SERIF_LAO_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Serif Lao font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.000"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.003"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SERIF_MALAYALAM_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Serif Malayalam font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.001"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.104"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SERIF_SINHALA_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Serif Sinhala font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.002"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.007"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SERIF_TAMIL_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Serif Tamil font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.001"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.003"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SERIF_TELUGU_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Serif Telugu font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.001"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.005"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_NOTO_SERIF_THAI_VERSION",
+        "namespace": "text",
+        "description": "Version of the Noto Serif Thai font.",
+        "value": {
+          "Val": {
+            "StringValue": "2.000"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "2.002"
         }
       }
     },
@@ -3154,6 +3715,27 @@
       "value": {
         "Val": {
           "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PACKAGE_ROBOTO_FONT_VERSION",
+        "namespace": "text",
+        "description": "Version of the Roboto font file.",
+        "value": {
+          "Val": {
+            "StringValue": "3.005"
+          }
+        },
+        "workflow": 2,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "3.015"
         }
       }
     },
@@ -3249,6 +3831,28 @@
     },
     {
       "flag_declaration": {
+        "name": "RELEASE_PACKAGE_VIRTUAL_GAMEPAD",
+        "namespace": "windowing_sdk",
+        "description": "Release flag of the virtual gamepad apk on foldables.",
+        "value": {
+          "Val": {
+            "UnspecifiedValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "system",
+          "system_ext"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
         "name": "RELEASE_PACKAGE_WEBVIEW_VERSION",
         "namespace": "webview",
         "description": "The version of WebView to include in the build",
@@ -3265,7 +3869,7 @@
       },
       "value": {
         "Val": {
-          "StringValue": "136.0.7103.129"
+          "StringValue": "145.0.7632.218"
         }
       }
     },
@@ -3310,50 +3914,6 @@
       "value": {
         "Val": {
           "StringValue": "phone"
-        }
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_PANGU_DISABLE_LOG",
-        "namespace": "android_UNKNOWN",
-        "description": "",
-        "value": {
-          "Val": {
-            "BoolValue": false
-          }
-        },
-        "workflow": 1,
-        "containers": [
-          "system",
-          "system_ext"
-        ]
-      },
-      "value": {
-        "Val": {
-          "BoolValue": false
-        }
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_PANGU_FLIP_DEVICE",
-        "namespace": "android_UNKNOWN",
-        "description": "",
-        "value": {
-          "Val": {
-            "BoolValue": false
-          }
-        },
-        "workflow": 1,
-        "containers": [
-          "system",
-          "system_ext"
-        ]
-      },
-      "value": {
-        "Val": {
-          "BoolValue": false
         }
       }
     },
@@ -3510,7 +4070,9 @@
         ]
       },
       "value": {
-        "Val": null
+        "Val": {
+          "StringValue": "22"
+        }
       }
     },
     {
@@ -3536,6 +4098,54 @@
     },
     {
       "flag_declaration": {
+        "name": "RELEASE_PLATFORM_PREVIEW_SDK_INT",
+        "namespace": "android_sdk",
+        "description": "The value of Build.VERSION.PREVIEW_SDK_INT. Must be 0 on if the SDK is finalized, should be non-zero otherwise.",
+        "value": {
+          "Val": {
+            "StringValue": "1"
+          }
+        },
+        "workflow": 3,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "0"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_PLATFORM_PROSPECTIVE_SDK_VERSION_FULL",
+        "namespace": "android_sdk",
+        "description": "The prospective major and minor SDK versions of the platform, e.g. 35.0 or 123.45. This is used to determine the SDK version of the APIs found in source (as opposed to prebuilts) should be attributed to. If the release has been finalized, this flag is not set and metalava should not use the sources to determine the API surface. Note: the prospective SDK value is a build time implementation detail, and must never be visible on device.",
+        "value": {
+          "Val": {
+            "UnspecifiedValue": false
+          }
+        },
+        "workflow": 3,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": ""
+        }
+      }
+    },
+    {
+      "flag_declaration": {
         "name": "RELEASE_PLATFORM_SDK_EXTENSION_VERSION",
         "namespace": "android_sdk",
         "description": "The sdk extension version of this release configuration.",
@@ -3554,7 +4164,7 @@
       },
       "value": {
         "Val": {
-          "StringValue": "17"
+          "StringValue": "22"
         }
       }
     },
@@ -3578,7 +4188,7 @@
       },
       "value": {
         "Val": {
-          "StringValue": "36"
+          "StringValue": "37"
         }
       }
     },
@@ -3602,7 +4212,7 @@
       },
       "value": {
         "Val": {
-          "StringValue": "36.0"
+          "StringValue": "37.0"
         }
       }
     },
@@ -3626,7 +4236,7 @@
       },
       "value": {
         "Val": {
-          "StringValue": "2026-10-01"
+          "StringValue": "2026-11-01"
         }
       }
     },
@@ -3650,7 +4260,7 @@
       },
       "value": {
         "Val": {
-          "StringValue": "BP2A"
+          "StringValue": "CP2A"
         }
       }
     },
@@ -3746,7 +4356,7 @@
       },
       "value": {
         "Val": {
-          "StringValue": "Base,Base11,Cupcake,Donut,Eclair,Eclair01,EclairMr1,Froyo,Gingerbread,GingerbreadMr1,Honeycomb,HoneycombMr1,HoneycombMr2,IceCreamSandwich,IceCreamSandwichMr1,JellyBean,JellyBeanMr1,JellyBeanMr2,Kitkat,KitkatWatch,Lollipop,LollipopMr1,M,N,NMr1,O,OMr1,P,Q,R,S,Sv2,Tiramisu,UpsideDownCake,VanillaIceCream,Baklava"
+          "StringValue": "Base,Base11,Cupcake,Donut,Eclair,Eclair01,EclairMr1,Froyo,Gingerbread,GingerbreadMr1,Honeycomb,HoneycombMr1,HoneycombMr2,IceCreamSandwich,IceCreamSandwichMr1,JellyBean,JellyBeanMr1,JellyBeanMr2,Kitkat,KitkatWatch,Lollipop,LollipopMr1,M,N,NMr1,O,OMr1,P,Q,R,S,Sv2,Tiramisu,UpsideDownCake,VanillaIceCream,Baklava,CANARY,CinnamonBun"
         }
       }
     },
@@ -3770,7 +4380,7 @@
       },
       "value": {
         "Val": {
-          "StringValue": "16"
+          "StringValue": "17"
         }
       }
     },
@@ -3800,6 +4410,27 @@
     },
     {
       "flag_declaration": {
+        "name": "RELEASE_PROCESS_MEMORY_GUARDIAN_DAEMON",
+        "namespace": "system_performance",
+        "description": "Enables Process Memory Guardian in system image.",
+        "value": {
+          "Val": {
+            "UnspecifiedValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": false
+        }
+      }
+    },
+    {
+      "flag_declaration": {
         "name": "RELEASE_R8_FULL_MODE_BY_DEFAULT",
         "namespace": "system_performance",
         "description": "feature flag for enabling R8 full mode by default for all build targets",
@@ -3817,7 +4448,9 @@
         ]
       },
       "value": {
-        "Val": null
+        "Val": {
+          "BoolValue": true
+        }
       }
     },
     {
@@ -3863,7 +4496,9 @@
         ]
       },
       "value": {
-        "Val": null
+        "Val": {
+          "BoolValue": true
+        }
       }
     },
     {
@@ -3885,7 +4520,9 @@
         ]
       },
       "value": {
-        "Val": null
+        "Val": {
+          "BoolValue": true
+        }
       }
     },
     {
@@ -3935,9 +4572,9 @@
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_READ_FROM_NEW_STORAGE_CC",
-        "namespace": "android_UNKNOWN",
-        "description": "Enable reading from new storage from C/C++ aconfig flag codegen.",
+        "name": "RELEASE_REDACT_FLAGS_WITHOUT_OVERRIDE",
+        "namespace": "build",
+        "description": "Remove empty build flags w/o overrides from on-device artifacts",
         "value": {
           "Val": {
             "BoolValue": false
@@ -3945,12 +4582,15 @@
         },
         "workflow": 1,
         "containers": [
-          "system"
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
         ]
       },
       "value": {
         "Val": {
-          "BoolValue": false
+          "BoolValue": true
         }
       }
     },
@@ -4001,27 +4641,6 @@
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_SEPOLICY_RESTRICT_KERNEL_KEYRING_SEARCH",
-        "namespace": "hardware_backed_security",
-        "description": "Remove unnecessary kernel keyring search capability from generic domain",
-        "value": {
-          "Val": {
-            "BoolValue": false
-          }
-        },
-        "workflow": 1,
-        "containers": [
-          "system"
-        ]
-      },
-      "value": {
-        "Val": {
-          "BoolValue": false
-        }
-      }
-    },
-    {
-      "flag_declaration": {
         "name": "RELEASE_SERVICE_WIFI_SPEED_PROFILE_ART_COMPILATION",
         "namespace": "art_performance",
         "description": "b/241823638: Flag to enable ART Speed Profile compilation for WIFI module service.",
@@ -4043,9 +4662,9 @@
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_SM_OPEN_DECLARED_PASSTHROUGH_HAL",
-        "namespace": "android_UNKNOWN",
-        "description": "feature flag for a new API to open declared passthrough HAL",
+        "name": "RELEASE_SOONG_CHECK_ELF_FILES",
+        "namespace": "build",
+        "description": "Moves ELF file checks for Soong modules into Soong",
         "value": {
           "Val": {
             "BoolValue": false
@@ -4061,7 +4680,175 @@
       },
       "value": {
         "Val": {
-          "BoolValue": false
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_SOONG_INCREMENTAL_ANALYSIS",
+        "namespace": "build",
+        "description": "Enables Soong incremental analysis",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_SOONG_NINJA",
+        "namespace": "build",
+        "description": "The default value for SOONG_NINJA",
+        "value": {
+          "Val": {
+            "StringValue": "ninja"
+          }
+        },
+        "workflow": 3,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "StringValue": "ninja"
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_SOONG_ONLY_AKITA",
+        "namespace": "build",
+        "description": "Enables building AKITA with soong-only (no make) builds",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_SOONG_ONLY_BLUEJAY",
+        "namespace": "build",
+        "description": "Enables building BLUEJAY with soong-only (no make) builds",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_SOONG_ONLY_CAIMAN",
+        "namespace": "build",
+        "description": "Enables building CAIMAN with soong-only (no make) builds",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_SOONG_ONLY_CHEETAH",
+        "namespace": "build",
+        "description": "Enables building CHEETAH with soong-only (no make) builds",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_SOONG_ONLY_COMET",
+        "namespace": "build",
+        "description": "Enables building COMET with soong-only (no make) builds",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
         }
       }
     },
@@ -4085,7 +4872,343 @@
       },
       "value": {
         "Val": {
-          "BoolValue": false
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_SOONG_ONLY_FELIX",
+        "namespace": "build",
+        "description": "Enables building FELIX with soong-only (no make) builds",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_SOONG_ONLY_HUSKY",
+        "namespace": "build",
+        "description": "Enables building HUSKY with soong-only (no make) builds",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_SOONG_ONLY_KOMODO",
+        "namespace": "build",
+        "description": "Enables building KOMODO with soong-only (no make) builds",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_SOONG_ONLY_LYNX",
+        "namespace": "build",
+        "description": "Enables building LYNX with soong-only (no make) builds",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_SOONG_ONLY_ORIOLE",
+        "namespace": "build",
+        "description": "Enables building ORIOLE with soong-only (no make) builds",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_SOONG_ONLY_PANTHER",
+        "namespace": "build",
+        "description": "Enables building PANTHER with soong-only (no make) builds",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_SOONG_ONLY_RAVEN",
+        "namespace": "build",
+        "description": "Enables building RAVEN with soong-only (no make) builds",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_SOONG_ONLY_SHIBA",
+        "namespace": "build",
+        "description": "Enables building SHIBA with soong-only (no make) builds",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_SOONG_ONLY_TANGORPRO",
+        "namespace": "build",
+        "description": "Enables building TANGORPRO with soong-only (no make) builds",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_SOONG_ONLY_TEGU",
+        "namespace": "build",
+        "description": "Enables building TEGU with soong-only (no make) builds",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_SOONG_ONLY_TOKAY",
+        "namespace": "build",
+        "description": "Enables building TOKAY with soong-only (no make) builds",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_SOONG_SPARSE_ENCODING",
+        "namespace": "wear_system_health",
+        "description": "Enables sparse encoding optimization for APKs produced by Soong",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_SOONG_UNCOMPRESSED_FONTS",
+        "namespace": "system_performance",
+        "description": "Enables uncompressed fonts in APKs produced by Soong",
+        "value": {
+          "Val": {
+            "UnspecifiedValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_SRC_DIR_IS_READ_ONLY",
+        "namespace": "build",
+        "description": "Whether the source tree is read-only.  This can be overridden with BUILD_BROKEN_SRC_DIR_IS_WRITABLE.",
+        "value": {
+          "Val": {
+            "UnspecifiedValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
         }
       }
     },
@@ -4112,127 +5235,70 @@
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_SYSTEM_FEATURE_AUTOMOTIVE",
+        "name": "RELEASE_SYSTEM_FEATURE_UNISOC_CTA",
         "namespace": "android_UNKNOWN",
-        "description": "System feature version for: android.hardware.type.automotive",
+        "description": "System feature version for: com.unisoc.software.cta",
         "value": {
           "Val": {
-            "StringValue": ""
+            "StringValue": "UNAVAILABLE"
           }
         },
         "workflow": 3,
         "containers": [
-          "system"
+          "system",
+          "product",
+          "system_ext"
         ]
       },
       "value": {
         "Val": {
-          "StringValue": ""
+          "StringValue": "UNAVAILABLE"
         }
       }
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_SYSTEM_FEATURE_EMBEDDED",
+        "name": "RELEASE_SYSTEM_FEATURE_UNISOC_GAME",
         "namespace": "android_UNKNOWN",
-        "description": "System feature version for: android.hardware.type.embedded",
+        "description": "System feature version for: com.unisoc.software.game",
         "value": {
           "Val": {
-            "StringValue": ""
+            "StringValue": "0"
           }
         },
         "workflow": 3,
         "containers": [
-          "system"
+          "system",
+          "product",
+          "system_ext"
         ]
       },
       "value": {
         "Val": {
-          "StringValue": ""
+          "StringValue": "0"
         }
       }
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_SYSTEM_FEATURE_LEANBACK",
+        "name": "RELEASE_SYSTEM_FEATURE_UNISOC_SR",
         "namespace": "android_UNKNOWN",
-        "description": "System feature version for: android.software.leanback",
+        "description": "System feature version for: com.unisoc.software.sr",
         "value": {
           "Val": {
-            "StringValue": ""
+            "StringValue": "0"
           }
         },
         "workflow": 3,
         "containers": [
-          "system"
+          "system",
+          "product",
+          "system_ext"
         ]
       },
       "value": {
         "Val": {
-          "StringValue": ""
-        }
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_SYSTEM_FEATURE_PC",
-        "namespace": "android_UNKNOWN",
-        "description": "System feature version for: android.hardware.type.pc",
-        "value": {
-          "Val": {
-            "StringValue": ""
-          }
-        },
-        "workflow": 3,
-        "containers": [
-          "system"
-        ]
-      },
-      "value": {
-        "Val": {
-          "StringValue": ""
-        }
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_SYSTEM_FEATURE_TELEVISION",
-        "namespace": "android_UNKNOWN",
-        "description": "System feature version for: android.hardware.type.television",
-        "value": {
-          "Val": {
-            "StringValue": ""
-          }
-        },
-        "workflow": 3,
-        "containers": [
-          "system"
-        ]
-      },
-      "value": {
-        "Val": {
-          "StringValue": ""
-        }
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_SYSTEM_FEATURE_WATCH",
-        "namespace": "android_UNKNOWN",
-        "description": "System feature version for: android.hardware.type.watch",
-        "value": {
-          "Val": {
-            "StringValue": ""
-          }
-        },
-        "workflow": 3,
-        "containers": [
-          "system"
-        ]
-      },
-      "value": {
-        "Val": {
-          "StringValue": ""
+          "StringValue": "0"
         }
       }
     },
@@ -4241,6 +5307,78 @@
         "name": "RELEASE_TARGET_JAVA_21",
         "namespace": "core_libraries",
         "description": "Control if we should target java 21.",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_TELECOM_MAINLINE_MODULE",
+        "namespace": "telecom",
+        "description": "b/400503648: Flag to enable Telecom mainline module",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": false
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_TELEPHONY_MODULE",
+        "namespace": "telephony",
+        "description": "If true, then telephony module is enabled as an apex",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_TELEPHONY_MODULE_FRAMEWORK_OPTIMIZATION",
+        "namespace": "telephony",
+        "description": "This flag guards turning on code optimization to framework telephony of telephonycore module",
         "value": {
           "Val": {
             "BoolValue": false
@@ -4280,15 +5418,15 @@
       },
       "value": {
         "Val": {
-          "StringValue": ""
+          "StringValue": "effects2025"
         }
       }
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_UNLOCKED_STORAGE_API",
-        "namespace": "android_UNKNOWN",
-        "description": "flag to enable the unlocked-only storage API's SEPolicy rules",
+        "name": "RELEASE_UPROBESTATS_BRIDGE_SERVICE",
+        "namespace": "responsible_apis",
+        "description": "If true, then the system service UprobeStatsBridgeService is enabled",
         "value": {
           "Val": {
             "BoolValue": false
@@ -4299,12 +5437,13 @@
           "product",
           "system",
           "system_ext",
-          "vendor"
+          "vendor",
+          "com.android.uprobestats"
         ]
       },
       "value": {
         "Val": {
-          "BoolValue": false
+          "BoolValue": true
         }
       }
     },
@@ -4334,12 +5473,12 @@
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_USE_DEX_V41",
-        "namespace": "android_UNKNOWN",
-        "description": "feature flag for enabling new DEX file format (v41)",
+        "name": "RELEASE_UPROBESTATS_RUST",
+        "namespace": "system_performance",
+        "description": "If true, then uprobestats apex uses its rust implementation",
         "value": {
           "Val": {
-            "UnspecifiedValue": false
+            "BoolValue": false
           }
         },
         "workflow": 1,
@@ -4347,11 +5486,39 @@
           "product",
           "system",
           "system_ext",
-          "vendor"
+          "vendor",
+          "com.android.uprobestats"
         ]
       },
       "value": {
-        "Val": null
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_UPROBESTATS_SERVICE",
+        "namespace": "responsible_apis",
+        "description": "If true, then the system service UprobeStatsService is enabled",
+        "value": {
+          "Val": {
+            "BoolValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor",
+          "com.android.uprobestats"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
       }
     },
     {
@@ -4373,7 +5540,9 @@
         ]
       },
       "value": {
-        "Val": null
+        "Val": {
+          "BoolValue": true
+        }
       }
     },
     {
@@ -4402,9 +5571,55 @@
     },
     {
       "flag_declaration": {
+        "name": "RELEASE_USE_STANDALONE_WEBVIEW",
+        "namespace": "webview",
+        "description": "Controls whether to use standalone WebView instead of TrichromeWebView.",
+        "value": {
+          "Val": {
+            "UnspecifiedValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
         "name": "RELEASE_USE_SYSTEM_FEATURE_BUILD_FLAGS",
         "namespace": "system_performance",
         "description": "Enable use of system feature build-time flags and codegen.",
+        "value": {
+          "Val": {
+            "UnspecifiedValue": false
+          }
+        },
+        "workflow": 1,
+        "containers": [
+          "product",
+          "system",
+          "system_ext",
+          "vendor"
+        ]
+      },
+      "value": {
+        "Val": {
+          "BoolValue": true
+        }
+      }
+    },
+    {
+      "flag_declaration": {
+        "name": "RELEASE_USE_SYSTEM_FEATURE_XML_FOR_UNAVAILABLE_FEATURES",
+        "namespace": "system_performance",
+        "description": "Enable use of \u003cunavailable-feature /\u003e defs in product/prebuilt xml files for build-time flags and codegen. Requires RELEASE_USE_SYSTEM_FEATURE_BUILD_FLAGS to have any effect.",
         "value": {
           "Val": {
             "UnspecifiedValue": false
@@ -4450,9 +5665,9 @@
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_USE_WEBVIEW_BOOTSTRAP_MODULE",
-        "namespace": "android_UNKNOWN",
-        "description": "b/318717084 - enable the WebViewBootstrap mainline module",
+        "name": "RELEASE_USE_TURBINE_APT_JAVAC",
+        "namespace": "build",
+        "description": "Whether to use turbine-apt in javac",
         "value": {
           "Val": {
             "BoolValue": false
@@ -4474,9 +5689,9 @@
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_WRITE_APPCOMPAT_OVERRIDE_SYSTEM_PROPERTIES",
-        "namespace": "android_UNKNOWN",
-        "description": "flag to enable the writing of appcompat override system properties. Not expected to go beyond trunk",
+        "name": "RELEASE_VABC_UBLK_ENABLE_FLAG",
+        "namespace": "android_kernel",
+        "description": "Enables UBLK based OTA on capable devices",
         "value": {
           "Val": {
             "BoolValue": false
@@ -4484,23 +5699,22 @@
         },
         "workflow": 1,
         "containers": [
-          "product",
           "system",
-          "system_ext",
-          "vendor"
+          "vendor",
+          "product"
         ]
       },
       "value": {
         "Val": {
-          "BoolValue": false
+          "BoolValue": true
         }
       }
     },
     {
       "flag_declaration": {
-        "name": "RELEASE_ZUMAPRO_TARGET_ARCH_VARIANT_ARMV92",
-        "namespace": "system_performance",
-        "description": "Build code for Tensor G4 (Zuma Pro) as ARMv9.2-A instead of ARMv8.2-A",
+        "name": "RELEASE_WEBAPP_MODULE",
+        "namespace": "lse_desktop_experience",
+        "description": "If true, then webapp module is enabled as an apex",
         "value": {
           "Val": {
             "BoolValue": false
@@ -4516,31 +5730,7 @@
       },
       "value": {
         "Val": {
-          "BoolValue": false
-        }
-      }
-    },
-    {
-      "flag_declaration": {
-        "name": "RELEASE_ZUMA_TARGET_ARCH_VARIANT_ARMV9",
-        "namespace": "system_performance",
-        "description": "Build code for Tensor G3 (Zuma) as ARMv9-A instead of ARMv8.2-A",
-        "value": {
-          "Val": {
-            "BoolValue": false
-          }
-        },
-        "workflow": 1,
-        "containers": [
-          "product",
-          "system",
-          "system_ext",
-          "vendor"
-        ]
-      },
-      "value": {
-        "Val": {
-          "BoolValue": false
+          "BoolValue": true
         }
       }
     }

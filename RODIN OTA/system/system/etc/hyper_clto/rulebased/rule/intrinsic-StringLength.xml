@@ -1,0 +1,24 @@
+<rule key="0xea00013">
+    <bytecodes>
+        <!-- intrinsic #0 x0 -->
+        <bytecode hex="0xea00013" />
+    </bytecodes>
+    <natives>
+        <!-- ldr32 X0 x0 #2 -->
+        <native hex="0xb9400800" />
+        <!-- lsr32_i X0 X0 #1 -->
+        <native hex="0x53017c00" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="5" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="1" value="0" indexes="0x00000001" />
+        <constraint type="0" value="0" indexes="0x00000002" />
+    </constraints>
+    <stackmaps>
+        <stackmap dex="0" offset="4" />
+    </stackmaps>
+</rule>

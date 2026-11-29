@@ -1,0 +1,53 @@
+<rule key="0xf334111">
+    <bytecodes>
+        <!-- inline-cache x0 x1 x2 l3 i4 i5 -->
+        <bytecode hex="0xf334111" />
+    </bytecodes>
+    <natives>
+        <!-- ldr64_label x0 l3 -->
+        <native hex="0x58000000" />
+        <!-- ldur64 x1 x0 i4 -->
+        <native hex="0xf8400000" />
+        <!-- cmp64 x2 x1 -->
+        <native hex="0xeb00001f" />
+        <!-- b.eq #3 -->
+        <native hex="0x54000060" />
+        <!-- ldr64 lr tr i5 -->
+        <native hex="0xf940027e" />
+        <!-- blr lr -->
+        <native hex="0xd63f03c0" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="0" />
+            <location offset="37" />
+        </patch>
+        <patch width="5">
+            <location offset="32" />
+            <location offset="80" />
+        </patch>
+        <patch width="5">
+            <location offset="69" />
+        </patch>
+        <patch width="19">
+            <location offset="5" />
+        </patch>
+        <patch width="9">
+            <location offset="44" />
+        </patch>
+        <patch width="12">
+            <location offset="138" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+        <constraint type="0" value="2" indexes="0x00000004" />
+        <constraint type="0" value="3" indexes="0x00000008" />
+        <constraint type="0" value="4" indexes="0x00000010" />
+        <constraint type="0" value="5" indexes="0x00000020" />
+    </constraints>
+    <stackmaps>
+        <stackmap dex="0" offset="24" />
+    </stackmaps>
+</rule>

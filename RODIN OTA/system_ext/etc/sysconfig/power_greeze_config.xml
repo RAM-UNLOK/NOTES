@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Greeze Power Management Configuration
+    Location: system_ext/etc/sysconfig/greeze_power_config.xml
+
+    GPS App Types:
+      0=outdoor  1=map  2=family  3=taxi  4=bike  5=sports
+      6=car  7=short_video  8=social  9=shopping  10=delivery
+      11=camera  12=office  13=iot
+
+    Non-Critical Processes:
+      Format: package/processName
+-->
+<config>
+
+    <!-- GPS应用类型配置 -->
+    <gps-app-types>
+        <!-- TYPE_MAP_NAVIGATION(1): 地图导航 -->
+        <app package="com.autonavi.minimap" type="1" />
+        <app package="com.tencent.map" type="1" />
+        <app package="com.waze" type="1" />
+        <app package="com.baidu.BaiduMap" type="1" />
+        <!-- TYPE_FAMILY_LOCATION(2): 情侣定位/家人监控 -->
+        <app package="com.youloft.icloser" type="2" />
+        <app package="com.masseffect.near" type="2" />
+        <app package="top.codeffect.mua" type="2" />
+        <app package="com.lfb.android.footprint" type="2" />
+        <app package="cn.jagat.main" type="2" />
+        <app package="com.nianticlabs.pikmin" type="2" />
+        <app package="com.youloft.watcher" type="2" />
+        <!-- TYPE_TAXI_TRAVEL(3): 出行旅游 -->
+        <app package="com.didapinche.booking" type="3" />
+        <app package="com.sdu.didi.psnger" type="3" />
+        <app package="com.umetrip.android.msky.app" type="3" />
+        <app package="com.grabtaxi.passenger" type="3" />
+        <app package="com.ubercab" type="3" />
+        <app package="me.lyft.android" type="3" />
+        <app package="com.iznet.thailandtong" type="3" />
+        <!-- TYPE_BIKE(4): 单车类 -->
+        <app package="com.jingyao.easybike" type="4" />
+        <app package="com.novo.taski" type="4" />
+        <!-- TYPE_OUTDOOR(0): 户外类（不管理） -->
+        <app package="com.lolaage.tbulu.tools" type="0" />
+        <!-- TYPE_SPORTS_HEALTH(5): 运动健康 -->
+        <app package="com.gotokeep.keep" type="5" />
+        <app package="com.ollix.fogofworld" type="5" />
+        <app package="ai.looki.lifelog" type="5" />
+        <app package="com.zjwh.android_wh_physicalfitness" type="5" />
+        <app package="com.strava" type="5" />
+        <!-- TYPE_CAR_BRAND(6): 汽车品牌 -->
+        <app package="com.zeekrlife.mobile" type="6" />
+        <app package="com.immotors.lapp" type="6" />
+        <app package="com.hezhong.nezha" type="6" />
+        <app package="com.geelygalaxy.customer" type="6" />
+        <app package="com.xiaopeng.mycarinfo" type="6" />
+        <app package="cn.com.changan.cc" type="6" />
+        <app package="com.teslamotors.tesla" type="6" />
+        <app package="deepal.com.cn.app" type="6" />
+        <app package="com.lxt.cfmoto" type="6" />
+        <!-- TYPE_SHORT_VIDEO(7): 短视频 -->
+        <app package="com.ss.android.ugc.aweme" type="7" />
+        <app package="com.ss.android.ugc.aweme.lite" type="7" />
+        <app package="com.ss.android.article.lite" type="7" />
+        <!-- TYPE_SOCIAL(8): 社交 -->
+        <app package="com.xingin.xhs" type="8" />
+        <app package="cn.soulapp.android" type="8" />
+        <app package="com.whatsapp" type="8" />
+        <app package="com.whatsapp.w4b" type="8" />
+        <app package="com.tinder" type="8" />
+        <!-- TYPE_SHOPPING(9): 购物 -->
+        <app package="com.xunmeng.pinduoduo" type="9" />
+        <app package="com.aihuishou.business" type="9" />
+        <app package="com.taobao.taobao" type="9" />
+        <app package="com.jingdong.app.mall" type="9" />
+        <!-- TYPE_DELIVERY(10): 外卖 -->
+        <app package="com.sankuai.meituan" type="10" />
+        <app package="com.eg.android.AlipayGphone" type="10" />
+        <app package="com.dianping.v1" type="10" />
+        <!-- TYPE_CAMERA(11): 相机 -->
+        <app package="com.xhey.xcamera" type="11" />
+        <!-- TYPE_OFFICE(12): 办公 -->
+        <app package="com.julanling.dgq" type="12" />
+        <app package="com.csg.elink" type="12" />
+        <!-- TYPE_IOT(13): 电动车类 -->
+        <app package="cn.ninebot.ninebot" type="13" />
+    </gps-app-types>
+
+    <!-- 非关键进程配置（灭屏音频场景下可冻结的子进程） -->
+    <non-critical-processes>
+        <!-- 红果免费短剧 -->
+        <process package="com.phoenix.read" name="com.phoenix.read:downloader" />
+        <process package="com.phoenix.read" name="com.phoenix.read:push" />
+        <!-- 夸克浏览器 -->
+        <process package="com.quark.browser" name="com.quark.browser:push" />
+        <process package="com.quark.browser" name="com.quark.browser:sandboxed_privilege_process0" />
+        <process package="com.quark.browser" name="com.quark.browser:sandboxed_privilege_process1" />
+        <process package="com.quark.browser" name="com.quark.browser:MediaPlayerService" />
+        <!-- 快手 -->
+        <process package="com.smile.gifmaker" name="com.smile.gifmaker:push_v3" />
+        <process package="com.smile.gifmaker" name="com.smile.gifmaker:messagesdk" />
+        <process package="com.smile.gifmaker" name="com.smile.gifmaker:commonMiniService" />
+        <!-- 快手极速版 -->
+        <process package="com.kuaishou.nebula" name="com.kuaishou.nebula:messagesdk" />
+        <process package="com.kuaishou.nebula" name="com.kuaishou.nebula:push_v3" />
+        <process package="com.kuaishou.nebula" name="com.kuaishou.nebula:sogame0" />
+        <process package="com.kuaishou.nebula" name="com.kuaishou.nebula:kwv_utils_process" />
+        <!-- 喜马拉雅 -->
+        <process package="com.ximalaya.ting.android" name="com.ximalaya.ting.android:pushservice" />
+        <!-- 番茄免费小说 -->
+        <process package="com.dragon.read" name="com.dragon.read:downloader" />
+        <process package="com.dragon.read" name="com.dragon.read:push" />
+        <process package="com.dragon.read" name="com.dragon.read:sandboxed_process0" />
+        <!-- 虎扑 -->
+        <process package="com.hupu.games" name="com.hupu.games:pushcore" />
+        <!-- UC浏览器 -->
+        <process package="com.UCMobile" name="com.UCMobile:privileged_process0" />
+        <process package="com.UCMobile" name="com.UCMobile:privileged_process1" />
+        <process package="com.UCMobile" name="com.UCMobile:DownloadService" />
+        <process package="com.UCMobile" name="com.UCMobile:channel" />
+        <process package="com.UCMobile" name="com.UCMobile:widgetProvider" />
+        <process package="com.UCMobile" name="com.UCMobile:push" />
+        <!-- 今日头条极速版 -->
+        <process package="com.ss.android.article.lite" name="com.ss.android.article.lite:push" />
+        <process package="com.ss.android.article.lite" name="com.ss.android.article.lite:minigame0" />
+        <process package="com.ss.android.article.lite" name="com.ss.android.article.lite:miniappX" />
+    </non-critical-processes>
+
+</config>

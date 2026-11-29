@@ -1,0 +1,340 @@
+{
+  "rings": [
+    {
+      "title": "BB机",
+      "titleResId": "beep",
+      "duration": 2009,
+      "path": "/system/media/audio/alarms/Beep.ogg"
+    },
+    {
+      "title": "仙境",
+      "titleResId": "fairyland",
+      "duration": 16923,
+      "path": "/system/media/audio/ringtones/Fairyland.ogg"
+    },
+    {
+      "title": "冰拿铁",
+      "titleResId": "icelatte",
+      "duration": 18000,
+      "path": "/system/media/audio/ringtones/IceLatte.ogg"
+    },
+    {
+      "title": "功夫",
+      "titleResId": "kungfu",
+      "duration": 7859,
+      "path": "/system/media/audio/ringtones/Kungfu.ogg"
+    },
+    {
+      "title": "吐大泡泡",
+      "titleResId": "swoosh",
+      "duration": 888,
+      "path": "/system/media/audio/notifications/Swoosh.ogg"
+    },
+    {
+      "title": "吐小泡泡",
+      "titleResId": "bubble",
+      "duration": 1160,
+      "path": "/system/media/audio/notifications/Bubble.ogg"
+    },
+    {
+      "title": "咕咚",
+      "titleResId": "fadein",
+      "duration": 858,
+      "path": "/system/media/audio/notifications/FadeIn.ogg"
+    },
+    {
+      "title": "嘻哈少年",
+      "titleResId": "orange",
+      "duration": 9691,
+      "path": "/system/media/audio/ringtones/Orange.ogg"
+    },
+    {
+      "title": "回转记忆（立体声）",
+      "titleResId": "reveries",
+      "duration": 6708,
+      "path": "/system/media/audio/ringtones/Reveries.ogg"
+    },
+    {
+      "title": "夏夜的青蛙",
+      "titleResId": "frog",
+      "duration": 1852,
+      "path": "/system/media/audio/notifications/Frog.ogg"
+    },
+    {
+      "title": "太空",
+      "titleResId": "spaceage",
+      "duration": 16820,
+      "path": "/system/media/audio/ringtones/SpaceAge.ogg"
+    },
+    {
+      "title": "奇妙鼓点",
+      "titleResId": "potion",
+      "duration": 1325,
+      "path": "/system/media/audio/notifications/Potion.ogg"
+    },
+    {
+      "title": "安静吉他",
+      "titleResId": "guitar",
+      "duration": 5126,
+      "path": "/system/media/audio/notifications/Guitar.ogg"
+    },
+    {
+      "title": "小时候",
+      "titleResId": "childhood",
+      "duration": 16744,
+      "path": "/system/media/audio/ringtones/Childhood.ogg"
+    },
+    {
+      "title": "小米抒情版",
+      "titleResId": "mi",
+      "duration": 18581,
+      "path": "/system/media/audio/ringtones/Mi.ogg"
+    },
+    {
+      "title": "小米清新版",
+      "titleResId": "miremix",
+      "duration": 19503,
+      "path": "/system/media/audio/ringtones/MiRemix.ogg"
+    },
+    {
+      "title": "小米爵士版",
+      "titleResId": "mijazz",
+      "duration": 39836,
+      "path": "/system/media/audio/ringtones/MiJazz.ogg"
+    },
+    {
+      "title": "小米电子版",
+      "titleResId": "mihouse",
+      "duration": 30093,
+      "path": "/system/media/audio/ringtones/MiHouse.ogg"
+    },
+    {
+      "title": "山泉",
+      "titleResId": "mountainspring",
+      "duration": 8534,
+      "path": "/system/media/audio/ringtones/MountainSpring.ogg"
+    },
+    {
+      "title": "开瓶声",
+      "titleResId": "bottle",
+      "duration": 1034,
+      "path": "/system/media/audio/notifications/Bottle.ogg"
+    },
+    {
+      "title": "弹簧",
+      "titleResId": "spring",
+      "duration": 1014,
+      "path": "/system/media/audio/notifications/Spring.ogg"
+    },
+    {
+      "title": "慢慢起床",
+      "titleResId": "chimes",
+      "duration": 8127,
+      "path": "/system/media/audio/alarms/Chimes.ogg"
+    },
+    {
+      "title": "我爱工作工作使我快乐",
+      "titleResId": "morning",
+      "duration": 10658,
+      "path": "/system/media/audio/alarms/Morning.ogg"
+    },
+    {
+      "title": "搜索声",
+      "titleResId": "radar",
+      "duration": 2606,
+      "path": "/system/media/audio/notifications/Radar.ogg"
+    },
+    {
+      "title": "数字宇宙（立体声）",
+      "titleResId": "digitaluniverse",
+      "duration": 5647,
+      "path": "/system/media/audio/ringtones/DigitalUniverse.ogg"
+    },
+    {
+      "title": "春游",
+      "titleResId": "fieldtrip",
+      "duration": 9920,
+      "path": "/system/media/audio/ringtones/FieldTrip.ogg"
+    },
+    {
+      "title": "晨露",
+      "titleResId": "dewdrops",
+      "duration": 60000,
+      "path": "/system/media/audio/alarms/Dewdrops.ogg"
+    },
+    {
+      "title": "月球漫步",
+      "titleResId": "carousel",
+      "duration": 40341,
+      "path": "/system/media/audio/ringtones/Carousel.ogg"
+    },
+    {
+      "title": "木琴的提示",
+      "titleResId": "notificationxylophone",
+      "duration": 1821,
+      "path": "/system/media/audio/notifications/NotificationXylophone.ogg"
+    },
+    {
+      "title": "木琴风铃",
+      "titleResId": "moment",
+      "duration": 1802,
+      "path": "/system/media/audio/notifications/Moment.ogg"
+    },
+    {
+      "title": "泡泡幻灭",
+      "titleResId": "burst",
+      "duration": 874,
+      "path": "/system/media/audio/notifications/Burst.ogg"
+    },
+    {
+      "title": "浪人吉他",
+      "titleResId": "acousticguitar",
+      "duration": 24022,
+      "path": "/system/media/audio/ringtones/AcousticGuitar.ogg"
+    },
+    {
+      "title": "消失",
+      "titleResId": "fadeout",
+      "duration": 1260,
+      "path": "/system/media/audio/notifications/FadeOut.ogg"
+    },
+    {
+      "title": "清爽",
+      "titleResId": "fresh",
+      "duration": 2254,
+      "path": "/system/media/audio/notifications/Fresh.ogg"
+    },
+    {
+      "title": "玩具之家",
+      "titleResId": "toyrobot",
+      "duration": 18782,
+      "path": "/system/media/audio/ringtones/ToyRobot.ogg"
+    },
+    {
+      "title": "田野吉他",
+      "titleResId": "country",
+      "duration": 15166,
+      "path": "/system/media/audio/ringtones/Country.ogg"
+    },
+    {
+      "title": "白日梦",
+      "titleResId": "daydream",
+      "duration": 32640,
+      "path": "/system/media/audio/alarms/Daydream.ogg"
+    },
+    {
+      "title": "神秘海域（立体声）",
+      "titleResId": "atlantis",
+      "duration": 10500,
+      "path": "/system/media/audio/ringtones/Atlantis.ogg"
+    },
+    {
+      "title": "竖琴音",
+      "titleResId": "harp",
+      "duration": 1930,
+      "path": "/system/media/audio/notifications/Harp.ogg"
+    },
+    {
+      "title": "糖果",
+      "titleResId": "candy",
+      "duration": 14769,
+      "path": "/system/media/audio/ringtones/Candy.ogg"
+    },
+    {
+      "title": "老式闹钟",
+      "titleResId": "alarmclock",
+      "duration": 3147,
+      "path": "/system/media/audio/alarms/AlarmClock.ogg"
+    },
+    {
+      "title": "自由国度",
+      "titleResId": "fantasy",
+      "duration": 16000,
+      "path": "/system/media/audio/ringtones/Fantasy.ogg"
+    },
+    {
+      "title": "萤火虫",
+      "titleResId": "fireflies",
+      "duration": 50362,
+      "path": "/system/media/audio/alarms/Fireflies.ogg"
+    },
+    {
+      "title": "西部牛仔",
+      "titleResId": "cowboy",
+      "duration": 10588,
+      "path": "/system/media/audio/ringtones/Cowboy.ogg"
+    },
+    {
+      "title": "说话的青蛙",
+      "titleResId": "bullfrog",
+      "duration": 2096,
+      "path": "/system/media/audio/notifications/Bullfrog.ogg"
+    },
+    {
+      "title": "跳跃",
+      "titleResId": "vigor",
+      "duration": 14222,
+      "path": "/system/media/audio/ringtones/Vigor.ogg"
+    },
+    {
+      "title": "跳跳糖",
+      "titleResId": "lollipop",
+      "duration": 12597,
+      "path": "/system/media/audio/ringtones/Lollipop.ogg"
+    },
+    {
+      "title": "轻风铃",
+      "titleResId": "clank",
+      "duration": 795,
+      "path": "/system/media/audio/notifications/Clank.ogg"
+    },
+    {
+      "title": "逗趣",
+      "titleResId": "glee",
+      "duration": 14421,
+      "path": "/system/media/audio/ringtones/Glee.ogg"
+    },
+    {
+      "title": "钢板琴",
+      "titleResId": "celesta",
+      "duration": 22057,
+      "path": "/system/media/audio/ringtones/Celesta.ogg"
+    },
+    {
+      "title": "钢琴风铃",
+      "titleResId": "crystal",
+      "duration": 1788,
+      "path": "/system/media/audio/notifications/Crystal.ogg"
+    },
+    {
+      "title": "长笛音",
+      "titleResId": "flute",
+      "duration": 1668,
+      "path": "/system/media/audio/notifications/Flute.ogg"
+    },
+    {
+      "title": "风与峡谷",
+      "titleResId": "sunrise",
+      "duration": 17001,
+      "path": "/system/media/audio/alarms/Sunrise.ogg"
+    },
+    {
+      "title": "风与风铃",
+      "titleResId": "breeze",
+      "duration": 17653,
+      "path": "/system/media/audio/alarms/Breeze.ogg"
+    },
+    {
+      "title": "风铃",
+      "titleResId": "windchime",
+      "duration": 1774,
+      "path": "/system/media/audio/notifications/WindChime.ogg"
+    },
+    {
+      "title": "鸟叫",
+      "titleResId": "chirp",
+      "duration": 1605,
+      "path": "/system/media/audio/notifications/Chirp.ogg"
+    }
+  ]
+}

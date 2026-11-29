@@ -1,0 +1,23 @@
+<rule key="0x8100011">
+    <bytecodes>
+        <!-- int-to-long x0 x1 -->
+        <bytecode hex="0x8100011" />
+    </bytecodes>
+    <natives>
+        <!-- sxtw x0 x1 -->
+        <native hex="0x93407c00" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="0" />
+        </patch>
+        <patch width="5">
+            <location offset="5" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+    </constraints>
+    <stackmaps />
+</rule>

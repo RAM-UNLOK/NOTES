@@ -17,5 +17,6 @@
     <library
         name="android.test.runner"
         file="/system/framework/android.test.runner.jar"
+        dependency="android.test.base:android.test.mock"
     />
 </permissions>

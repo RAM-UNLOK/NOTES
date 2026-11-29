@@ -1,0 +1,23 @@
+<rule key="0x7000003">
+    <bytecodes>
+        <!-- invoke-direct i0 -->
+        <bytecode hex="0x7000003" />
+    </bytecodes>
+    <natives>
+        <!-- ldr64 lr X0 i0 -->
+        <native hex="0xf940001e" />
+        <!-- blr lr -->
+        <native hex="0xd63f03c0" />
+    </natives>
+    <patches>
+        <patch width="12">
+            <location offset="10" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+    </constraints>
+    <stackmaps>
+        <stackmap dex="0" offset="8" />
+    </stackmaps>
+</rule>

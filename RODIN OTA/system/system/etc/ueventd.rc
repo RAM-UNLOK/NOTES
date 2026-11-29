@@ -58,6 +58,7 @@ subsystem vfio
 /dev/hwbinder             0666   root       root
 /dev/vndbinder            0666   root       root
 /dev/vfio/*               0666   root       root
+/dev/wrapfd               0666   root       root
 
 /dev/pmsg0                0222   root       log
 /dev/dma_heap/system      0444   system     system
@@ -66,6 +67,9 @@ subsystem vfio
 
 # kms driver for drm based gpu
 /dev/dri/*                0666   root       graphics
+
+# udmabuf driver
+/dev/udmabuf              0666   root       root
 
 #MIUI ADD: Audio_MIUIAudioFrame
 # mius iio devices
@@ -101,6 +105,10 @@ subsystem vfio
 /dev/kvm                  0666   root       root
 /dev/vhost-vsock          0666   root       root
 
+# apexd creates DM for downloaded APEX files, which should be readable by
+# system_server (PackageManager).
+/dev/block/mapper/*.apex  0644   root       system
+
 # sysfs properties
 /sys/devices/platform/trusty.*      trusty_version        0440  root   log
 /sys/devices/virtual/input/input*   enable      0660  root   input
@@ -110,3 +118,7 @@ subsystem vfio
 /sys/devices/system/cpu/cpu*   cpufreq/scaling_min_freq   0664  system system
 /sys/devices/virtual/misc/uhid/*/leds/* brightness   0664  system system
 /sys/devices/virtual/misc/uhid/*/leds/* multi_intensity   0664  system system
+/sys/bus/usb/devices/* authorized	0664 root system
+/sys/bus/usb/devices/* authorized_default	0664 root system
+/sys/devices/*/usb[0-9]/* authorized_default 0664  root system
+/sys/devices/*/usb[0-9]/* authorized 0664  root system

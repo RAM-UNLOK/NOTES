@@ -31,6 +31,7 @@ import /system/etc/init/android.system.suspend-service.rc
 import /system/etc/init/wait_for_keymaster.rc
 import /system/etc/init/keystore2.rc
 import /system_ext/etc/init/emdlogger.rc
+import /system/etc/init/netbpfload.rc
 
 #end
 
@@ -68,9 +69,7 @@ on early-init
     # become available. Note that this is executed as exec_start to ensure that
     # the libraries are available to the processes started after this statement.
     exec_start apexd-bootstrap
-
-    # Generate linker config based on apex mounted in bootstrap namespace
-    update_linker_config
+    perform_apex_config
 
 on init
     sysclktz 0
@@ -259,6 +258,9 @@ on late-init
     # Now we can mount /data. File encryption requires keymaster to decrypt
     # /data, which in turn can only be loaded when system properties are present.
     trigger post-fs-data
+
+    # Should be before netd, but after apex, properties and logging is available.
+    trigger load-bpf-programs
 
     # Load persist properties and override properties (if enabled) from /data.
     trigger load_persist_props_action

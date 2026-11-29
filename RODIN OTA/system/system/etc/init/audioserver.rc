@@ -6,8 +6,9 @@ service audioserver /system/bin/audioserver
 #   group audio camera drmrpc media mediadrm net_bt net_bt_admin net_bw_acct wakelock
     group audio camera drmrpc media mediadrm net_bt net_bt_admin net_bw_acct wakelock log system
 # END Audio_DecoupledMtk
-# MIUI ADD: Audio_TurboPerf
-    capabilities BLOCK_SUSPEND SYS_NICE
+# MIUI MOD: Audio_TurboPerf
+    #capabilities BLOCK_SUSPEND SYS_NICE WAKE_ALARM
+    capabilities BLOCK_SUSPEND WAKE_ALARM SYS_NICE
 # END Audio_TurboPerf
     # match rtprio cur / max with sensor service as we handle AR/VR HID sensor data.
     rlimit rtprio 10 10

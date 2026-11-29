@@ -19,6 +19,24 @@ service dumpstatez /system/bin/dumpstate -S
     oneshot
     user root
 
+# MIUI ADD: Stability_StabilityEnhance
+# dumpstate_q is same as dumpstate but with vibration disabled (-q).
+service dumpstate_q /system/bin/dumpstate -s -q
+    socket dumpstate stream 0660 shell log
+    class main
+    disabled
+    oneshot
+    user root
+
+# dumpstatez_q is same as dumpstatez but with vibration disabled (-q).
+service dumpstatez_q /system/bin/dumpstate -S -q
+    socket dumpstate stream 0660 shell log
+    class main
+    disabled
+    oneshot
+    user root
+# END Stability_StabilityEnhance
+
 # bugreportd starts dumpstate binder service and makes it wait for a listener to connect.
 service bugreportd /system/bin/dumpstate -w
     class main
@@ -34,6 +52,7 @@ service miuibmdump /system/bin/dumpstate -b -f ${sys.miui.bm_zip}
     class main
     disabled
     oneshot
+    user root
 # END DumpState_LiteBugReport
 
 # MIUI ADD: Stability_MiniBugreport

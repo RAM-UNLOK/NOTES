@@ -1,0 +1,36 @@
+<rule key="0x1f00031">
+    <bytecodes>
+        <!-- check-cast x0 i1 -->
+        <bytecode hex="0x1f00031" />
+    </bytecodes>
+    <natives>
+        <!-- cbz32 x0 #6 -->
+        <native hex="0x340000c0" />
+        <!-- mov32 tmp X0 -->
+        <native hex="0x2a0003e8" />
+        <!-- mov32 X0 x0 -->
+        <native hex="0x2a0003e0" />
+        <!-- mov32 X1 tmp -->
+        <native hex="0x2a0803e1" />
+        <!-- ldr64 lr tr i1 -->
+        <native hex="0xf940027e" />
+        <!-- blr lr -->
+        <native hex="0xd63f03c0" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="0" />
+            <location offset="80" />
+        </patch>
+        <patch width="12">
+            <location offset="138" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+    </constraints>
+    <stackmaps>
+        <stackmap dex="0" offset="24" />
+    </stackmaps>
+</rule>

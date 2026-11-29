@@ -1,0 +1,4 @@
+<permissions>
+    <library name="xiaomi.system.hypsys.common-V2-java"
+            file="/system_ext/framework/xiaomi.system.hypsys.common-V2-java.jar" />
+</permissions>

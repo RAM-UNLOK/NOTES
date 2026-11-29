@@ -1,0 +1,252 @@
+{
+  "version": "1.0.0",
+  "cache": {
+    "concatConfig": [
+      {
+        "errorCode": 920005024,
+        "groupBy": ["RoleId", "ShakeModeIndex"],
+        "concatFields": ["StatusShakeSensor", "shakePowerOnTimeDiff", "shakeSensorEventTimeDiff"],
+        "sumFields": ["totalShakePowerOnTime", "totalShakeSensorEventTime"],
+        "threshold": 50
+      },
+      {
+        "errorCode": 920005025,
+        "groupBy": ["RoleId"],
+        "concatFields": ["diffTime"],
+        "sumFields": [],
+        "threshold": 100
+      },
+      {
+        "errorCode": 920005044,
+        "groupBy": ["RoleId"],
+        "concatFields": ["Count", "Time"],
+        "sumFields": [],
+        "threshold": 100
+      },
+      {
+        "errorCode": 920005043,
+        "groupBy": ["RoleId"],
+        "concatFields": ["StatusShakeSensor", "TimeDiff"],
+        "sumFields": [],
+        "threshold": 100
+      }
+    ],
+    "traceIdCache": [
+      {
+        "master": [920030351, 920030352, 920030402, 920030401],
+        "slave": [920092011, 920034003, 920034007],
+        "timeWindowMs": 5000,
+        "maxSlaveCount": 10,
+        "slaveFields": {
+          "920092011": ["TimeStamp", "TimeCost"],
+          "920034003": ["Event", "TimeCost", "Time", "StagesCost"],
+          "920034007": ["TimeStamp", "TimeCost"]
+        }
+      },
+      {
+        "master": [920010601, 920010004, 920010005],
+        "slave": [920005001, 920014002, 920014001, 920014003, 920012003, 920012033],
+        "timeWindowMs": 30000,
+        "maxSlaveCount": 10,
+        "slaveFields": {
+          "920005001": ["FuseId", "RoleId", "TimeStamp"],
+          "920014002": ["Stack", "TimeStamp"],
+          "920014001": ["TimeStamp", "ErrorInfo", "OpMode", "NodeName", "Pipeline",
+                        "Session", "Feature", "Graph", "UseCase"],
+          "920014003": ["AlgoType", "PsiInfo", "NodeName", "TaskStack"],
+          "920012003": ["TimeStamp"],
+          "920012033": ["TimeStamp"]
+        }
+      },
+      {
+        "master": [920010603],
+        "slave": [920005001, 920014002, 920014001, 920014003, 920012003, 920012033,
+                  920005002, 920005003, 920005042],
+        "timeWindowMs": 5000,
+        "maxSlaveCount": 20,
+        "slaveFields": {
+          "920005001": ["FuseId", "RoleId", "TimeStamp"],
+          "920014002": ["Stack", "TimeStamp"],
+          "920014001": ["TimeStamp", "ErrorInfo", "OpMode", "NodeName", "Pipeline",
+                        "Session", "Feature", "Graph", "UseCase"],
+          "920014003": ["AlgoType", "PsiInfo", "NodeName", "TaskStack"],
+          "920012003": ["TimeStamp"],
+          "920012033": ["TimeStamp"],
+          "920005002": ["RoleId", "FuseId", "TimeStamp", "ErrorType"],
+          "920005003": ["RoleId", "TimeStamp"],
+          "920005042": ["RoleId", "TimeStamp"]
+        }
+      }
+    ]
+  },
+  "enhancer": {
+    "enhancements": [
+      {
+        "function": "calcMd5",
+        "errorCodes": [920014002]
+      },
+      {
+        "function": "addFromCache",
+        "errorCodes": [920034001, 920034003, 920034004, 920014002, 920014001,
+          920099002, 920014022, 920034002, 920034007, 920013003,
+          "1190000-1199999", "2100000-2109999", "1340000-1349999","1090000-1099999",
+          "1150000-1189999", "5020000-5029999", "5220000-5229999", "920012000-920012999"],
+        "fields": ["AppName", "ActivityName", "StreamUsecase"]
+      },
+      {
+        "function": "addSystemStatus",
+        "errorCodes": [920030351, 920030352],
+        "fields": ["AftFMemFree", "AftMemCache", "AftMemAvailable", "PreSlabReclaimable",
+          "AftSlabReclaimable", "PreSlabUnReclaimable", "AftSlabUnReclaimable",
+          "PreGPUMem", "AftGPUMem", "PreReserveFreeOd", "AftReserveFreeOd",
+          "PreSrcPoolFreeOd", "AftSrcPoolFreeOd", "ReservePoolUsedOd",
+          "ReserveRefillCount", "ReserveRefillAccount"]
+      }
+    ],
+    "cacheEvents": {
+      "cache": {
+        "920092001": ["AppName", "ActivityName", "StreamUsecase"],
+        "920132002": ["AppName", "ActivityName", "StreamUsecase"]
+      }
+    }
+  },
+  "logFrequencySuppress": {
+    "rules": [
+      {
+        "errorCodes": [920030351, 920030352, 920030402, 920030401,
+                      920034001, 920034004, 920034005, 920034006,
+                      920005001, 920005002, 920005003, 930005022,
+                      920005042],
+        "groupBy": [],
+        "intervalSec": 86400,
+        "maxCount": 3
+      },
+      {
+        "errorCodes": ["1000000-9999999", "100000000-900000000"],
+        "groupBy": [],
+        "intervalSec": 86400,
+        "maxCount": 1
+      },
+      {
+        "errorCodes": [920099002],
+        "groupBy": ["SubErrorCode"],
+        "intervalSec": 86400,
+        "maxCount": 1
+      }
+    ]
+  },
+  "frequencySuppress": {
+    "enabled": true,
+    "interval": {
+      "1": [920005001, 920010001, 920010003, 920010601, 920010007,
+          920092001, 920092002, 920092021, 920132002],
+      "300000" : [920099002, 920005061]
+    },
+    "dailyLimit": {
+      "200": [999999999]
+    },
+    "crossSuppress": [
+      {
+        "root": 920014002,
+        "windowMs": 20000,
+        "derived": "*"
+      },
+      {
+        "root": 920053001,
+        "windowMs": 5000,
+        "derived": "*"
+      }
+    ]
+  },
+  "reportConditions": {
+    "999999999": {
+      "logic": "AND",
+      "reporters": ["MisightReporter"],
+      "conditions": [
+        { "field": "frameCount", "operator": ">", "value": 100 },
+        { "field": "appName", "operator": "=", "value": "com.android.camera" }
+      ]
+    }
+  },
+  "perfDump": {
+    "intervalMs": 60000,
+    "errorCodes": [
+      920030351,
+      920030352,
+      920030402,
+      920030401,
+      920034001,
+      920034004,
+      920034005,
+      920034006,
+      920030251,
+      920030252
+    ]
+  },
+  "appLogCollect": {
+    "enabled": true,
+    "maxFiles": 6,
+    "errorCodeMapping": {
+      "920010001": [
+        {
+          "package": "com.android.camera",
+          "filePatterns": ["com\\.android\\.camera\\.log(\\.[12])?"]
+        }
+      ],
+      "920010021": [
+        {
+          "package": "com.android.camera",
+          "filePatterns": ["com\\.android\\.camera\\.log(\\.[12])?"]
+        }
+      ],
+      "920010004": [
+        {
+          "package": "com.android.camera",
+          "filePatterns": ["com\\.android\\.camera\\.log(\\.[12])?"]
+        }
+      ],
+      "920010005": [
+        {
+          "package": "com.android.camera",
+          "filePatterns": ["com\\.android\\.camera\\.log(\\.[12])?"]
+        }
+      ],
+      "920010007": [
+        {
+          "package": "com.android.camera",
+          "filePatterns": ["com\\.android\\.camera\\.log(\\.[12])?"]
+        }
+      ],
+      "920010201": [
+        {
+          "package": "com.android.camera",
+          "filePatterns": ["com\\.android\\.camera\\.log(\\.[12])?"]
+        }
+      ],
+      "920010003": [
+        {
+          "package": "com.android.camera",
+          "filePatterns": ["com\\.android\\.camera\\.log(\\.[12])?"]
+        }
+      ],
+      "920010601": [
+        {
+          "package": "com.android.camera",
+          "filePatterns": ["com\\.android\\.camera\\.log(\\.[12])?"]
+        }
+      ],
+      "920010202": [
+        {
+          "package": "com.android.camera",
+          "filePatterns": ["com\\.android\\.camera\\.log(\\.[12])?"]
+        }
+      ],
+      "920010603": [
+        {
+          "package": "com.android.camera",
+          "filePatterns": ["com\\.android\\.camera\\.log(\\.[12])?"]
+        }
+      ]
+    }
+  }
+}

@@ -21,3 +21,6 @@ service zygote /system/bin/app_process64 -Xzygote /system/bin --zygote --start-s
     # END WIFI_BugFixUpstream
     task_profiles ProcessCapacityHigh MaxPerformance
     critical window=${zygote.critical_window.minute:-off} target=zygote-fatal
+    # MIUI ADD: Performance_MemoryEnhance
+    use_thp true
+    # END Performance_MemoryEnhance

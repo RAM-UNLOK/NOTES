@@ -1,0 +1,29 @@
+<rule key="0x3600411">
+    <bytecodes>
+        <!-- if-gt x0 x1 l2 -->
+        <bytecode hex="0x3600411" />
+    </bytecodes>
+    <natives>
+        <!-- cmp32 x0 x1 -->
+        <native hex="0x6b00001f" />
+        <!-- b.gt l2 -->
+        <native hex="0x5400000c" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="5" />
+        </patch>
+        <patch width="5">
+            <location offset="16" />
+        </patch>
+        <patch width="19">
+            <location offset="37" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+        <constraint type="0" value="2" indexes="0x00000004" />
+    </constraints>
+    <stackmaps />
+</rule>

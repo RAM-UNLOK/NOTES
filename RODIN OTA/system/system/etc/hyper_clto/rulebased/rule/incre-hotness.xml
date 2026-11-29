@@ -1,0 +1,47 @@
+<rule key="0xef00411">
+    <bytecodes>
+        <!-- incre-hotness x0 x1 l2 -->
+        <bytecode hex="0xef00411" />
+    </bytecodes>
+    <natives>
+        <!-- ldr64_label x0 l2 -->
+        <native hex="0x58000000" />
+        <!-- ldrh x1 x0 #0 -->
+        <native hex="0x79400000" />
+        <!-- cbnz32 x1 #4 -->
+        <native hex="0x35000080" />
+        <!-- ldr64 lr tr #1520 -->
+        <native hex="0xf957c27e" />
+        <!-- blr lr -->
+        <native hex="0xd63f03c0" />
+        <!-- b #3 -->
+        <native hex="0x14000003" />
+        <!-- sub32_i x1 x1 #1 -->
+        <native hex="0x51000400" />
+        <!-- strh x1 x0 #0 -->
+        <native hex="0x79000000" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="0" />
+            <location offset="37" />
+            <location offset="229" />
+        </patch>
+        <patch width="5">
+            <location offset="32" />
+            <location offset="64" />
+            <location offset="192" />
+            <location offset="197" />
+            <location offset="224" />
+        </patch>
+        <patch width="19">
+            <location offset="5" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+        <constraint type="0" value="2" indexes="0x00000004" />
+    </constraints>
+    <stackmaps />
+</rule>

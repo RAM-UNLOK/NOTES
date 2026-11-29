@@ -1,0 +1,83 @@
+{
+  "wm_cloud_version": "20260913",
+  "splash_screen_notAllowed": [
+    "com.iflytek.inputmethod.miui/com.iflytek.inputmethod.LauncherSettingsActivity",
+    "com.android.camera/.AssistantCamera",
+    "com.tencent.mm/.plugin.voip.ui.VideoActivity",
+    "com.miui.securitycenter/com.miui.applicationlock.ConfirmAccessControl",
+    "com.miui.securitycenter/com.miui.applicationlock.AppLockActivity",
+    "com.android.deskclock/.alarm.alert.AlarmAlertFullScreenActivity",
+    "tv.danmaku.bili/com.bilibili.video.story.StoryVideoActivity",
+    "tv.danmaku.bili/com.bilibili.video.videodetail.VideoDetailsActivity",
+    "com.miui.securitycenter/com.miui.applicationlock.TransitionHelper",
+    "com.android.incallui/.InCallActivity",
+    "com.tencent.mobileqq/com.tencent.av.ui.VideoInviteActivity",
+    "com.jingdong.app.mall/com.tencent.tauth.AuthActivity",
+    "com.miui.securitymanager/com.miui.securitymain.SCMainEntryActivity",
+    "com.android.settings/.provision.ProvisionCongratulationActivity",
+    "com.gkid.crazyrope/.ui.unity.UnityActivity",
+    "com.android.phone/.settings.MobileNetworkSettings",
+    "com.miui.video/.feature.detail.NewLongVideoDetailActivityV2"
+  ],
+  "splash_screen_notAllowedInFlipFolded": [
+    "com.android.camera/.Camera"
+  ],
+  "splash_screen_notAllowedInSplitMode": [
+    "com.xiaomi.smarthome/.SmartHomeMainActivity"
+  ],
+  "splash_screen_notAllowedSpeedStarting": [
+    "com.android.camera"
+  ],
+  "splash_screen_notAllowedAllDrawnFalse": [
+    "com.skype.raider/com.skype4life.MainActivity"
+  ],
+  "starting_AllowedForceAdd": [
+    "com.eg.android.AlipayGphone/com.alipay.mobile.quinox.SchemeLauncherActivity",
+    "com.android.fileexplorer/.activity.WidgetChooseActivity",
+    "com.sina.weibo/.composerinde.ComposerDispatchActivity",
+    "com.miui.voiceassistProxy/.activity.MainActivity",
+    "com.eg.android.AlipayGphone/.AlipayLogin",
+    "org.videolan.vlc/.StartActivity",
+    "ru.yandex.searchplugin/.MainActivity"
+  ],
+  "avoid_move_to_top_blackList": [
+    "com.android.settings/.Settings$WifiSettingsActivity",
+    "com.android.settings/.MiuiSettings",
+    "com.android.settings/.MainSettings",
+    "com.android.settings/.SubSettings"
+  ],
+  "special_self_start_app": [
+    "com.baidu.netdisk",
+    "cn.wps.moffice_eng",
+    "com.sankuai.meituan.takeoutnew"
+  ],
+  "not_collect_in_transition": [
+    "com.xiaomi.misubscreenui"
+  ],
+  "background_start_white_packages": [
+    "com.android.incallui",
+    "com.miui.hybrid"
+  ],
+  "background_start_white_activity": [
+    "com.eg.android.AlipayGphone/com.alipay.mobile.nebulax.xriver.activity.XRiverActivity",
+    "com.eg.android.AlipayGphone/com.alipay.android.phone.xriver.bundlex.CSGAPushActivity"
+  ],
+  "recents_special_same_app_pkgs": [
+    ";com.xiaomi.finddevice;com.miui.findmy;",
+    ";com.miui.securitymanager;com.miui.securitycenter;",
+    ";com.miui.voiceassistProxy;com.miui.voiceassist;"
+  ],
+  "letterbox_activity_leash_activities": [
+    "com.fenbi.android.solar/com.fenbi.video.interactive.InteractiveVideoActivity",
+    "com.sankuai.meituan/com.meituan.android.scan.NewArActivity",
+    "com.xunmeng.pinduoduo/.app_album.album.MediaPreviewActivity",
+    "com.sankuai.meituan/com.meituan.android.edfu.mlensInterface.DefaultScanQRActivity",
+    "com.xhey.xcamera/.ui.workspace.workgrouplist.SyncPreviewActivity",
+    "com.baidu.netdisk/.ocr.OCRTakePhotoActivity",
+    "com.tencent.wework/.msg.controller.CustomCameraActivity",
+    "tv.danmaku.bili/.ui.video.VideoDetailsActivity",
+    "tv.danmaku.bili/com.bilibili.bililive.room.ui.roomv3.LiveRoomActivityV3",
+    "com.alibaba.android.rimet/com.taobao.taopai.business.record.fragment.SocialRecordVideoActivity_Module_FullScreen",
+    "com.eastmoney.android.berlin/com.eastmoney.android.news.activity.NewsImageViewerActivity"
+  ]
+}

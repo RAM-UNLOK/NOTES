@@ -1,0 +1,13 @@
+<rule key="0xe700000">
+    <bytecodes>
+        <!-- mem-fence -->
+        <bytecode hex="0xe700000" />
+    </bytecodes>
+    <natives>
+        <!-- dmb_ishst -->
+        <native hex="0xd5033abf" />
+    </natives>
+    <patches />
+    <constraints />
+    <stackmaps />
+</rule>

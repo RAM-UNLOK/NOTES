@@ -2,6 +2,7 @@
 service do_ddr_training /system/bin/dd if=/dev/zero of=/dev/block/by-name/boot_para
     class main
     disabled
+    user root
     oneshot
     seclabel u:r:ddr_training:s0
 

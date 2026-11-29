@@ -1,0 +1,32 @@
+<rule key="0xdc00311">
+    <bytecodes>
+        <!-- rem-int/lit8 x0 x1 i2 -->
+        <bytecode hex="0xdc00311" />
+    </bytecodes>
+    <natives>
+        <!-- movz32 ip0 i2 -->
+        <native hex="0x52800010" />
+        <!-- sdiv32 ip1 x1 ip0 -->
+        <native hex="0x1ad00c11" />
+        <!-- msub32 x0 ip1 ip0 x1 -->
+        <native hex="0x1b108220" />
+    </natives>
+    <patches>
+        <patch width="5">
+            <location offset="64" />
+        </patch>
+        <patch width="5">
+            <location offset="37" />
+            <location offset="74" />
+        </patch>
+        <patch width="16">
+            <location offset="5" />
+        </patch>
+    </patches>
+    <constraints>
+        <constraint type="0" value="0" indexes="0x00000001" />
+        <constraint type="0" value="1" indexes="0x00000002" />
+        <constraint type="0" value="2" indexes="0x00000004" />
+    </constraints>
+    <stackmaps />
+</rule>

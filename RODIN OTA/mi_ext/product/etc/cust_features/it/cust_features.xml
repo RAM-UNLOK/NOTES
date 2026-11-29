@@ -2,6 +2,10 @@
 <cust_features>
     <cust_feature>
         <bool name="unsupport_call_recording_gl">true</bool>
+        <string-array name="config_delete_packages_by_region">
+            <item>com.miui.fm</item>
+            <item>com.miui.fmservice</item>
+        </string-array>
         <integer name="config_operator_cust_wifi">1</integer>
     </cust_feature>
 </cust_features>

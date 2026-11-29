@@ -1,7 +1,10 @@
 <?xml version="1.0" ?>
 <permissions>
     <privapp-permissions package="com.google.android.as.oss">
+        <permission name="android.permission.PERSONAL_CONTEXT_RECEIVE_INSIGHTS"/>
+        <permission name="android.permission.PROVIDE_PRIVATE_COMPUTE_SERVICES"/>
         <permission name="android.permission.READ_RESTRICTED_STATS"/>
         <permission name="android.permission.READ_SYSTEM_GRAMMATICAL_GENDER"/>
+        <permission name="android.permission.WRITE_SECURE_SETTINGS"/>
     </privapp-permissions>
 </permissions>
