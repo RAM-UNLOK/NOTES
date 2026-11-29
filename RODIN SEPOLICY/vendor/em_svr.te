@@ -193,6 +193,8 @@ typeattribute em_svr base_typeattr_414;
 typeattribute em_svr base_typeattr_415;
 typeattribute em_svr base_typeattr_416;
 typeattribute em_svr base_typeattr_417;
+typeattribute em_svr base_typeattr_418;
+typeattribute em_svr base_typeattr_419;
 typeattribute em_svr domain;
 
 allow em_svr md_block_device:blk_file r_file_perms;

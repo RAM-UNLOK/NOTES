@@ -170,6 +170,7 @@ vendor.xiaomi.hardware.micharge.IMiCharge/default                               
 
 # --- Xiaomi Power Management ---
 vendor.xiaomi.hardware.miperf2.IMiPerf/default                                     u:object_r:hal_miperf_service:s0
+vendor.xiaomi.hardware.uniperf.IUniperf/default                                    u:object_r:hal_uniperf_service:s0
 
 # [ Sensors & Location ]
 # --- MediaTek Location Stack ---

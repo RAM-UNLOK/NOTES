@@ -193,6 +193,8 @@ typeattribute terservice base_typeattr_414;
 typeattribute terservice base_typeattr_415;
 typeattribute terservice base_typeattr_416;
 typeattribute terservice base_typeattr_417;
+typeattribute terservice base_typeattr_418;
+typeattribute terservice base_typeattr_419;
 typeattribute terservice domain;
 
 allow terservice ccci_device:chr_file rw_file_perms;

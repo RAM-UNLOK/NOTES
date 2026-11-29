@@ -13,6 +13,7 @@
 typeattribute mediatranscoding binderservicedomain;
 typeattribute mediatranscoding coredomain;
 typeattribute mediatranscoding domain;
+typeattribute mediatranscoding gpu_sphal_domain;
 
 hal_client_domain(mediatranscoding, hal_allocator)
 hal_client_domain(mediatranscoding, hal_codec2)
@@ -20,7 +21,9 @@ hal_client_domain(mediatranscoding, hal_configstore)
 hal_client_domain(mediatranscoding, hal_graphics_allocator)
 hal_client_domain(mediatranscoding, hal_omx)
 allow mediatranscoding debug_prop:property_service set;
+allow mediatranscoding gpu_device:chr_file rw_file_perms;
 allow mediatranscoding init:unix_stream_socket connectto;
+allow mediatranscoding mediaextractor:memfd_file { map read write };
 allow mediatranscoding property_socket:sock_file write;
 allow mediatranscoding surfaceflinger_service:service_manager find;
 

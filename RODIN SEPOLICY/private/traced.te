@@ -14,7 +14,16 @@ typeattribute traced coredomain;
 typeattribute traced domain;
 typeattribute traced mlstrustedsubject;
 
+get_prop(traced, system_prop)
+allow traced data_log_file:dir search;
+allow traced data_log_stability_file:dir search;
+allow traced miui_coredump_file:dir { add_name search write };
+allow traced miui_coredump_file:file { create open read write };
+allow traced miui_native_file:dir search;
+allow traced perfobserve_traceout_data_file:dir { add_name remove_name search write };
+allow traced perfobserve_traceout_data_file:file { rw_file_perms create unlink };
 allow traced system_app:fd use;
+allow traced system_prop:property_service set;
 
 # --- traced_consumer_socket ---
 typeattribute traced_consumer_socket coredomain_socket;
@@ -35,10 +44,6 @@ allow traced_perf mslg_app:dir r_dir_perms;
 allow traced_perf mslg_app:fd use;
 allow traced_perf mslg_app:file r_file_perms;
 allow traced_perf mslg_app:process signal;
-allow traced_perf wae_app:dir r_dir_perms;
-allow traced_perf wae_app:fd use;
-allow traced_perf wae_app:file r_file_perms;
-allow traced_perf wae_app:process signal;
 
 # --- traced_perf_exec ---
 typeattribute traced_perf_exec exec_type;
@@ -55,8 +60,17 @@ typeattribute traced_probes coredomain;
 typeattribute traced_probes domain;
 typeattribute traced_probes mlstrustedsubject;
 
+get_prop(traced_probes, system_prop)
 get_prop(traced_probes, traced_bpf_trace_prop)
 hal_client_domain(traced_probes, hal_health)
+allow traced_probes data_log_file:dir search;
+allow traced_probes data_log_stability_file:dir search;
+allow traced_probes debugfs_tracing_instances_km:dir r_dir_perms;
+allow traced_probes debugfs_tracing_instances_km:file rw_file_perms;
+allow traced_probes miui_coredump_file:dir { add_name search write };
+allow traced_probes miui_coredump_file:file { create open read write };
+allow traced_probes miui_native_file:dir search;
+allow traced_probes system_prop:property_service set;
 
 # --- traced_probes_exec ---
 typeattribute traced_probes_exec exec_type;

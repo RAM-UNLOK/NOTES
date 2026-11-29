@@ -193,6 +193,8 @@ typeattribute virtual_keyboard base_typeattr_414;
 typeattribute virtual_keyboard base_typeattr_415;
 typeattribute virtual_keyboard base_typeattr_416;
 typeattribute virtual_keyboard base_typeattr_417;
+typeattribute virtual_keyboard base_typeattr_418;
+typeattribute virtual_keyboard base_typeattr_419;
 
 # --- virtual_keyboard_exec ---
 typeattribute virtual_keyboard_exec base_typeattr_242;

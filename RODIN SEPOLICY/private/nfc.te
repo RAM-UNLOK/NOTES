@@ -29,4 +29,5 @@ allow nfc miui_native_file:dir search;
 allow nfc miui_whetstone_service:service_manager find;
 allow nfc theme_data_file:dir { r_dir_perms relabelfrom relabelto };
 allow nfc theme_data_file:{ file lnk_file } { r_file_perms relabelfrom relabelto };
+allow nfc whetstone_service:service_manager find;
 

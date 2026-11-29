@@ -12,6 +12,31 @@
 # --- perfetto ---
 typeattribute perfetto coredomain;
 typeattribute perfetto domain;
+typeattribute perfetto mlstrustedsubject;
+
+get_prop(perfetto, system_prop)
+set_prop(perfetto, perfobserve_prop)
+allow perfetto appdomain:binder call;
+allow perfetto appdomain:fd use;
+allow perfetto package_native_service:service_manager find;
+allow perfetto perfetto_configs_data_file:dir { add_name create remove_name search setattr write };
+allow perfetto perfetto_configs_data_file:file { create map open read setattr unlink write };
+allow perfetto perfetto_exec:file { execute execute_no_trans };
+allow perfetto perfetto_traces_data_file:dir { add_name create remove_name rmdir search setattr write };
+allow perfetto perfetto_traces_data_file:file { create read setattr unlink write };
+allow perfetto perfobserve_service:service_manager { add find };
+allow perfetto perfobserve_traceout_data_file:dir { rw_dir_perms create rmdir setattr };
+allow perfetto perfobserve_traceout_data_file:file { create_file_perms link };
+allow perfetto proc_meminfo:file { getattr open read };
+allow perfetto self:fifo_file rw_file_perms;
+allow perfetto system_data_file:dir search;
+allow perfetto system_perfetto_config_file:dir search;
+allow perfetto system_perfetto_config_file:file { getattr open read };
+allow perfetto system_server:binder transfer;
+allow perfetto toolbox_exec:file { entrypoint execute execute_no_trans getattr open read };
+allow perfetto traceur_app:dir search;
+allow perfetto traceur_app:file { getattr open read };
+dontaudit perfetto self:capability sys_ptrace;
 
 # --- perfetto_exec ---
 typeattribute perfetto_exec exec_type;

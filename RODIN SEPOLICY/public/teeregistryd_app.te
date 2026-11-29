@@ -10,16 +10,19 @@
 # ============================================================
 
 # --- teeregistryd_app ---
-type teeregistryd_app, appdomain, base_typeattr_1062, base_typeattr_1064, base_typeattr_1065, base_typeattr_1066, base_typeattr_1068, base_typeattr_1069, base_typeattr_1070, base_typeattr_1072, base_typeattr_1073, base_typeattr_1075, base_typeattr_1077, base_typeattr_1078, base_typeattr_1079, base_typeattr_1080, base_typeattr_1081, base_typeattr_1082, base_typeattr_1083, base_typeattr_1085, base_typeattr_1086, base_typeattr_1087, base_typeattr_1088, base_typeattr_1090, base_typeattr_1091, base_typeattr_1092, base_typeattr_1094, base_typeattr_1095, base_typeattr_1096, base_typeattr_1097, base_typeattr_1099, base_typeattr_1100, base_typeattr_1101, base_typeattr_1102, base_typeattr_1104, base_typeattr_1105, base_typeattr_1106, base_typeattr_1108, base_typeattr_1109, base_typeattr_1110, base_typeattr_1111, base_typeattr_1112, base_typeattr_1113, base_typeattr_1115, base_typeattr_1116, base_typeattr_1118, base_typeattr_1121, base_typeattr_1122, base_typeattr_1124, base_typeattr_1125, base_typeattr_1126, base_typeattr_1127, base_typeattr_1129, base_typeattr_1130, base_typeattr_1131, base_typeattr_1133, base_typeattr_1134, binderservicedomain, coredomain, domain;
+type teeregistryd_app, appdomain, base_typeattr_1177, base_typeattr_1179, base_typeattr_1180, base_typeattr_1181, base_typeattr_1182, base_typeattr_1184, base_typeattr_1185, base_typeattr_1186, base_typeattr_1187, base_typeattr_1189, base_typeattr_1190, base_typeattr_1191, base_typeattr_1195, base_typeattr_1197, base_typeattr_1198, base_typeattr_1199, base_typeattr_1200, base_typeattr_1201, base_typeattr_1202, base_typeattr_1203, base_typeattr_1204, base_typeattr_1206, base_typeattr_1207, base_typeattr_1208, base_typeattr_1209, base_typeattr_1210, base_typeattr_1212, base_typeattr_1213, base_typeattr_1214, base_typeattr_1215, base_typeattr_1217, base_typeattr_1218, base_typeattr_1219, base_typeattr_1220, base_typeattr_1221, base_typeattr_1223, base_typeattr_1224, base_typeattr_1225, base_typeattr_1226, base_typeattr_1227, base_typeattr_1229, base_typeattr_1230, base_typeattr_1231, base_typeattr_1232, base_typeattr_1233, base_typeattr_1235, base_typeattr_1236, base_typeattr_1237, base_typeattr_1238, base_typeattr_1240, base_typeattr_1241, base_typeattr_1242, base_typeattr_1243, base_typeattr_1244, base_typeattr_1245, base_typeattr_1246, base_typeattr_1248, base_typeattr_1249, base_typeattr_1250, base_typeattr_1252, base_typeattr_1255, base_typeattr_1256, base_typeattr_1257, base_typeattr_1258, base_typeattr_1260, base_typeattr_1261, base_typeattr_1262, base_typeattr_1263, base_typeattr_1264, base_typeattr_1265, base_typeattr_1267, base_typeattr_1268, base_typeattr_1269, binderservicedomain, coredomain, domain;
 
 hal_client_domain(teeregistryd_app, hal_allocator)
 hal_client_domain(teeregistryd_app, hal_teeregistry)
 allow teeregistryd_app activity_service:service_manager find;
-allow teeregistryd_app appdomain_tmpfs:file { execute getattr ioctl map read write };
+allow teeregistryd_app appdomain:memfd_file { execute getattr map read write };
+allow teeregistryd_app appdomain_tmpfs:file { execute getattr map read write };
 allow teeregistryd_app connectivity_service:service_manager find;
 allow teeregistryd_app display_service:service_manager find;
 allow teeregistryd_app dnsproxyd_socket:sock_file write;
 allow teeregistryd_app fwmarkd_socket:sock_file write;
+allow teeregistryd_app hal_allocator:memfd_file { getattr map read write };
+allow teeregistryd_app hal_teeregistry:memfd_file { getattr map read write };
 allow teeregistryd_app netd:unix_stream_socket connectto;
 allow teeregistryd_app network_management_service:service_manager find;
 allow teeregistryd_app node:udp_socket node_bind;
@@ -31,10 +34,12 @@ allow teeregistryd_app servicemanager:binder { call transfer };
 allow teeregistryd_app tee_service:service_manager find;
 allow teeregistryd_app teeregistry_service:service_manager { add find };
 allow teeregistryd_app teeregistryd_app_userfaultfd:anon_inode { create ioctl read };
-allowxperm teeregistryd_app appdomain_tmpfs:file ioctl 0x7701-0x770b;
+neverallow teeregistryd_app base_typeattr_1255:anon_inode { append audit_access create execmod execute getattr ioctl link lock map mounton open quotaon read relabelfrom relabelto rename setattr unlink watch watch_mount watch_reads watch_sb watch_with_perm write };
+type_transition teeregistryd_app teeregistryd_app:anon_inode teeregistryd_app_block_io_uring "[io_uring]";
 type_transition teeregistryd_app teeregistryd_app:anon_inode teeregistryd_app_userfaultfd "[userfaultfd]";
+type_transition teeregistryd_app teeregistryd_app:anon_inode teeregistryd_app_wrapfd "[wrapfd]";
 type_transition teeregistryd_app tmpfs:file appdomain_tmpfs;
 
 # --- teeregistryd_app_userfaultfd ---
-type teeregistryd_app_userfaultfd;
+type teeregistryd_app_userfaultfd, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1262, base_typeattr_1269;
 

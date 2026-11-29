@@ -14,10 +14,13 @@ typeattribute traceur_app coredomain;
 typeattribute traceur_app domain;
 typeattribute traceur_app halclientdomain;
 
+binder_call(traceur_app, perfetto)
+get_prop(traceur_app, perfobserve_prop)
 allow traceur_app data_log_stability_file:dir { add_name getattr search setattr write };
 allow traceur_app miui_coredump_file:dir { add_name search write };
 allow traceur_app miui_coredump_file:file { create open read write };
 allow traceur_app miui_hprof_file:dir { add_name getattr search setattr write };
 allow traceur_app miui_hprof_file:file { create getattr open read setattr write };
 allow traceur_app miui_native_file:dir search;
+allow traceur_app perfobserve_service:service_manager find;
 

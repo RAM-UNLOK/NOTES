@@ -33,6 +33,7 @@ get_prop(platform_app, vendor_mtk_mdl_coll_sd_logging_status_prop)
 get_prop(platform_app, vendor_panel_info_prop)
 get_prop(platform_app, vendor_payment_security_prop)
 get_prop(platform_app, vendor_promotion_prop)
+get_prop(platform_app, vendor_ril_oem_prop)
 get_prop(platform_app, vendor_stability_s2_prop)
 get_prop(platform_app, vendor_touchfeature_prop)
 get_prop(platform_app, vendor_wlan_logs_prop)
@@ -118,6 +119,7 @@ allow platform_app netdiag_socket:sock_file write;
 allow platform_app nfc_service:service_manager find;
 allow platform_app nfc_vendor_data_file:dir r_dir_perms;
 allow platform_app nfc_vendor_debug_data_file:dir { getattr open read search };
+allow platform_app perf_actuator_device:chr_file { ioctl open read write };
 allow platform_app proc_ccci_sib:file r_file_perms;
 allow platform_app proc_mtk_jpeg:file rw_file_perms;
 allow platform_app radio:unix_stream_socket connectto;
@@ -151,6 +153,9 @@ allow platform_app vendor_wlan_logs_prop:property_service set;
 allow platform_app volte_clientapi_ua:binder call;
 allow platform_app volte_clientapi_ua_hwservice:hwservice_manager find;
 allow platform_app vpu_device:chr_file rw_file_perms;
+allow platform_app xr_fbt_device:chr_file { ioctl open read write };
+allowxperm platform_app perf_actuator_device:chr_file ioctl { 0x7807 0x780b 0x781b };
 allowxperm platform_app proc_mtk_jpeg:file ioctl 0x7812-0x7814;
 allowxperm platform_app self:udp_socket ioctl { 0x89f2 0x8b06 0x8be1 0x8be9 0x8beb 0x8bef };
+allowxperm platform_app xr_fbt_device:chr_file ioctl { 0x7807 0x780b 0x781b };
 

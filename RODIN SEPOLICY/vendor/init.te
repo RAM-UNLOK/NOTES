@@ -13,6 +13,7 @@
 typeattribute init domain;
 typeattribute init mlstrustedsubject;
 
+get_prop(init, vendor_ril_oem_prop)
 set_prop(init, vendor_nfc_mi_prop)
 allow init RT_Monitor_device:chr_file rw_file_perms;
 allow init boot_block_device:lnk_file relabelto;
@@ -73,8 +74,9 @@ allow init self:capability sys_module;
 allow init sla_data_file:file rw_file_perms;
 allow init sysfs_battery_supply:file setattr;
 allow init sysfs_devices_system_cpu:file rw_file_perms;
+allow init sysfs_dynamic_fault_around:file { getattr setattr };
 allow init sysfs_gpu_fwpath:file w_file_perms;
-allow init sysfs_memory:file r_file_perms;
+allow init sysfs_memory:file rw_file_perms;
 allow init sysfs_mi_gps_pwr:file w_file_perms;
 allow init sysfs_mi_mempool:dir search;
 allow init sysfs_mi_mempool:file { rw_file_perms setattr };
@@ -95,6 +97,7 @@ allow init vbmeta_block_device:lnk_file relabelto;
 allow init vendor_block_device:lnk_file relabelto;
 allow init vendor_file:system module_load;
 allow init vendor_modprobe:process { rlimitinh siginh transition };
+allow init vendor_ril_oem_prop:property_service set;
 allow init vendor_toolbox_exec:file { execute getattr map open read };
 allow init volte_imsvt1_socket:sock_file create_file_perms;
 dontaudit init charger_vendor:process noatsecure;

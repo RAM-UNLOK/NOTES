@@ -194,6 +194,8 @@ typeattribute camerapostalgo base_typeattr_414;
 typeattribute camerapostalgo base_typeattr_415;
 typeattribute camerapostalgo base_typeattr_416;
 typeattribute camerapostalgo base_typeattr_417;
+typeattribute camerapostalgo base_typeattr_418;
+typeattribute camerapostalgo base_typeattr_419;
 typeattribute camerapostalgo domain;
 
 hal_client_domain(camerapostalgo, hal_graphics_allocator)

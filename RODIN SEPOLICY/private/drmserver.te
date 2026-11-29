@@ -26,6 +26,7 @@ allow drmserver mqsas_data_file:file append;
 allow drmserver mqsasd:fd use;
 allow drmserver nvram_agent_service:service_manager find;
 allow drmserver smartplatformserver:fd use;
+allow drmserver theme_data_file:file read;
 allow drmserver tmpfs:{ dir file } { getattr map open read };
 
 # --- drmserver_exec ---

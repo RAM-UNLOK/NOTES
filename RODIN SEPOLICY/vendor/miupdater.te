@@ -193,6 +193,8 @@ typeattribute miupdater base_typeattr_414;
 typeattribute miupdater base_typeattr_415;
 typeattribute miupdater base_typeattr_416;
 typeattribute miupdater base_typeattr_417;
+typeattribute miupdater base_typeattr_418;
+typeattribute miupdater base_typeattr_419;
 
 # --- miupdater_exec ---
 typeattribute miupdater_exec base_typeattr_242;

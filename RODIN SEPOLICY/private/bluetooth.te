@@ -13,6 +13,7 @@
 typeattribute bluetooth appdomain;
 typeattribute bluetooth coredomain;
 typeattribute bluetooth domain;
+typeattribute bluetooth gpu_sphal_domain;
 typeattribute bluetooth mlstrustedsubject;
 
 get_prop(bluetooth, audio_config_prop)
@@ -35,13 +36,13 @@ allow bluetooth data_log_stability_file:file create_file_perms;
 allow bluetooth debug_prop:property_service set;
 allow bluetooth debuglog_data_file:dir { create_dir_perms relabelto };
 allow bluetooth debuglog_data_file:{ file lnk_file } create_file_perms;
+allow bluetooth hal_mtk_mbrain:memfd_file { getattr map read write };
 allow bluetooth init_tmpfs:file { getattr map open read };
 allow bluetooth log_tag_prop:property_service set;
 allow bluetooth misight:fifo_file write;
 allow bluetooth miui_hprof_file:dir { add_name getattr search setattr write };
 allow bluetooth miui_hprof_file:file { create getattr open read setattr write };
 allow bluetooth mqs_service:service_manager find;
-allow bluetooth powerkeeper_millet_service:binder call;
 allow bluetooth powerkeeper_millet_service:service_manager find;
 allow bluetooth self:netlink_kobject_uevent_socket { bind create getopt read };
 allow bluetooth system_app_service:service_manager find;
@@ -52,6 +53,7 @@ allow bluetooth theme_data_file:dir { r_dir_perms relabelfrom relabelto };
 allow bluetooth theme_data_file:{ file lnk_file } { r_file_perms relabelfrom relabelto };
 allow bluetooth tmpfs:{ dir file } { getattr map open read };
 allow bluetooth vendor_bluetooth_milog_prop:property_service set;
+allow bluetooth whetstone_service:service_manager find;
 
 # --- bluetooth_socket ---
 typeattribute bluetooth_socket core_data_file_type;

@@ -24,6 +24,8 @@ allow nfc nfc_data_file:dir create_dir_perms;
 allow nfc nfc_data_file:file create_file_perms;
 allow nfc nfc_device:chr_file { getattr ioctl open read write };
 allow nfc nfc_socket_file:dir w_dir_perms;
+allow nfc nfc_vendor_data_file:dir create_dir_perms;
+allow nfc nfc_vendor_data_file:file create_file_perms;
 allow nfc node:tcp_socket node_bind;
 allow nfc port:tcp_socket name_bind;
 allow nfc sdcard_type:dir { add_name create remove_name search write };

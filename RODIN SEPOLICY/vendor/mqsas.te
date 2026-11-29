@@ -195,6 +195,8 @@ typeattribute mqsas base_typeattr_414;
 typeattribute mqsas base_typeattr_415;
 typeattribute mqsas base_typeattr_416;
 typeattribute mqsas base_typeattr_417;
+typeattribute mqsas base_typeattr_418;
+typeattribute mqsas base_typeattr_419;
 
 # --- mqsas_userfaultfd ---
 typeattribute mqsas_userfaultfd base_typeattr_242;

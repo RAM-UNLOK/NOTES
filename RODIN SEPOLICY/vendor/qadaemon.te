@@ -193,6 +193,8 @@ typeattribute qadaemon base_typeattr_414;
 typeattribute qadaemon base_typeattr_415;
 typeattribute qadaemon base_typeattr_416;
 typeattribute qadaemon base_typeattr_417;
+typeattribute qadaemon base_typeattr_418;
+typeattribute qadaemon base_typeattr_419;
 
 # --- qadaemon_exec ---
 typeattribute qadaemon_exec base_typeattr_242;

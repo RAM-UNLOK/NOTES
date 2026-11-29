@@ -20,6 +20,7 @@ init.svc.mtk_pkm_service                              u:object_r:system_mtk_pkm_
 
 # --- System Services ---
 persist.sys.cota.package                              u:object_r:exported_system_prop:s0
+persist.sys.mipatch.package                           u:object_r:mipatch_prop:s0
 persist.vendor.sys.activitylog                        u:object_r:system_mtk_amslog_prop:s0
 persist.vendor.vcb.activity                           u:object_r:exported_system_prop:s0
 ro.odm.welcomeactivity.class                          u:object_r:system_mtk_ipo_prop:s0
@@ -28,6 +29,7 @@ sys.miface.auth.package                               u:object_r:exported_system
 
 # [ Fingerprint & Biometrics ]
 # --- Biometric Core ---
+persist.fpslimit.                                     u:object_r:exported_system_prop:s0
 persist.vendor.camera.facetracker.fpsrange            u:object_r:exported_system_prop:s0 exact string
 
 # [ Camera ]
@@ -64,9 +66,14 @@ ro.vendor.camera.interpolation.mialgo.support         u:object_r:exported_system
 vendor.camera.sensor.logsystem.unrelease              u:object_r:exported_system_prop:s0 exact string
 vendor.sys.camerainfo                                 u:object_r:system_prop:s0
 
+# --- Xiaomi Camera HAL ---
+persist.sys.miui.camera.cameramind.enabledfx          u:object_r:exported_system_prop:s0 exact bool
+persist.sys.miui.camera.gallery.active                u:object_r:exported_system_prop:s0
+
 # [ Audio & Video ]
 # --- Audio HAL ---
 persist.sys.boot_audio.enabled                        u:object_r:exported_system_prop:s0
+persist.vendor.audio.power.save.enable                u:object_r:vendor_audio_powersave_prop:s0 exact bool
 persist.vendor.audio.wanos.                           u:object_r:vendor_audio_wanos_prop:s0
 ro.audio.usb.period_us                                u:object_r:exported_default_prop:s0 exact int
 ro.bluetooth.leaudio_offload.supported                u:object_r:bluetooth_a2dp_offload_prop:s0
@@ -80,6 +87,7 @@ persist.vendor.media.playback.                        u:object_r:system_video_fr
 vendor.media.playback.option                          u:object_r:system_video_framework_debug_log_prop:s0
 vendor.media.wfd.                                     u:object_r:system_mtk_media_wfd_prop:s0
 vendor.media.wfd.debug.                               u:object_r:system_video_framework_debug_log_prop:s0
+vendor.media.wfd.ll.                                  u:object_r:system_mtk_media_wfd_ll_prop:s0
 vendor.media.wfd.portrait                             u:object_r:system_mtk_media_wfd_prop:s0
 vendor.media.wfd.video-format                         u:object_r:system_mtk_media_wfd_prop:s0
 
@@ -162,7 +170,9 @@ ro.ril.miui.sno                                       u:object_r:miui_sno_prop:s
 
 # [ Network (Wi-Fi, BT, NFC) ]
 # --- Bluetooth Stack ---
+bluetooth.hfp.swb.supported                           u:object_r:bluetooth_config_prop:s0
 bluetooth.ums_offload.cap                             u:object_r:bluetooth_config_prop:s0
+persist.sys.bluetooth_restricte_state                 u:object_r:exported_system_prop:s0
 persist.vendor.bluetooth.                             u:object_r:system_mtk_bluetooth_prop:s0
 persist.vendor.bluetooth.notsupportsubrate            u:object_r:vendor_mtk_bt_notsupportsubrate_prop:s0
 ro.bluetooth.finder.supported                         u:object_r:system_mtk_bluetooth_finder_prop:s0
@@ -185,6 +195,7 @@ persist.vendor.battery.                               u:object_r:exported_system
 persist.vendor.battery.health                         u:object_r:exported_system_prop:s0
 persist.vendor.battery.health.optimise                u:object_r:exported_system_prop:s0
 persist.vendor.battery.high.temp.protect              u:object_r:exported_system_prop:s0
+persist.vendor.battery.save.sn                        u:object_r:exported_system_prop:s0
 persist.vendor.charge.oneTrack                        u:object_r:exported_system_prop:s0
 persist.vendor.domain.charge                          u:object_r:exported_system_prop:s0
 persist.vendor.fd.on.charge                           u:object_r:system_mtk_fd_prop:s0
@@ -200,7 +211,9 @@ debug.mediatek.kpoc.                                  u:object_r:system_mtk_kpoc
 # --- Power Management ---
 persist.dpmaif.lowpowerstate                          u:object_r:radio_prop:s0
 persist.sys.perfdebug.                                u:object_r:exported_system_prop:s0
+persist.sys.powerinsight.                             u:object_r:powerinsight_prop:s0
 persist.system.powerhal.                              u:object_r:system_mtk_powerhal_prop:s0
+sys.perfobserve.                                      u:object_r:perfobserve_prop:s0 prefix
 
 # --- Xiaomi Battery & Charging ---
 miui.reverse.charge                                   u:object_r:exported_system_prop:s0
@@ -252,6 +265,8 @@ persist.offlinelog.                                   u:object_r:log_prop:s0
 persist.pcie.gen1state                                u:object_r:radio_prop:s0
 persist.pcie.rpmstate                                 u:object_r:radio_prop:s0
 persist.private.device_name                           u:object_r:system_private_prop:s0
+persist.secondpageanim.enable                         u:object_r:system_prop:s0
+persist.secondpageanim.enabledebug                    u:object_r:system_prop:s0
 persist.secretcode.show_5ga                           u:object_r:radio_prop:s0
 persist.settings.large_screen_opt.enabled             u:object_r:exported_system_prop:s0 exact bool
 persist.suscollision.                                 u:object_r:system_mtk_collision_prop:s0
@@ -278,6 +293,10 @@ persist.sys.mfz.onetrack_enable                       u:object_r:system_perf_ini
 persist.sys.netflix.channel                           u:object_r:exported_system_prop:s0
 persist.sys.offlinelog.                               u:object_r:log_prop:s0
 persist.sys.opcust_spn                                u:object_r:exported_system_prop:s0
+persist.sys.ota.result                                u:object_r:ota_prop:s0
+persist.sys.ota.status                                u:object_r:ota_prop:s0
+persist.sys.po.                                       u:object_r:perfobserve_prop:s0 prefix
+persist.sys.release.stage                             u:object_r:release_stage_prop:s0
 persist.sys.rtc.wakeup_record                         u:object_r:joyose_app_prop:s0
 persist.sys.sf.dynamic.log                            u:object_r:sf_dynamic_log_prop:s0 exact int
 persist.sys.sport_collect                             u:object_r:joyose_app_prop:s0
@@ -287,11 +306,14 @@ persist.sys.support_fakecell                          u:object_r:joyose_app_prop
 persist.sys.theme.ai_hd_icon.status                   u:object_r:exported_system_prop:s0
 persist.sys.traced.default_bpf_trace_on               u:object_r:traced_bpf_trace_prop:s0
 persist.sys.unzip.mslgrootfs                          u:object_r:mslg_prop:s0
+persist.sys.update_engine.mem_opt_disable             u:object_r:update_engine_memopt_prop:s0
 persist.sys.xms.version                               u:object_r:xms_prop:s0
+persist.vendor.MB.                                    u:object_r:system_mtk_mobile_log_prop:s0
 persist.vendor.aee.                                   u:object_r:system_mtk_persist_aee_prop:s0
 persist.vendor.apptoken.required                      u:object_r:system_mtk_apptoken_required_prop:s0
 persist.vendor.bootanim.                              u:object_r:system_mtk_bootani_prop:s0
 persist.vendor.bootanim.time                          u:object_r:system_mtk_ipo_prop:s0
+persist.vendor.bt.a2dp.                               u:object_r:bluetooth_prop:s0
 persist.vendor.camlog.camxinfologlevels               u:object_r:exported_system_prop:s0 exact string
 persist.vendor.camlog.camxverboseloglevels            u:object_r:exported_system_prop:s0 exact string
 persist.vendor.camlog.logSize                         u:object_r:exported_system_prop:s0 exact int
@@ -368,7 +390,6 @@ persist.vendor.vcf.colorsupport                       u:object_r:exported_system
 persist.vendor.vcf.enable                             u:object_r:exported_system_prop:s0 exact int
 persist.vendor.video.ss_dbg                           u:object_r:system_mtk_dbg_video_ss_prop:s0
 persist.vendor.vzw_device_type                        u:object_r:system_mtk_persist_vendor_vzw_device_type_prop:s0
-persist.vendor.watermark_scale_factor                 u:object_r:vendor_wmark_prop:s0
 persist.vendor.wlschg.lowInductanceOffset             u:object_r:exported_system_prop:s0
 persist.vendor.wlschg.rxoffset                        u:object_r:exported_system_prop:s0
 
@@ -380,6 +401,8 @@ persist.com.miui.rsa_region                           u:object_r:exported_system
 persist.miui.auto_ui_enable                           u:object_r:system_prop:s0
 persist.miui.cit.satellite_mode                       u:object_r:system_cit_prop:s0
 persist.miui.cta.privacy_test_mode                    u:object_r:system_cta_prop:s0
+persist.miui.euicc.auth_result                        u:object_r:system_euicc_prop:s0
+persist.miui.euicc.binding_result                     u:object_r:system_euicc_prop:s0
 persist.miui.extm.bdsize                              u:object_r:system_perf_init_prop:s0
 persist.miui.extm.daily_flush_count                   u:object_r:system_perf_init_prop:s0
 persist.miui.extm.dm_opt.enable                       u:object_r:system_perf_init_prop:s0
@@ -394,6 +417,7 @@ ctl.emdlogger1                                        u:object_r:system_mtk_ctl_
 ctl.emdlogger2                                        u:object_r:system_mtk_ctl_emdlogger2_prop:s0
 ctl.emdlogger3                                        u:object_r:system_mtk_ctl_emdlogger3_prop:s0
 ctl.mdlogger                                          u:object_r:system_mtk_ctl_mdlogger_prop:s0
+ro.vendor.mdlog_customize                             u:object_r:system_mdlog_customize_prop:s0
 vendor.debug.sf.log_repaint                           u:object_r:system_mtk_sf_debug_prop:s0
 vendor.debug.sf.log_transaction                       u:object_r:system_mtk_sf_debug_prop:s0
 vendor.mdlogger                                       u:object_r:system_mtk_debug_mdlogger_prop:s0
@@ -440,6 +464,8 @@ vendor.mtklog                                         u:object_r:system_mtk_debu
 
 # --- Misc ---
 bpf.hyperos_progs_loaded                              u:object_r:bpf_progs_loaded_prop:s0
+ctl.interface_trace$                                  u:object_r:ctl_interface_trace_prop:s0
+ctl.mipatch_installer                                 u:object_r:ctl_mipatch_engine_prop:s0
 dalvik.vm.background-dex2oat-cpu-set                  u:object_r:system_mtk_dalvik_prop:s0
 dalvik.vm.background-dex2oat-threads                  u:object_r:system_mtk_dalvik_prop:s0
 dump_lightweight_trace.switch                         u:object_r:system_prop:s0 exact enum 0 1
@@ -451,6 +477,9 @@ pm.dexopt.first-use                                   u:object_r:exported_pm_pro
 pm.dexopt.install-create-dm                           u:object_r:exported_pm_prop:s0 exact string
 pm.dexopt.secondary                                   u:object_r:exported_pm_prop:s0 exact string
 ro.arm64.memtag.bootctl_supported                     u:object_r:system_mtk_memtag_prop:s0
+ro.build.patch_load_time                              u:object_r:mipatch_prop:s0
+ro.build.patch_status                                 u:object_r:mipatch_prop:s0
+ro.build.patch_version                                u:object_r:mipatch_prop:s0
 ro.channel.com.snapchat.android                       u:object_r:exported_system_prop:s0
 ro.com.google.clientidbase                            u:object_r:exported_system_prop:s0
 ro.csc.spotify.music.partnerid                        u:object_r:exported_system_prop:s0
@@ -458,6 +487,7 @@ ro.csc.spotify.music.referrerid                       u:object_r:exported_system
 ro.cust.test                                          u:object_r:exported_system_prop:s0
 ro.facebook.partnerid                                 u:object_r:exported_system_prop:s0
 ro.fota.oem                                           u:object_r:exported_default_prop:s0 exact string
+ro.mi.development                                     u:object_r:build_prop:s0 exact bool
 ro.mi.os.                                             u:object_r:exported_system_prop:s0
 ro.microsoft.bing_partner_code                        u:object_r:exported_system_prop:s0
 ro.microsoft.copilot_partner_id                       u:object_r:exported_system_prop:s0
@@ -471,6 +501,7 @@ ro.odm.shutdownanimation.name                         u:object_r:system_mtk_ipo_
 ro.odm.shutdownanimation.time                         u:object_r:system_mtk_ipo_prop:s0
 ro.pms.boost.thread.supported                         u:object_r:system_mtk_boost_thread_prop:s0
 ro.product.current_rsc_path                           u:object_r:system_mtk_rsc_sys_prop:s0
+ro.product.findspot.supported                         u:object_r:exported_system_prop:s0
 ro.product.locale.language                            u:object_r:exported_system_prop:s0
 ro.product.locale.region                              u:object_r:exported_system_prop:s0
 ro.product.mod_device                                 u:object_r:exported_default_prop:s0 exact string
@@ -485,11 +516,14 @@ rust.runtime_active                                   u:object_r:exported_system
 service.ctm.slot_flag                                 u:object_r:system_mtk_ctm_prop:s0
 service.offlinelog.bootloader                         u:object_r:log_prop:s0
 sys.bootmode.enable                                   u:object_r:exported_system_prop:s0
+sys.dfcservice.                                       u:object_r:dfcservice_prop:s0
+sys.mipatch.install_status                            u:object_r:mipatch_prop:s0
 sys.mslg.                                             u:object_r:mslg_prop:s0
 sys.mslgrootfs.isready                                u:object_r:mslg_prop:s0
 sys.mslgrootfs.version                                u:object_r:mslg_prop:s0
+sys.po.                                               u:object_r:perfobserve_prop:s0 prefix
+sys.scx_daemon.enable                                 u:object_r:scx_daemon_prop:s0
 sys.setup.mslgrootfs                                  u:object_r:mslg_prop:s0
-sys.wae.                                              u:object_r:wae_prop:s0
 vendor.MB.                                            u:object_r:system_mtk_mobile_log_prop:s0
 vendor.af.                                            u:object_r:system_mtk_audio_prop:s0
 vendor.blackbox.write.status                          u:object_r:system_mtk_debug_mtk_aee_prop:s0
@@ -505,6 +539,8 @@ vendor.gsm.disable.sim.dialog                         u:object_r:system_mtk_vsim
 vendor.gsm.sim.operator.default-name                  u:object_r:system_mtk_sim_system_prop:s0
 vendor.ipo.resume.reason                              u:object_r:system_mtk_ipo_prop:s0
 vendor.mdl                                            u:object_r:system_mtk_mdl_prop:s0
+vendor.mm.meeting.loading.state                       u:object_r:vendor_mm_mi_prop:s0
+vendor.mm.videoload.state                             u:object_r:vendor_mm_mi_prop:s0
 vendor.moms.permission.control.policy.set             u:object_r:system_mtk_permission_control_prop:s0
 vendor.msync3.                                        u:object_r:system_mtk_msync3_prop:s0
 vendor.netlog                                         u:object_r:system_mtk_debug_netlog_prop:s0
@@ -517,6 +553,7 @@ vendor.starting.mode                                  u:object_r:system_mtk_mdl_
 vendor.suppserv.                                      u:object_r:system_mtk_supp_serv_prop:s0
 vendor.ter.service                                    u:object_r:system_mtk_terservice_prop:s0
 vendor.video.framework.                               u:object_r:system_video_framework_prop:s0
+vendor.watermark_scale_factor                         u:object_r:vendor_wmark_prop:s0
 vendor.wfdwcg.enable                                  u:object_r:exported_system_prop:s0
 
 # --- Xiaomi Misc ---

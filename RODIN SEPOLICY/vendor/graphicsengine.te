@@ -193,6 +193,8 @@ typeattribute graphicsengine base_typeattr_414;
 typeattribute graphicsengine base_typeattr_415;
 typeattribute graphicsengine base_typeattr_416;
 typeattribute graphicsengine base_typeattr_417;
+typeattribute graphicsengine base_typeattr_418;
+typeattribute graphicsengine base_typeattr_419;
 
 # --- graphicsengine_exec ---
 typeattribute graphicsengine_exec base_typeattr_242;

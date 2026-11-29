@@ -193,6 +193,8 @@ typeattribute trusty_security_vm_launcher base_typeattr_414;
 typeattribute trusty_security_vm_launcher base_typeattr_415;
 typeattribute trusty_security_vm_launcher base_typeattr_416;
 typeattribute trusty_security_vm_launcher base_typeattr_417;
+typeattribute trusty_security_vm_launcher base_typeattr_418;
+typeattribute trusty_security_vm_launcher base_typeattr_419;
 
 # --- trusty_security_vm_launcher_exec ---
 typeattribute trusty_security_vm_launcher_exec base_typeattr_242;

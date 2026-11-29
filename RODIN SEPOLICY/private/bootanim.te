@@ -12,7 +12,9 @@
 # --- bootanim ---
 typeattribute bootanim coredomain;
 typeattribute bootanim domain;
+typeattribute bootanim gpu_sphal_domain;
 
+binder_call(bootanim, magt)
 binder_call(bootanim, mediaserver)
 get_prop(bootanim, debug_prop)
 get_prop(bootanim, system_mtk_bootani_prop)
@@ -22,6 +24,7 @@ hal_client_domain(bootanim, hal_graphics_composer)
 allow bootanim audio_service:service_manager find;
 allow bootanim debug_prop:property_service set;
 allow bootanim init_tmpfs:file { getattr map open read };
+allow bootanim magt_service:service_manager find;
 allow bootanim mediaserver_service:service_manager find;
 allow bootanim migt_file:dir r_dir_perms;
 allow bootanim migt_file:file r_file_perms;

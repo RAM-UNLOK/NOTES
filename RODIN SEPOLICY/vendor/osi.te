@@ -193,6 +193,8 @@ typeattribute osi base_typeattr_414;
 typeattribute osi base_typeattr_415;
 typeattribute osi base_typeattr_416;
 typeattribute osi base_typeattr_417;
+typeattribute osi base_typeattr_418;
+typeattribute osi base_typeattr_419;
 typeattribute osi domain;
 
 # --- osi_exec ---

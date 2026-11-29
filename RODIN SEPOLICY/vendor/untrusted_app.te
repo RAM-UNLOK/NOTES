@@ -122,7 +122,11 @@ get_prop(untrusted_app_all, vendor_mtk_webp_enhancement_prop)
 get_prop(untrusted_app_all, vendor_promotion_prop)
 allow untrusted_app_all apuext_device:chr_file { getattr ioctl lock open read watch watch_reads };
 allow untrusted_app_all debugfs_ion:dir search;
+allow untrusted_app_all perf_actuator_device:chr_file { ioctl open read write };
 allow untrusted_app_all proc_mtk_jpeg:file rw_file_perms;
 allow untrusted_app_all sysfs_devices_block:dir search;
+allow untrusted_app_all xr_fbt_device:chr_file { ioctl open read write };
+allowxperm untrusted_app_all perf_actuator_device:chr_file ioctl { 0x7807 0x780b 0x781b };
 allowxperm untrusted_app_all proc_mtk_jpeg:file ioctl 0x7812-0x7814;
+allowxperm untrusted_app_all xr_fbt_device:chr_file ioctl { 0x7807 0x780b 0x781b };
 

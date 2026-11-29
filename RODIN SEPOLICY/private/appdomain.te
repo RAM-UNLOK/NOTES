@@ -11,15 +11,18 @@
 
 # --- appdomain ---
 binder_call(appdomain, magt)
+binder_call(appdomain, perfetto)
 get_prop(appdomain, system_cta_prop)
 get_prop(appdomain, system_mtk_amslog_prop)
 get_prop(appdomain, system_mtk_hbt_prop)
+get_prop(appdomain, vendor_audio_powersave_prop)
 get_prop(appdomain, xms_prop)
 allow appdomain appdomain:unix_dgram_socket { getattr getopt read write };
 allow appdomain appdomain_tmpfs:file { getattr map open read write };
 allow appdomain hbt_device:chr_file rw_file_perms;
 allow appdomain pipelinecache_data_file:dir { getattr map open read search };
 allow appdomain pipelinecache_data_file:file { getattr map open read };
+allow appdomain self:memfd_file { getattr map open read write };
 allow appdomain system_mtk_pmb_file:file { execute getattr map open read };
 allow appdomain system_server:unix_dgram_socket { getattr getopt read write };
 allow appdomain theme_data_file:dir { r_dir_perms relabelfrom relabelto };

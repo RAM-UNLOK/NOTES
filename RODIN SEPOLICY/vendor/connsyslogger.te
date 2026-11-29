@@ -193,6 +193,8 @@ typeattribute connsyslogger base_typeattr_414;
 typeattribute connsyslogger base_typeattr_415;
 typeattribute connsyslogger base_typeattr_416;
 typeattribute connsyslogger base_typeattr_417;
+typeattribute connsyslogger base_typeattr_418;
+typeattribute connsyslogger base_typeattr_419;
 typeattribute connsyslogger domain;
 
 get_prop(connsyslogger, vendor_mtk_meta_connecttype_prop)

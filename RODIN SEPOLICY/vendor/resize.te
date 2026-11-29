@@ -193,6 +193,8 @@ typeattribute resize base_typeattr_414;
 typeattribute resize base_typeattr_415;
 typeattribute resize base_typeattr_416;
 typeattribute resize base_typeattr_417;
+typeattribute resize base_typeattr_418;
+typeattribute resize base_typeattr_419;
 
 # --- resize_exec ---
 typeattribute resize_exec base_typeattr_242;

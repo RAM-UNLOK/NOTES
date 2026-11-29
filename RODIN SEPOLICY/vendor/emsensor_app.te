@@ -193,6 +193,8 @@ typeattribute emsensor_app base_typeattr_414;
 typeattribute emsensor_app base_typeattr_415;
 typeattribute emsensor_app base_typeattr_416;
 typeattribute emsensor_app base_typeattr_417;
+typeattribute emsensor_app base_typeattr_418;
+typeattribute emsensor_app base_typeattr_419;
 
 # --- emsensor_app_userfaultfd ---
 typeattribute emsensor_app_userfaultfd base_typeattr_242;

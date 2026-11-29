@@ -17,9 +17,13 @@ typeattribute isolated_app domain;
 allow isolated_app migt_dev:chr_file rw_file_perms;
 allow isolated_app migt_file:dir r_dir_perms;
 allow isolated_app migt_file:file r_file_perms;
+neverallow isolated_app miee_app_data_file:dir { create_dir_perms append audit_access execmod execute link map mounton quotaon relabelfrom relabelto unlink watch_mount watch_sb watch_with_perm };
+neverallow isolated_app miee_app_data_file:file { create_file_perms audit_access entrypoint execmod execute execute_no_trans link mounton quotaon relabelfrom relabelto watch_mount watch_sb watch_with_perm };
 
 # --- isolated_app_all ---
 allow isolated_app_all migt_dev:chr_file rw_file_perms;
 allow isolated_app_all migt_file:dir r_dir_perms;
 allow isolated_app_all migt_file:file r_file_perms;
+neverallow isolated_app_all miee_app_data_file:dir { create_dir_perms append audit_access execmod execute link map mounton quotaon relabelfrom relabelto unlink watch_mount watch_sb watch_with_perm };
+neverallow isolated_app_all miee_app_data_file:file { create_file_perms audit_access entrypoint execmod execute execute_no_trans link mounton quotaon relabelfrom relabelto watch_mount watch_sb watch_with_perm };
 

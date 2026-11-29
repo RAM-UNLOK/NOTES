@@ -193,6 +193,8 @@ typeattribute mtkbootanimation base_typeattr_414;
 typeattribute mtkbootanimation base_typeattr_415;
 typeattribute mtkbootanimation base_typeattr_416;
 typeattribute mtkbootanimation base_typeattr_417;
+typeattribute mtkbootanimation base_typeattr_418;
+typeattribute mtkbootanimation base_typeattr_419;
 typeattribute mtkbootanimation domain;
 
 allow mtkbootanimation dri_device:chr_file rw_file_perms;

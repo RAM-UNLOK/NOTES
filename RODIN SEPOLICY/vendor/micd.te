@@ -193,6 +193,8 @@ typeattribute micd base_typeattr_414;
 typeattribute micd base_typeattr_415;
 typeattribute micd base_typeattr_416;
 typeattribute micd base_typeattr_417;
+typeattribute micd base_typeattr_418;
+typeattribute micd base_typeattr_419;
 
 # --- micd_exec ---
 typeattribute micd_exec base_typeattr_242;

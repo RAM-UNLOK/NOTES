@@ -193,6 +193,8 @@ typeattribute mediahelper base_typeattr_414;
 typeattribute mediahelper base_typeattr_415;
 typeattribute mediahelper base_typeattr_416;
 typeattribute mediahelper base_typeattr_417;
+typeattribute mediahelper base_typeattr_418;
+typeattribute mediahelper base_typeattr_419;
 typeattribute mediahelper domain;
 
 get_prop(mediahelper, vendor_mtk_prefer64_prop)

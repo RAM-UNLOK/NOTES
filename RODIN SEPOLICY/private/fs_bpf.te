@@ -13,16 +13,35 @@
 typeattribute fs_bpf bpffs_type;
 typeattribute fs_bpf fs_type;
 
+# --- fs_bpf_conninfo ---
+type fs_bpf_conninfo, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, bpffs_type, fs_type;
+
+# --- fs_bpf_cputimeinstate ---
+typeattribute fs_bpf_cputimeinstate bpffs_type;
+typeattribute fs_bpf_cputimeinstate fs_type;
+
+# --- fs_bpf_dmabuf ---
+typeattribute fs_bpf_dmabuf bpffs_type;
+typeattribute fs_bpf_dmabuf fs_type;
+
+# --- fs_bpf_kernelwakelockduration ---
+typeattribute fs_bpf_kernelwakelockduration bpffs_type;
+typeattribute fs_bpf_kernelwakelockduration fs_type;
+
 # --- fs_bpf_loader ---
 typeattribute fs_bpf_loader bpffs_type;
 typeattribute fs_bpf_loader fs_type;
+
+# --- fs_bpf_lock_contention ---
+typeattribute fs_bpf_lock_contention bpffs_type;
+typeattribute fs_bpf_lock_contention fs_type;
 
 # --- fs_bpf_memevents ---
 typeattribute fs_bpf_memevents bpffs_type;
 typeattribute fs_bpf_memevents fs_type;
 
 # --- fs_bpf_miui ---
-type fs_bpf_miui, bpffs_type, fs_type;
+type fs_bpf_miui, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, bpffs_type, fs_type;
 
 allow fs_bpf_miui fs_bpf:filesystem associate;
 

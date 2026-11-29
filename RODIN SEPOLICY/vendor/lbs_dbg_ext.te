@@ -192,6 +192,8 @@ typeattribute lbs_dbg_ext base_typeattr_414;
 typeattribute lbs_dbg_ext base_typeattr_415;
 typeattribute lbs_dbg_ext base_typeattr_416;
 typeattribute lbs_dbg_ext base_typeattr_417;
+typeattribute lbs_dbg_ext base_typeattr_418;
+typeattribute lbs_dbg_ext base_typeattr_419;
 
 # --- lbs_dbg_ext_exec ---
 typeattribute lbs_dbg_ext_exec base_typeattr_242;

@@ -12,6 +12,7 @@
 typeattribute mediaprovider_app appdomain;
 typeattribute mediaprovider_app coredomain;
 typeattribute mediaprovider_app domain;
+typeattribute mediaprovider_app gpu_sphal_domain;
 
 allow mediaprovider_app bluetooth_data_file:file { getattr read };
 allow mediaprovider_app connsyslogger:fd use;
@@ -24,4 +25,6 @@ allow mediaprovider_app mobile_log_d:fd use;
 allow mediaprovider_app mslgd:fd use;
 allow mediaprovider_app netdiag:fd use;
 allow mediaprovider_app tmpfs:{ dir file } { getattr map open read };
+neverallow mediaprovider_app miee_app_data_file:dir { create_dir_perms append audit_access execmod execute link map mounton quotaon relabelfrom relabelto unlink watch_mount watch_sb watch_with_perm };
+neverallow mediaprovider_app miee_app_data_file:file { create_file_perms audit_access entrypoint execmod execute execute_no_trans link mounton quotaon relabelfrom relabelto watch_mount watch_sb watch_with_perm };
 

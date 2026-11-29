@@ -285,9 +285,15 @@ typeattribute ctl_interface_start_prop system_public_property_type;
 typeattribute ctl_interface_stop_prop property_type;
 typeattribute ctl_interface_stop_prop system_property_type;
 
+# --- ctl_interface_trace_prop ---
+typeattribute ctl_interface_trace_prop base_typeattr_242;
+
 # --- ctl_mdnsd_prop ---
 typeattribute ctl_mdnsd_prop property_type;
 typeattribute ctl_mdnsd_prop system_property_type;
+
+# --- ctl_mipatch_engine_prop ---
+typeattribute ctl_mipatch_engine_prop base_typeattr_242;
 
 # --- ctl_restart_prop ---
 typeattribute ctl_restart_prop property_type;
@@ -429,6 +435,9 @@ typeattribute device_logging_prop system_property_type;
 
 # --- deviceid_prop ---
 typeattribute deviceid_prop base_typeattr_242;
+
+# --- dfcservice_prop ---
+typeattribute dfcservice_prop base_typeattr_242;
 
 # --- dhcp_prop ---
 typeattribute dhcp_prop property_type;
@@ -698,6 +707,9 @@ typeattribute mediadrm_config_prop property_type;
 typeattribute mediadrm_config_prop system_property_type;
 typeattribute mediadrm_config_prop system_public_property_type;
 
+# --- mipatch_prop ---
+typeattribute mipatch_prop base_typeattr_242;
+
 # --- miui_deviceid_prop ---
 typeattribute miui_deviceid_prop base_typeattr_242;
 
@@ -784,6 +796,9 @@ typeattribute packagemanager_config_prop system_public_property_type;
 typeattribute pan_result_prop property_type;
 typeattribute pan_result_prop system_property_type;
 
+# --- perfobserve_prop ---
+typeattribute perfobserve_prop base_typeattr_242;
+
 # --- permissive_mte_prop ---
 typeattribute permissive_mte_prop property_type;
 typeattribute permissive_mte_prop system_property_type;
@@ -819,6 +834,9 @@ typeattribute power_debug_prop system_property_type;
 typeattribute powerctl_prop property_type;
 typeattribute powerctl_prop system_property_type;
 typeattribute powerctl_prop system_public_property_type;
+
+# --- powerinsight_prop ---
+typeattribute powerinsight_prop base_typeattr_242;
 
 # --- property_contexts_file ---
 typeattribute property_contexts_file file_type;
@@ -885,6 +903,9 @@ typeattribute recovery_usb_config_prop property_type;
 typeattribute recovery_usb_config_prop system_property_type;
 typeattribute recovery_usb_config_prop system_public_property_type;
 
+# --- release_stage_prop ---
+typeattribute release_stage_prop base_typeattr_242;
+
 # --- restorecon_prop ---
 typeattribute restorecon_prop property_type;
 typeattribute restorecon_prop system_property_type;
@@ -896,6 +917,9 @@ typeattribute retaildemo_prop system_property_type;
 # --- safemode_prop ---
 typeattribute safemode_prop property_type;
 typeattribute safemode_prop system_property_type;
+
+# --- scx_daemon_prop ---
+typeattribute scx_daemon_prop base_typeattr_242;
 
 # --- sendbug_config_prop ---
 typeattribute sendbug_config_prop property_type;
@@ -994,6 +1018,9 @@ typeattribute system_cit_prop base_typeattr_242;
 # --- system_cta_prop ---
 typeattribute system_cta_prop base_typeattr_242;
 
+# --- system_euicc_prop ---
+typeattribute system_euicc_prop base_typeattr_242;
+
 # --- system_jvmti_agent_prop ---
 typeattribute system_jvmti_agent_prop property_type;
 typeattribute system_jvmti_agent_prop system_property_type;
@@ -1001,6 +1028,9 @@ typeattribute system_jvmti_agent_prop system_property_type;
 # --- system_lmk_prop ---
 typeattribute system_lmk_prop property_type;
 typeattribute system_lmk_prop system_property_type;
+
+# --- system_mdlog_customize_prop ---
+typeattribute system_mdlog_customize_prop base_typeattr_242;
 
 # --- system_mtk_a2dp_over_mhdt_prop ---
 typeattribute system_mtk_a2dp_over_mhdt_prop base_typeattr_242;
@@ -1235,6 +1265,9 @@ typeattribute system_mtk_mdl_pulllog_prop base_typeattr_242;
 # --- system_mtk_mdl_start_prop ---
 typeattribute system_mtk_mdl_start_prop base_typeattr_242;
 
+# --- system_mtk_media_wfd_ll_prop ---
+typeattribute system_mtk_media_wfd_ll_prop base_typeattr_242;
+
 # --- system_mtk_media_wfd_prop ---
 typeattribute system_mtk_media_wfd_prop base_typeattr_242;
 
@@ -1462,6 +1495,9 @@ typeattribute tuner_config_prop property_type;
 typeattribute tuner_config_prop system_property_type;
 typeattribute tuner_config_prop system_public_property_type;
 
+# --- update_engine_memopt_prop ---
+typeattribute update_engine_memopt_prop base_typeattr_242;
+
 # --- usb_config_prop ---
 typeattribute usb_config_prop property_type;
 typeattribute usb_config_prop system_property_type;
@@ -1502,6 +1538,9 @@ typeattribute userspace_reboot_exported_prop system_property_type;
 typeattribute vehicle_hal_prop property_type;
 typeattribute vehicle_hal_prop system_property_type;
 typeattribute vehicle_hal_prop system_public_property_type;
+
+# --- vendor_audio_powersave_prop ---
+typeattribute vendor_audio_powersave_prop base_typeattr_242;
 
 # --- vendor_audio_prop ---
 vendor_public_prop(vendor_audio_prop)
@@ -1654,6 +1693,9 @@ typeattribute vendor_miui_wifi_p2p_feature_prop base_typeattr_242;
 
 # --- vendor_miwild_prop ---
 type vendor_miwild_prop, base_typeattr_242, property_type, vendor_property_type;
+
+# --- vendor_mm_mi_prop ---
+typeattribute vendor_mm_mi_prop base_typeattr_242;
 
 # --- vendor_mpbe_prop ---
 vendor_public_prop(vendor_mpbe_prop)
@@ -2911,6 +2953,10 @@ typeattribute vendor_persist_dpm_prop base_typeattr_242;
 vendor_public_prop(vendor_promotion_prop)
 typeattribute vendor_promotion_prop base_typeattr_242;
 
+# --- vendor_ril_oem_prop ---
+vendor_public_prop(vendor_ril_oem_prop)
+typeattribute vendor_ril_oem_prop base_typeattr_242;
+
 # --- vendor_ro_audio_prop ---
 vendor_public_prop(vendor_ro_audio_prop)
 typeattribute vendor_ro_audio_prop base_typeattr_242;
@@ -3045,9 +3091,6 @@ typeattribute vts_config_prop system_public_property_type;
 # --- vts_status_prop ---
 typeattribute vts_status_prop property_type;
 typeattribute vts_status_prop system_property_type;
-
-# --- wae_prop ---
-typeattribute wae_prop base_typeattr_242;
 
 # --- wifi_config_prop ---
 typeattribute wifi_config_prop property_type;

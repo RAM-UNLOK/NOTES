@@ -193,6 +193,8 @@ typeattribute userdata_setup_recovery base_typeattr_414;
 typeattribute userdata_setup_recovery base_typeattr_415;
 typeattribute userdata_setup_recovery base_typeattr_416;
 typeattribute userdata_setup_recovery base_typeattr_417;
+typeattribute userdata_setup_recovery base_typeattr_418;
+typeattribute userdata_setup_recovery base_typeattr_419;
 
 # --- userdata_setup_recovery_exec ---
 typeattribute userdata_setup_recovery_exec base_typeattr_242;

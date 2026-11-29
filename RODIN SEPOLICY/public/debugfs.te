@@ -13,63 +13,549 @@
 typeattribute debugfs debugfs_type;
 typeattribute debugfs fs_type;
 
+# --- debugfs_blockio ---
+typeattribute debugfs_blockio base_typeattr_1181;
+typeattribute debugfs_blockio base_typeattr_1186;
+typeattribute debugfs_blockio base_typeattr_1191;
+typeattribute debugfs_blockio base_typeattr_1199;
+typeattribute debugfs_blockio base_typeattr_1208;
+typeattribute debugfs_blockio base_typeattr_1214;
+typeattribute debugfs_blockio base_typeattr_1219;
+typeattribute debugfs_blockio base_typeattr_1225;
+typeattribute debugfs_blockio base_typeattr_1231;
+typeattribute debugfs_blockio base_typeattr_1237;
+typeattribute debugfs_blockio base_typeattr_1242;
+typeattribute debugfs_blockio base_typeattr_1250;
+typeattribute debugfs_blockio base_typeattr_1255;
+typeattribute debugfs_blockio base_typeattr_1262;
+typeattribute debugfs_blockio base_typeattr_1269;
+
 # --- debugfs_bootreceiver_tracing ---
 typeattribute debugfs_bootreceiver_tracing debugfs_type;
 typeattribute debugfs_bootreceiver_tracing fs_type;
+typeattribute debugfs_bootreceiver_tracing tracefs_type;
+
+# --- debugfs_cam_dbg ---
+typeattribute debugfs_cam_dbg base_typeattr_1181;
+typeattribute debugfs_cam_dbg base_typeattr_1186;
+typeattribute debugfs_cam_dbg base_typeattr_1191;
+typeattribute debugfs_cam_dbg base_typeattr_1199;
+typeattribute debugfs_cam_dbg base_typeattr_1208;
+typeattribute debugfs_cam_dbg base_typeattr_1214;
+typeattribute debugfs_cam_dbg base_typeattr_1219;
+typeattribute debugfs_cam_dbg base_typeattr_1225;
+typeattribute debugfs_cam_dbg base_typeattr_1231;
+typeattribute debugfs_cam_dbg base_typeattr_1237;
+typeattribute debugfs_cam_dbg base_typeattr_1242;
+typeattribute debugfs_cam_dbg base_typeattr_1250;
+typeattribute debugfs_cam_dbg base_typeattr_1255;
+typeattribute debugfs_cam_dbg base_typeattr_1262;
+typeattribute debugfs_cam_dbg base_typeattr_1269;
+
+# --- debugfs_cam_exception ---
+typeattribute debugfs_cam_exception base_typeattr_1181;
+typeattribute debugfs_cam_exception base_typeattr_1186;
+typeattribute debugfs_cam_exception base_typeattr_1191;
+typeattribute debugfs_cam_exception base_typeattr_1199;
+typeattribute debugfs_cam_exception base_typeattr_1208;
+typeattribute debugfs_cam_exception base_typeattr_1214;
+typeattribute debugfs_cam_exception base_typeattr_1219;
+typeattribute debugfs_cam_exception base_typeattr_1225;
+typeattribute debugfs_cam_exception base_typeattr_1231;
+typeattribute debugfs_cam_exception base_typeattr_1237;
+typeattribute debugfs_cam_exception base_typeattr_1242;
+typeattribute debugfs_cam_exception base_typeattr_1250;
+typeattribute debugfs_cam_exception base_typeattr_1255;
+typeattribute debugfs_cam_exception base_typeattr_1262;
+typeattribute debugfs_cam_exception base_typeattr_1269;
+
+# --- debugfs_cmdq ---
+typeattribute debugfs_cmdq base_typeattr_1181;
+typeattribute debugfs_cmdq base_typeattr_1186;
+typeattribute debugfs_cmdq base_typeattr_1191;
+typeattribute debugfs_cmdq base_typeattr_1199;
+typeattribute debugfs_cmdq base_typeattr_1208;
+typeattribute debugfs_cmdq base_typeattr_1214;
+typeattribute debugfs_cmdq base_typeattr_1219;
+typeattribute debugfs_cmdq base_typeattr_1225;
+typeattribute debugfs_cmdq base_typeattr_1231;
+typeattribute debugfs_cmdq base_typeattr_1237;
+typeattribute debugfs_cmdq base_typeattr_1242;
+typeattribute debugfs_cmdq base_typeattr_1250;
+typeattribute debugfs_cmdq base_typeattr_1255;
+typeattribute debugfs_cmdq base_typeattr_1262;
+typeattribute debugfs_cmdq base_typeattr_1269;
+
+# --- debugfs_cpuhvfs ---
+typeattribute debugfs_cpuhvfs base_typeattr_1181;
+typeattribute debugfs_cpuhvfs base_typeattr_1186;
+typeattribute debugfs_cpuhvfs base_typeattr_1191;
+typeattribute debugfs_cpuhvfs base_typeattr_1199;
+typeattribute debugfs_cpuhvfs base_typeattr_1208;
+typeattribute debugfs_cpuhvfs base_typeattr_1214;
+typeattribute debugfs_cpuhvfs base_typeattr_1219;
+typeattribute debugfs_cpuhvfs base_typeattr_1225;
+typeattribute debugfs_cpuhvfs base_typeattr_1231;
+typeattribute debugfs_cpuhvfs base_typeattr_1237;
+typeattribute debugfs_cpuhvfs base_typeattr_1242;
+typeattribute debugfs_cpuhvfs base_typeattr_1250;
+typeattribute debugfs_cpuhvfs base_typeattr_1255;
+typeattribute debugfs_cpuhvfs base_typeattr_1262;
+typeattribute debugfs_cpuhvfs base_typeattr_1269;
 
 # --- debugfs_dmabuf ---
-type debugfs_dmabuf, debugfs_type, fs_type;
+type debugfs_dmabuf, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, debugfs_type, fs_type;
+
+# --- debugfs_dmlog_debug ---
+typeattribute debugfs_dmlog_debug base_typeattr_1181;
+typeattribute debugfs_dmlog_debug base_typeattr_1186;
+typeattribute debugfs_dmlog_debug base_typeattr_1191;
+typeattribute debugfs_dmlog_debug base_typeattr_1199;
+typeattribute debugfs_dmlog_debug base_typeattr_1208;
+typeattribute debugfs_dmlog_debug base_typeattr_1214;
+typeattribute debugfs_dmlog_debug base_typeattr_1219;
+typeattribute debugfs_dmlog_debug base_typeattr_1225;
+typeattribute debugfs_dmlog_debug base_typeattr_1231;
+typeattribute debugfs_dmlog_debug base_typeattr_1237;
+typeattribute debugfs_dmlog_debug base_typeattr_1242;
+typeattribute debugfs_dmlog_debug base_typeattr_1250;
+typeattribute debugfs_dmlog_debug base_typeattr_1255;
+typeattribute debugfs_dmlog_debug base_typeattr_1262;
+typeattribute debugfs_dmlog_debug base_typeattr_1269;
+
+# --- debugfs_dynamic_debug ---
+typeattribute debugfs_dynamic_debug base_typeattr_1181;
+typeattribute debugfs_dynamic_debug base_typeattr_1186;
+typeattribute debugfs_dynamic_debug base_typeattr_1191;
+typeattribute debugfs_dynamic_debug base_typeattr_1199;
+typeattribute debugfs_dynamic_debug base_typeattr_1208;
+typeattribute debugfs_dynamic_debug base_typeattr_1214;
+typeattribute debugfs_dynamic_debug base_typeattr_1219;
+typeattribute debugfs_dynamic_debug base_typeattr_1225;
+typeattribute debugfs_dynamic_debug base_typeattr_1231;
+typeattribute debugfs_dynamic_debug base_typeattr_1237;
+typeattribute debugfs_dynamic_debug base_typeattr_1242;
+typeattribute debugfs_dynamic_debug base_typeattr_1250;
+typeattribute debugfs_dynamic_debug base_typeattr_1255;
+typeattribute debugfs_dynamic_debug base_typeattr_1262;
+typeattribute debugfs_dynamic_debug base_typeattr_1269;
+
+# --- debugfs_emi_mbw_buf ---
+typeattribute debugfs_emi_mbw_buf base_typeattr_1181;
+typeattribute debugfs_emi_mbw_buf base_typeattr_1186;
+typeattribute debugfs_emi_mbw_buf base_typeattr_1191;
+typeattribute debugfs_emi_mbw_buf base_typeattr_1199;
+typeattribute debugfs_emi_mbw_buf base_typeattr_1208;
+typeattribute debugfs_emi_mbw_buf base_typeattr_1214;
+typeattribute debugfs_emi_mbw_buf base_typeattr_1219;
+typeattribute debugfs_emi_mbw_buf base_typeattr_1225;
+typeattribute debugfs_emi_mbw_buf base_typeattr_1231;
+typeattribute debugfs_emi_mbw_buf base_typeattr_1237;
+typeattribute debugfs_emi_mbw_buf base_typeattr_1242;
+typeattribute debugfs_emi_mbw_buf base_typeattr_1250;
+typeattribute debugfs_emi_mbw_buf base_typeattr_1255;
+typeattribute debugfs_emi_mbw_buf base_typeattr_1262;
+typeattribute debugfs_emi_mbw_buf base_typeattr_1269;
 
 # --- debugfs_extfrag ---
-type debugfs_extfrag, debugfs_type, fs_type;
+type debugfs_extfrag, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, debugfs_type, fs_type;
 
 # --- debugfs_f2fs ---
-type debugfs_f2fs, debugfs_type, fs_type;
+type debugfs_f2fs, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, debugfs_type, fs_type;
+
+# --- debugfs_fb ---
+typeattribute debugfs_fb base_typeattr_1181;
+typeattribute debugfs_fb base_typeattr_1186;
+typeattribute debugfs_fb base_typeattr_1191;
+typeattribute debugfs_fb base_typeattr_1199;
+typeattribute debugfs_fb base_typeattr_1208;
+typeattribute debugfs_fb base_typeattr_1214;
+typeattribute debugfs_fb base_typeattr_1219;
+typeattribute debugfs_fb base_typeattr_1225;
+typeattribute debugfs_fb base_typeattr_1231;
+typeattribute debugfs_fb base_typeattr_1237;
+typeattribute debugfs_fb base_typeattr_1242;
+typeattribute debugfs_fb base_typeattr_1250;
+typeattribute debugfs_fb base_typeattr_1255;
+typeattribute debugfs_fb base_typeattr_1262;
+typeattribute debugfs_fb base_typeattr_1269;
+
+# --- debugfs_fpsgo ---
+typeattribute debugfs_fpsgo base_typeattr_1181;
+typeattribute debugfs_fpsgo base_typeattr_1186;
+typeattribute debugfs_fpsgo base_typeattr_1191;
+typeattribute debugfs_fpsgo base_typeattr_1199;
+typeattribute debugfs_fpsgo base_typeattr_1208;
+typeattribute debugfs_fpsgo base_typeattr_1214;
+typeattribute debugfs_fpsgo base_typeattr_1219;
+typeattribute debugfs_fpsgo base_typeattr_1225;
+typeattribute debugfs_fpsgo base_typeattr_1231;
+typeattribute debugfs_fpsgo base_typeattr_1237;
+typeattribute debugfs_fpsgo base_typeattr_1242;
+typeattribute debugfs_fpsgo base_typeattr_1250;
+typeattribute debugfs_fpsgo base_typeattr_1255;
+typeattribute debugfs_fpsgo base_typeattr_1262;
+typeattribute debugfs_fpsgo base_typeattr_1269;
+
+# --- debugfs_fuseio ---
+typeattribute debugfs_fuseio base_typeattr_1181;
+typeattribute debugfs_fuseio base_typeattr_1186;
+typeattribute debugfs_fuseio base_typeattr_1191;
+typeattribute debugfs_fuseio base_typeattr_1199;
+typeattribute debugfs_fuseio base_typeattr_1208;
+typeattribute debugfs_fuseio base_typeattr_1214;
+typeattribute debugfs_fuseio base_typeattr_1219;
+typeattribute debugfs_fuseio base_typeattr_1225;
+typeattribute debugfs_fuseio base_typeattr_1231;
+typeattribute debugfs_fuseio base_typeattr_1237;
+typeattribute debugfs_fuseio base_typeattr_1242;
+typeattribute debugfs_fuseio base_typeattr_1250;
+typeattribute debugfs_fuseio base_typeattr_1255;
+typeattribute debugfs_fuseio base_typeattr_1262;
+typeattribute debugfs_fuseio base_typeattr_1269;
+
+# --- debugfs_gpufreqv2_history ---
+typeattribute debugfs_gpufreqv2_history base_typeattr_1181;
+typeattribute debugfs_gpufreqv2_history base_typeattr_1186;
+typeattribute debugfs_gpufreqv2_history base_typeattr_1191;
+typeattribute debugfs_gpufreqv2_history base_typeattr_1199;
+typeattribute debugfs_gpufreqv2_history base_typeattr_1208;
+typeattribute debugfs_gpufreqv2_history base_typeattr_1214;
+typeattribute debugfs_gpufreqv2_history base_typeattr_1219;
+typeattribute debugfs_gpufreqv2_history base_typeattr_1225;
+typeattribute debugfs_gpufreqv2_history base_typeattr_1231;
+typeattribute debugfs_gpufreqv2_history base_typeattr_1237;
+typeattribute debugfs_gpufreqv2_history base_typeattr_1242;
+typeattribute debugfs_gpufreqv2_history base_typeattr_1250;
+typeattribute debugfs_gpufreqv2_history base_typeattr_1255;
+typeattribute debugfs_gpufreqv2_history base_typeattr_1262;
+typeattribute debugfs_gpufreqv2_history base_typeattr_1269;
+
+# --- debugfs_ion ---
+typeattribute debugfs_ion base_typeattr_1181;
+typeattribute debugfs_ion base_typeattr_1186;
+typeattribute debugfs_ion base_typeattr_1191;
+typeattribute debugfs_ion base_typeattr_1199;
+typeattribute debugfs_ion base_typeattr_1208;
+typeattribute debugfs_ion base_typeattr_1214;
+typeattribute debugfs_ion base_typeattr_1219;
+typeattribute debugfs_ion base_typeattr_1225;
+typeattribute debugfs_ion base_typeattr_1231;
+typeattribute debugfs_ion base_typeattr_1237;
+typeattribute debugfs_ion base_typeattr_1242;
+typeattribute debugfs_ion base_typeattr_1250;
+typeattribute debugfs_ion base_typeattr_1255;
+typeattribute debugfs_ion base_typeattr_1262;
+typeattribute debugfs_ion base_typeattr_1269;
+
+# --- debugfs_ion_mm_heap ---
+typeattribute debugfs_ion_mm_heap base_typeattr_1181;
+typeattribute debugfs_ion_mm_heap base_typeattr_1186;
+typeattribute debugfs_ion_mm_heap base_typeattr_1191;
+typeattribute debugfs_ion_mm_heap base_typeattr_1199;
+typeattribute debugfs_ion_mm_heap base_typeattr_1208;
+typeattribute debugfs_ion_mm_heap base_typeattr_1214;
+typeattribute debugfs_ion_mm_heap base_typeattr_1219;
+typeattribute debugfs_ion_mm_heap base_typeattr_1225;
+typeattribute debugfs_ion_mm_heap base_typeattr_1231;
+typeattribute debugfs_ion_mm_heap base_typeattr_1237;
+typeattribute debugfs_ion_mm_heap base_typeattr_1242;
+typeattribute debugfs_ion_mm_heap base_typeattr_1250;
+typeattribute debugfs_ion_mm_heap base_typeattr_1255;
+typeattribute debugfs_ion_mm_heap base_typeattr_1262;
+typeattribute debugfs_ion_mm_heap base_typeattr_1269;
 
 # --- debugfs_kcov ---
 typeattribute debugfs_kcov debugfs_type;
 typeattribute debugfs_kcov fs_type;
 
+# --- debugfs_kmemleak ---
+typeattribute debugfs_kmemleak base_typeattr_1181;
+typeattribute debugfs_kmemleak base_typeattr_1186;
+typeattribute debugfs_kmemleak base_typeattr_1191;
+typeattribute debugfs_kmemleak base_typeattr_1199;
+typeattribute debugfs_kmemleak base_typeattr_1208;
+typeattribute debugfs_kmemleak base_typeattr_1214;
+typeattribute debugfs_kmemleak base_typeattr_1219;
+typeattribute debugfs_kmemleak base_typeattr_1225;
+typeattribute debugfs_kmemleak base_typeattr_1231;
+typeattribute debugfs_kmemleak base_typeattr_1237;
+typeattribute debugfs_kmemleak base_typeattr_1242;
+typeattribute debugfs_kmemleak base_typeattr_1250;
+typeattribute debugfs_kmemleak base_typeattr_1255;
+typeattribute debugfs_kmemleak base_typeattr_1262;
+typeattribute debugfs_kmemleak base_typeattr_1269;
+
 # --- debugfs_kperfevents ---
-type debugfs_kperfevents, debugfs_type, fs_type;
+type debugfs_kperfevents, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, debugfs_type, fs_type;
 
 # --- debugfs_kprobes ---
 typeattribute debugfs_kprobes debugfs_type;
 typeattribute debugfs_kprobes fs_type;
 
+# --- debugfs_mali_active_groups ---
+typeattribute debugfs_mali_active_groups base_typeattr_1181;
+typeattribute debugfs_mali_active_groups base_typeattr_1186;
+typeattribute debugfs_mali_active_groups base_typeattr_1191;
+typeattribute debugfs_mali_active_groups base_typeattr_1199;
+typeattribute debugfs_mali_active_groups base_typeattr_1208;
+typeattribute debugfs_mali_active_groups base_typeattr_1214;
+typeattribute debugfs_mali_active_groups base_typeattr_1219;
+typeattribute debugfs_mali_active_groups base_typeattr_1225;
+typeattribute debugfs_mali_active_groups base_typeattr_1231;
+typeattribute debugfs_mali_active_groups base_typeattr_1237;
+typeattribute debugfs_mali_active_groups base_typeattr_1242;
+typeattribute debugfs_mali_active_groups base_typeattr_1250;
+typeattribute debugfs_mali_active_groups base_typeattr_1255;
+typeattribute debugfs_mali_active_groups base_typeattr_1262;
+typeattribute debugfs_mali_active_groups base_typeattr_1269;
+
+# --- debugfs_mali_ctx_cpu_queues ---
+typeattribute debugfs_mali_ctx_cpu_queues base_typeattr_1181;
+typeattribute debugfs_mali_ctx_cpu_queues base_typeattr_1186;
+typeattribute debugfs_mali_ctx_cpu_queues base_typeattr_1191;
+typeattribute debugfs_mali_ctx_cpu_queues base_typeattr_1199;
+typeattribute debugfs_mali_ctx_cpu_queues base_typeattr_1208;
+typeattribute debugfs_mali_ctx_cpu_queues base_typeattr_1214;
+typeattribute debugfs_mali_ctx_cpu_queues base_typeattr_1219;
+typeattribute debugfs_mali_ctx_cpu_queues base_typeattr_1225;
+typeattribute debugfs_mali_ctx_cpu_queues base_typeattr_1231;
+typeattribute debugfs_mali_ctx_cpu_queues base_typeattr_1237;
+typeattribute debugfs_mali_ctx_cpu_queues base_typeattr_1242;
+typeattribute debugfs_mali_ctx_cpu_queues base_typeattr_1250;
+typeattribute debugfs_mali_ctx_cpu_queues base_typeattr_1255;
+typeattribute debugfs_mali_ctx_cpu_queues base_typeattr_1262;
+typeattribute debugfs_mali_ctx_cpu_queues base_typeattr_1269;
+
+# --- debugfs_mali_ctx_kcpu_queues ---
+typeattribute debugfs_mali_ctx_kcpu_queues base_typeattr_1181;
+typeattribute debugfs_mali_ctx_kcpu_queues base_typeattr_1186;
+typeattribute debugfs_mali_ctx_kcpu_queues base_typeattr_1191;
+typeattribute debugfs_mali_ctx_kcpu_queues base_typeattr_1199;
+typeattribute debugfs_mali_ctx_kcpu_queues base_typeattr_1208;
+typeattribute debugfs_mali_ctx_kcpu_queues base_typeattr_1214;
+typeattribute debugfs_mali_ctx_kcpu_queues base_typeattr_1219;
+typeattribute debugfs_mali_ctx_kcpu_queues base_typeattr_1225;
+typeattribute debugfs_mali_ctx_kcpu_queues base_typeattr_1231;
+typeattribute debugfs_mali_ctx_kcpu_queues base_typeattr_1237;
+typeattribute debugfs_mali_ctx_kcpu_queues base_typeattr_1242;
+typeattribute debugfs_mali_ctx_kcpu_queues base_typeattr_1250;
+typeattribute debugfs_mali_ctx_kcpu_queues base_typeattr_1255;
+typeattribute debugfs_mali_ctx_kcpu_queues base_typeattr_1262;
+typeattribute debugfs_mali_ctx_kcpu_queues base_typeattr_1269;
+
+# --- debugfs_mali_fw_traces ---
+typeattribute debugfs_mali_fw_traces base_typeattr_1181;
+typeattribute debugfs_mali_fw_traces base_typeattr_1186;
+typeattribute debugfs_mali_fw_traces base_typeattr_1191;
+typeattribute debugfs_mali_fw_traces base_typeattr_1199;
+typeattribute debugfs_mali_fw_traces base_typeattr_1208;
+typeattribute debugfs_mali_fw_traces base_typeattr_1214;
+typeattribute debugfs_mali_fw_traces base_typeattr_1219;
+typeattribute debugfs_mali_fw_traces base_typeattr_1225;
+typeattribute debugfs_mali_fw_traces base_typeattr_1231;
+typeattribute debugfs_mali_fw_traces base_typeattr_1237;
+typeattribute debugfs_mali_fw_traces base_typeattr_1242;
+typeattribute debugfs_mali_fw_traces base_typeattr_1250;
+typeattribute debugfs_mali_fw_traces base_typeattr_1255;
+typeattribute debugfs_mali_fw_traces base_typeattr_1262;
+typeattribute debugfs_mali_fw_traces base_typeattr_1269;
+
+# --- debugfs_mali_mem_dump ---
+typeattribute debugfs_mali_mem_dump base_typeattr_1181;
+typeattribute debugfs_mali_mem_dump base_typeattr_1186;
+typeattribute debugfs_mali_mem_dump base_typeattr_1191;
+typeattribute debugfs_mali_mem_dump base_typeattr_1199;
+typeattribute debugfs_mali_mem_dump base_typeattr_1208;
+typeattribute debugfs_mali_mem_dump base_typeattr_1214;
+typeattribute debugfs_mali_mem_dump base_typeattr_1219;
+typeattribute debugfs_mali_mem_dump base_typeattr_1225;
+typeattribute debugfs_mali_mem_dump base_typeattr_1231;
+typeattribute debugfs_mali_mem_dump base_typeattr_1237;
+typeattribute debugfs_mali_mem_dump base_typeattr_1242;
+typeattribute debugfs_mali_mem_dump base_typeattr_1250;
+typeattribute debugfs_mali_mem_dump base_typeattr_1255;
+typeattribute debugfs_mali_mem_dump base_typeattr_1262;
+typeattribute debugfs_mali_mem_dump base_typeattr_1269;
+
 # --- debugfs_mm_events_tracing ---
 typeattribute debugfs_mm_events_tracing debugfs_type;
 typeattribute debugfs_mm_events_tracing fs_type;
+typeattribute debugfs_mm_events_tracing tracefs_type;
 
 # --- debugfs_mmc ---
 typeattribute debugfs_mmc debugfs_type;
 typeattribute debugfs_mmc fs_type;
 
+# --- debugfs_mml ---
+typeattribute debugfs_mml base_typeattr_1181;
+typeattribute debugfs_mml base_typeattr_1186;
+typeattribute debugfs_mml base_typeattr_1191;
+typeattribute debugfs_mml base_typeattr_1199;
+typeattribute debugfs_mml base_typeattr_1208;
+typeattribute debugfs_mml base_typeattr_1214;
+typeattribute debugfs_mml base_typeattr_1219;
+typeattribute debugfs_mml base_typeattr_1225;
+typeattribute debugfs_mml base_typeattr_1231;
+typeattribute debugfs_mml base_typeattr_1237;
+typeattribute debugfs_mml base_typeattr_1242;
+typeattribute debugfs_mml base_typeattr_1250;
+typeattribute debugfs_mml base_typeattr_1255;
+typeattribute debugfs_mml base_typeattr_1262;
+typeattribute debugfs_mml base_typeattr_1269;
+
+# --- debugfs_page_owner_slim_debug ---
+typeattribute debugfs_page_owner_slim_debug base_typeattr_1181;
+typeattribute debugfs_page_owner_slim_debug base_typeattr_1186;
+typeattribute debugfs_page_owner_slim_debug base_typeattr_1191;
+typeattribute debugfs_page_owner_slim_debug base_typeattr_1199;
+typeattribute debugfs_page_owner_slim_debug base_typeattr_1208;
+typeattribute debugfs_page_owner_slim_debug base_typeattr_1214;
+typeattribute debugfs_page_owner_slim_debug base_typeattr_1219;
+typeattribute debugfs_page_owner_slim_debug base_typeattr_1225;
+typeattribute debugfs_page_owner_slim_debug base_typeattr_1231;
+typeattribute debugfs_page_owner_slim_debug base_typeattr_1237;
+typeattribute debugfs_page_owner_slim_debug base_typeattr_1242;
+typeattribute debugfs_page_owner_slim_debug base_typeattr_1250;
+typeattribute debugfs_page_owner_slim_debug base_typeattr_1255;
+typeattribute debugfs_page_owner_slim_debug base_typeattr_1262;
+typeattribute debugfs_page_owner_slim_debug base_typeattr_1269;
+
+# --- debugfs_printk_index ---
+typeattribute debugfs_printk_index base_typeattr_1181;
+typeattribute debugfs_printk_index base_typeattr_1186;
+typeattribute debugfs_printk_index base_typeattr_1191;
+typeattribute debugfs_printk_index base_typeattr_1199;
+typeattribute debugfs_printk_index base_typeattr_1208;
+typeattribute debugfs_printk_index base_typeattr_1214;
+typeattribute debugfs_printk_index base_typeattr_1219;
+typeattribute debugfs_printk_index base_typeattr_1225;
+typeattribute debugfs_printk_index base_typeattr_1231;
+typeattribute debugfs_printk_index base_typeattr_1237;
+typeattribute debugfs_printk_index base_typeattr_1242;
+typeattribute debugfs_printk_index base_typeattr_1250;
+typeattribute debugfs_printk_index base_typeattr_1255;
+typeattribute debugfs_printk_index base_typeattr_1262;
+typeattribute debugfs_printk_index base_typeattr_1269;
+
+# --- debugfs_rcu ---
+typeattribute debugfs_rcu base_typeattr_1181;
+typeattribute debugfs_rcu base_typeattr_1186;
+typeattribute debugfs_rcu base_typeattr_1191;
+typeattribute debugfs_rcu base_typeattr_1199;
+typeattribute debugfs_rcu base_typeattr_1208;
+typeattribute debugfs_rcu base_typeattr_1214;
+typeattribute debugfs_rcu base_typeattr_1219;
+typeattribute debugfs_rcu base_typeattr_1225;
+typeattribute debugfs_rcu base_typeattr_1231;
+typeattribute debugfs_rcu base_typeattr_1237;
+typeattribute debugfs_rcu base_typeattr_1242;
+typeattribute debugfs_rcu base_typeattr_1250;
+typeattribute debugfs_rcu base_typeattr_1255;
+typeattribute debugfs_rcu base_typeattr_1262;
+typeattribute debugfs_rcu base_typeattr_1269;
+
+# --- debugfs_shrinker_debug ---
+typeattribute debugfs_shrinker_debug base_typeattr_1181;
+typeattribute debugfs_shrinker_debug base_typeattr_1186;
+typeattribute debugfs_shrinker_debug base_typeattr_1191;
+typeattribute debugfs_shrinker_debug base_typeattr_1199;
+typeattribute debugfs_shrinker_debug base_typeattr_1208;
+typeattribute debugfs_shrinker_debug base_typeattr_1214;
+typeattribute debugfs_shrinker_debug base_typeattr_1219;
+typeattribute debugfs_shrinker_debug base_typeattr_1225;
+typeattribute debugfs_shrinker_debug base_typeattr_1231;
+typeattribute debugfs_shrinker_debug base_typeattr_1237;
+typeattribute debugfs_shrinker_debug base_typeattr_1242;
+typeattribute debugfs_shrinker_debug base_typeattr_1250;
+typeattribute debugfs_shrinker_debug base_typeattr_1255;
+typeattribute debugfs_shrinker_debug base_typeattr_1262;
+typeattribute debugfs_shrinker_debug base_typeattr_1269;
+
+# --- debugfs_smi ---
+typeattribute debugfs_smi base_typeattr_1181;
+typeattribute debugfs_smi base_typeattr_1186;
+typeattribute debugfs_smi base_typeattr_1191;
+typeattribute debugfs_smi base_typeattr_1199;
+typeattribute debugfs_smi base_typeattr_1208;
+typeattribute debugfs_smi base_typeattr_1214;
+typeattribute debugfs_smi base_typeattr_1219;
+typeattribute debugfs_smi base_typeattr_1225;
+typeattribute debugfs_smi base_typeattr_1231;
+typeattribute debugfs_smi base_typeattr_1237;
+typeattribute debugfs_smi base_typeattr_1242;
+typeattribute debugfs_smi base_typeattr_1250;
+typeattribute debugfs_smi base_typeattr_1255;
+typeattribute debugfs_smi base_typeattr_1262;
+typeattribute debugfs_smi base_typeattr_1269;
+
+# --- debugfs_smi_mon ---
+typeattribute debugfs_smi_mon base_typeattr_1181;
+typeattribute debugfs_smi_mon base_typeattr_1186;
+typeattribute debugfs_smi_mon base_typeattr_1191;
+typeattribute debugfs_smi_mon base_typeattr_1199;
+typeattribute debugfs_smi_mon base_typeattr_1208;
+typeattribute debugfs_smi_mon base_typeattr_1214;
+typeattribute debugfs_smi_mon base_typeattr_1219;
+typeattribute debugfs_smi_mon base_typeattr_1225;
+typeattribute debugfs_smi_mon base_typeattr_1231;
+typeattribute debugfs_smi_mon base_typeattr_1237;
+typeattribute debugfs_smi_mon base_typeattr_1242;
+typeattribute debugfs_smi_mon base_typeattr_1250;
+typeattribute debugfs_smi_mon base_typeattr_1255;
+typeattribute debugfs_smi_mon base_typeattr_1262;
+typeattribute debugfs_smi_mon base_typeattr_1269;
+
 # --- debugfs_subsys ---
-type debugfs_subsys, debugfs_type, fs_type;
+type debugfs_subsys, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, debugfs_type, fs_type;
 
 # --- debugfs_trace_marker ---
 typeattribute debugfs_trace_marker debugfs_type;
 typeattribute debugfs_trace_marker fs_type;
 typeattribute debugfs_trace_marker mlstrustedobject;
+typeattribute debugfs_trace_marker tracefs_type;
+
+# --- debugfs_tracer_etb ---
+typeattribute debugfs_tracer_etb base_typeattr_1181;
+typeattribute debugfs_tracer_etb base_typeattr_1186;
+typeattribute debugfs_tracer_etb base_typeattr_1191;
+typeattribute debugfs_tracer_etb base_typeattr_1199;
+typeattribute debugfs_tracer_etb base_typeattr_1208;
+typeattribute debugfs_tracer_etb base_typeattr_1214;
+typeattribute debugfs_tracer_etb base_typeattr_1219;
+typeattribute debugfs_tracer_etb base_typeattr_1225;
+typeattribute debugfs_tracer_etb base_typeattr_1231;
+typeattribute debugfs_tracer_etb base_typeattr_1237;
+typeattribute debugfs_tracer_etb base_typeattr_1242;
+typeattribute debugfs_tracer_etb base_typeattr_1250;
+typeattribute debugfs_tracer_etb base_typeattr_1255;
+typeattribute debugfs_tracer_etb base_typeattr_1262;
+typeattribute debugfs_tracer_etb base_typeattr_1269;
 
 # --- debugfs_tracing ---
 typeattribute debugfs_tracing debugfs_type;
 typeattribute debugfs_tracing fs_type;
 typeattribute debugfs_tracing mlstrustedobject;
+typeattribute debugfs_tracing tracefs_type;
 
 # --- debugfs_tracing_debug ---
 typeattribute debugfs_tracing_debug debugfs_type;
 typeattribute debugfs_tracing_debug fs_type;
 typeattribute debugfs_tracing_debug mlstrustedobject;
+typeattribute debugfs_tracing_debug tracefs_type;
 
 # --- debugfs_tracing_instances ---
 typeattribute debugfs_tracing_instances debugfs_type;
 typeattribute debugfs_tracing_instances fs_type;
+typeattribute debugfs_tracing_instances tracefs_type;
+
+# --- debugfs_tracing_instances_km ---
+type debugfs_tracing_instances_km, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, debugfs_type, fs_type, tracefs_type;
 
 # --- debugfs_tracing_printk_formats ---
 typeattribute debugfs_tracing_printk_formats debugfs_type;
 typeattribute debugfs_tracing_printk_formats fs_type;
+typeattribute debugfs_tracing_printk_formats tracefs_type;
 
 # --- debugfs_wakeup_sources ---
 typeattribute debugfs_wakeup_sources debugfs_type;
@@ -78,4 +564,5 @@ typeattribute debugfs_wakeup_sources fs_type;
 # --- debugfs_wifi_tracing ---
 typeattribute debugfs_wifi_tracing debugfs_type;
 typeattribute debugfs_wifi_tracing fs_type;
+typeattribute debugfs_wifi_tracing tracefs_type;
 

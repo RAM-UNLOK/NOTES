@@ -193,6 +193,8 @@ typeattribute whetstone base_typeattr_414;
 typeattribute whetstone base_typeattr_415;
 typeattribute whetstone base_typeattr_416;
 typeattribute whetstone base_typeattr_417;
+typeattribute whetstone base_typeattr_418;
+typeattribute whetstone base_typeattr_419;
 
 # --- whetstone_exec ---
 typeattribute whetstone_exec base_typeattr_242;

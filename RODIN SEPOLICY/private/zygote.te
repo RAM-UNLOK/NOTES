@@ -19,15 +19,23 @@ get_prop(zygote, system_mtk_hbt_prop)
 get_prop(zygote, system_mtk_rsc_sys_prop)
 allow zygote atomic_data_file:dir search;
 allow zygote atomic_data_file:file { getattr open read };
+allow zygote cache_file:dir { add_name search write };
 allow zygote data_log_stability_file:dir search;
 allow zygote hbt_device:chr_file rw_file_perms;
+allow zygote init:unix_stream_socket { connectto getattr read write };
 allow zygote init_tmpfs:file { getattr map open read };
 allow zygote miui_coredump_file:dir { add_name search write };
 allow zygote miui_coredump_file:file { create open read write };
 allow zygote miui_hprof_file:dir { add_name getattr search setattr write };
 allow zygote miui_hprof_file:file { create getattr open read setattr write };
 allow zygote miui_native_file:dir search;
+allow zygote mqsas_data_file:dir rw_dir_perms;
+allow zygote mqsas_data_file:file create_file_perms;
 allow zygote proc_meminfo:file { open read };
+allow zygote proc_pid_max:file r_file_perms;
+allow zygote property_socket:sock_file write;
+allow zygote self:memfd_file { getattr map open read write };
+allow zygote system_prop:property_service set;
 allow zygote theme_data_file:dir { r_dir_perms relabelfrom relabelto };
 allow zygote theme_data_file:{ file lnk_file } { r_file_perms relabelfrom relabelto };
 allow zygote tmpfs:{ dir file } { getattr map open read };

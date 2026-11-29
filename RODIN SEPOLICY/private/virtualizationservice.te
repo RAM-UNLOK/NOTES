@@ -12,8 +12,9 @@
 # --- virtualizationservice ---
 typeattribute virtualizationservice coredomain;
 typeattribute virtualizationservice domain;
-typeattribute virtualizationservice halclientdomain;
 typeattribute virtualizationservice mlstrustedsubject;
+
+hal_client_domain(virtualizationservice, hal_secretkeeper)
 
 # --- virtualizationservice_exec ---
 typeattribute virtualizationservice_exec exec_type;

@@ -12,6 +12,9 @@
 # --- fs_bpf ---
 typeattribute fs_bpf fs_type;
 
+# --- fs_bpf_conninfo ---
+typeattribute fs_bpf_conninfo base_typeattr_242;
+
 # --- fs_bpf_miui ---
 typeattribute fs_bpf_miui base_typeattr_242;
 

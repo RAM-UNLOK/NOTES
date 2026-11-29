@@ -193,6 +193,8 @@ typeattribute millet base_typeattr_414;
 typeattribute millet base_typeattr_415;
 typeattribute millet base_typeattr_416;
 typeattribute millet base_typeattr_417;
+typeattribute millet base_typeattr_418;
+typeattribute millet base_typeattr_419;
 
 # --- millet_exec ---
 typeattribute millet_exec base_typeattr_242;

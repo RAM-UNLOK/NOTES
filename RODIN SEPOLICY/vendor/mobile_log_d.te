@@ -193,6 +193,8 @@ typeattribute mobile_log_d base_typeattr_414;
 typeattribute mobile_log_d base_typeattr_415;
 typeattribute mobile_log_d base_typeattr_416;
 typeattribute mobile_log_d base_typeattr_417;
+typeattribute mobile_log_d base_typeattr_418;
+typeattribute mobile_log_d base_typeattr_419;
 typeattribute mobile_log_d domain;
 
 get_prop(mobile_log_d, vendor_mtk_meta_connecttype_prop)

@@ -193,6 +193,8 @@ typeattribute aee_core_forwarder base_typeattr_414;
 typeattribute aee_core_forwarder base_typeattr_415;
 typeattribute aee_core_forwarder base_typeattr_416;
 typeattribute aee_core_forwarder base_typeattr_417;
+typeattribute aee_core_forwarder base_typeattr_418;
+typeattribute aee_core_forwarder base_typeattr_419;
 typeattribute aee_core_forwarder domain;
 
 binder_call(aee_core_forwarder, system_suspend_server)

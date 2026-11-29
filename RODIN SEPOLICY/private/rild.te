@@ -10,50 +10,527 @@
 # ============================================================
 
 # --- rild ---
-typeattribute rild base_typeattr_1062;
-typeattribute rild base_typeattr_1065;
-typeattribute rild base_typeattr_1066;
-typeattribute rild base_typeattr_1069;
-typeattribute rild base_typeattr_1070;
-typeattribute rild base_typeattr_1073;
-typeattribute rild base_typeattr_1075;
-typeattribute rild base_typeattr_1078;
-typeattribute rild base_typeattr_1079;
-typeattribute rild base_typeattr_1080;
-typeattribute rild base_typeattr_1081;
-typeattribute rild base_typeattr_1082;
-typeattribute rild base_typeattr_1083;
-typeattribute rild base_typeattr_1086;
-typeattribute rild base_typeattr_1088;
-typeattribute rild base_typeattr_1091;
-typeattribute rild base_typeattr_1092;
-typeattribute rild base_typeattr_1095;
-typeattribute rild base_typeattr_1096;
-typeattribute rild base_typeattr_1097;
-typeattribute rild base_typeattr_1100;
-typeattribute rild base_typeattr_1101;
-typeattribute rild base_typeattr_1102;
-typeattribute rild base_typeattr_1105;
-typeattribute rild base_typeattr_1106;
-typeattribute rild base_typeattr_1109;
-typeattribute rild base_typeattr_1110;
-typeattribute rild base_typeattr_1111;
-typeattribute rild base_typeattr_1112;
-typeattribute rild base_typeattr_1113;
-typeattribute rild base_typeattr_1116;
-typeattribute rild base_typeattr_1117;
-typeattribute rild base_typeattr_1120;
-typeattribute rild base_typeattr_1122;
-typeattribute rild base_typeattr_1125;
-typeattribute rild base_typeattr_1126;
-typeattribute rild base_typeattr_1127;
-typeattribute rild base_typeattr_1130;
-typeattribute rild base_typeattr_1131;
-typeattribute rild base_typeattr_1134;
+typeattribute rild base_typeattr_1177;
+typeattribute rild base_typeattr_1180;
+typeattribute rild base_typeattr_1181;
+typeattribute rild base_typeattr_1182;
+typeattribute rild base_typeattr_1185;
+typeattribute rild base_typeattr_1186;
+typeattribute rild base_typeattr_1187;
+typeattribute rild base_typeattr_1190;
+typeattribute rild base_typeattr_1191;
+typeattribute rild base_typeattr_1195;
+typeattribute rild base_typeattr_1198;
+typeattribute rild base_typeattr_1199;
+typeattribute rild base_typeattr_1200;
+typeattribute rild base_typeattr_1201;
+typeattribute rild base_typeattr_1202;
+typeattribute rild base_typeattr_1203;
+typeattribute rild base_typeattr_1204;
+typeattribute rild base_typeattr_1207;
+typeattribute rild base_typeattr_1208;
+typeattribute rild base_typeattr_1210;
+typeattribute rild base_typeattr_1213;
+typeattribute rild base_typeattr_1214;
+typeattribute rild base_typeattr_1215;
+typeattribute rild base_typeattr_1218;
+typeattribute rild base_typeattr_1219;
+typeattribute rild base_typeattr_1220;
+typeattribute rild base_typeattr_1221;
+typeattribute rild base_typeattr_1224;
+typeattribute rild base_typeattr_1225;
+typeattribute rild base_typeattr_1226;
+typeattribute rild base_typeattr_1227;
+typeattribute rild base_typeattr_1230;
+typeattribute rild base_typeattr_1231;
+typeattribute rild base_typeattr_1232;
+typeattribute rild base_typeattr_1233;
+typeattribute rild base_typeattr_1236;
+typeattribute rild base_typeattr_1237;
+typeattribute rild base_typeattr_1238;
+typeattribute rild base_typeattr_1241;
+typeattribute rild base_typeattr_1242;
+typeattribute rild base_typeattr_1243;
+typeattribute rild base_typeattr_1244;
+typeattribute rild base_typeattr_1245;
+typeattribute rild base_typeattr_1246;
+typeattribute rild base_typeattr_1249;
+typeattribute rild base_typeattr_1250;
+typeattribute rild base_typeattr_1251;
+typeattribute rild base_typeattr_1254;
+typeattribute rild base_typeattr_1255;
+typeattribute rild base_typeattr_1256;
+typeattribute rild base_typeattr_1258;
+typeattribute rild base_typeattr_1261;
+typeattribute rild base_typeattr_1262;
+typeattribute rild base_typeattr_1263;
+typeattribute rild base_typeattr_1264;
+typeattribute rild base_typeattr_1265;
+typeattribute rild base_typeattr_1268;
+typeattribute rild base_typeattr_1269;
+
+# --- rild-dongle_socket ---
+typeattribute rild-dongle_socket base_typeattr_1181;
+typeattribute rild-dongle_socket base_typeattr_1186;
+typeattribute rild-dongle_socket base_typeattr_1191;
+typeattribute rild-dongle_socket base_typeattr_1199;
+typeattribute rild-dongle_socket base_typeattr_1208;
+typeattribute rild-dongle_socket base_typeattr_1214;
+typeattribute rild-dongle_socket base_typeattr_1219;
+typeattribute rild-dongle_socket base_typeattr_1225;
+typeattribute rild-dongle_socket base_typeattr_1231;
+typeattribute rild-dongle_socket base_typeattr_1237;
+typeattribute rild-dongle_socket base_typeattr_1242;
+typeattribute rild-dongle_socket base_typeattr_1250;
+typeattribute rild-dongle_socket base_typeattr_1255;
+typeattribute rild-dongle_socket base_typeattr_1262;
+typeattribute rild-dongle_socket base_typeattr_1269;
+
+# --- rild2_md2_socket ---
+typeattribute rild2_md2_socket base_typeattr_1181;
+typeattribute rild2_md2_socket base_typeattr_1186;
+typeattribute rild2_md2_socket base_typeattr_1191;
+typeattribute rild2_md2_socket base_typeattr_1199;
+typeattribute rild2_md2_socket base_typeattr_1208;
+typeattribute rild2_md2_socket base_typeattr_1214;
+typeattribute rild2_md2_socket base_typeattr_1219;
+typeattribute rild2_md2_socket base_typeattr_1225;
+typeattribute rild2_md2_socket base_typeattr_1231;
+typeattribute rild2_md2_socket base_typeattr_1237;
+typeattribute rild2_md2_socket base_typeattr_1242;
+typeattribute rild2_md2_socket base_typeattr_1250;
+typeattribute rild2_md2_socket base_typeattr_1255;
+typeattribute rild2_md2_socket base_typeattr_1262;
+typeattribute rild2_md2_socket base_typeattr_1269;
+
+# --- rild2_socket ---
+typeattribute rild2_socket base_typeattr_1181;
+typeattribute rild2_socket base_typeattr_1186;
+typeattribute rild2_socket base_typeattr_1191;
+typeattribute rild2_socket base_typeattr_1199;
+typeattribute rild2_socket base_typeattr_1208;
+typeattribute rild2_socket base_typeattr_1214;
+typeattribute rild2_socket base_typeattr_1219;
+typeattribute rild2_socket base_typeattr_1225;
+typeattribute rild2_socket base_typeattr_1231;
+typeattribute rild2_socket base_typeattr_1237;
+typeattribute rild2_socket base_typeattr_1242;
+typeattribute rild2_socket base_typeattr_1250;
+typeattribute rild2_socket base_typeattr_1255;
+typeattribute rild2_socket base_typeattr_1262;
+typeattribute rild2_socket base_typeattr_1269;
+
+# --- rild3_socket ---
+typeattribute rild3_socket base_typeattr_1181;
+typeattribute rild3_socket base_typeattr_1186;
+typeattribute rild3_socket base_typeattr_1191;
+typeattribute rild3_socket base_typeattr_1199;
+typeattribute rild3_socket base_typeattr_1208;
+typeattribute rild3_socket base_typeattr_1214;
+typeattribute rild3_socket base_typeattr_1219;
+typeattribute rild3_socket base_typeattr_1225;
+typeattribute rild3_socket base_typeattr_1231;
+typeattribute rild3_socket base_typeattr_1237;
+typeattribute rild3_socket base_typeattr_1242;
+typeattribute rild3_socket base_typeattr_1250;
+typeattribute rild3_socket base_typeattr_1255;
+typeattribute rild3_socket base_typeattr_1262;
+typeattribute rild3_socket base_typeattr_1269;
+
+# --- rild4_socket ---
+typeattribute rild4_socket base_typeattr_1181;
+typeattribute rild4_socket base_typeattr_1186;
+typeattribute rild4_socket base_typeattr_1191;
+typeattribute rild4_socket base_typeattr_1199;
+typeattribute rild4_socket base_typeattr_1208;
+typeattribute rild4_socket base_typeattr_1214;
+typeattribute rild4_socket base_typeattr_1219;
+typeattribute rild4_socket base_typeattr_1225;
+typeattribute rild4_socket base_typeattr_1231;
+typeattribute rild4_socket base_typeattr_1237;
+typeattribute rild4_socket base_typeattr_1242;
+typeattribute rild4_socket base_typeattr_1250;
+typeattribute rild4_socket base_typeattr_1255;
+typeattribute rild4_socket base_typeattr_1262;
+typeattribute rild4_socket base_typeattr_1269;
+
+# --- rild_atci_socket ---
+typeattribute rild_atci_socket base_typeattr_1181;
+typeattribute rild_atci_socket base_typeattr_1186;
+typeattribute rild_atci_socket base_typeattr_1191;
+typeattribute rild_atci_socket base_typeattr_1199;
+typeattribute rild_atci_socket base_typeattr_1208;
+typeattribute rild_atci_socket base_typeattr_1214;
+typeattribute rild_atci_socket base_typeattr_1219;
+typeattribute rild_atci_socket base_typeattr_1225;
+typeattribute rild_atci_socket base_typeattr_1231;
+typeattribute rild_atci_socket base_typeattr_1237;
+typeattribute rild_atci_socket base_typeattr_1242;
+typeattribute rild_atci_socket base_typeattr_1250;
+typeattribute rild_atci_socket base_typeattr_1255;
+typeattribute rild_atci_socket base_typeattr_1262;
+typeattribute rild_atci_socket base_typeattr_1269;
+
+# --- rild_ctclient_socket ---
+typeattribute rild_ctclient_socket base_typeattr_1181;
+typeattribute rild_ctclient_socket base_typeattr_1186;
+typeattribute rild_ctclient_socket base_typeattr_1191;
+typeattribute rild_ctclient_socket base_typeattr_1199;
+typeattribute rild_ctclient_socket base_typeattr_1208;
+typeattribute rild_ctclient_socket base_typeattr_1214;
+typeattribute rild_ctclient_socket base_typeattr_1219;
+typeattribute rild_ctclient_socket base_typeattr_1225;
+typeattribute rild_ctclient_socket base_typeattr_1231;
+typeattribute rild_ctclient_socket base_typeattr_1237;
+typeattribute rild_ctclient_socket base_typeattr_1242;
+typeattribute rild_ctclient_socket base_typeattr_1250;
+typeattribute rild_ctclient_socket base_typeattr_1255;
+typeattribute rild_ctclient_socket base_typeattr_1262;
+typeattribute rild_ctclient_socket base_typeattr_1269;
+
+# --- rild_debug_md2_socket ---
+typeattribute rild_debug_md2_socket base_typeattr_1181;
+typeattribute rild_debug_md2_socket base_typeattr_1186;
+typeattribute rild_debug_md2_socket base_typeattr_1191;
+typeattribute rild_debug_md2_socket base_typeattr_1199;
+typeattribute rild_debug_md2_socket base_typeattr_1208;
+typeattribute rild_debug_md2_socket base_typeattr_1214;
+typeattribute rild_debug_md2_socket base_typeattr_1219;
+typeattribute rild_debug_md2_socket base_typeattr_1225;
+typeattribute rild_debug_md2_socket base_typeattr_1231;
+typeattribute rild_debug_md2_socket base_typeattr_1237;
+typeattribute rild_debug_md2_socket base_typeattr_1242;
+typeattribute rild_debug_md2_socket base_typeattr_1250;
+typeattribute rild_debug_md2_socket base_typeattr_1255;
+typeattribute rild_debug_md2_socket base_typeattr_1262;
+typeattribute rild_debug_md2_socket base_typeattr_1269;
 
 # --- rild_debug_socket ---
 typeattribute rild_debug_socket file_type;
 
+# --- rild_exec ---
+typeattribute rild_exec base_typeattr_1181;
+typeattribute rild_exec base_typeattr_1186;
+typeattribute rild_exec base_typeattr_1191;
+typeattribute rild_exec base_typeattr_1199;
+typeattribute rild_exec base_typeattr_1208;
+typeattribute rild_exec base_typeattr_1214;
+typeattribute rild_exec base_typeattr_1219;
+typeattribute rild_exec base_typeattr_1225;
+typeattribute rild_exec base_typeattr_1231;
+typeattribute rild_exec base_typeattr_1237;
+typeattribute rild_exec base_typeattr_1242;
+typeattribute rild_exec base_typeattr_1250;
+typeattribute rild_exec base_typeattr_1255;
+typeattribute rild_exec base_typeattr_1262;
+typeattribute rild_exec base_typeattr_1269;
+
+# --- rild_ims_socket ---
+typeattribute rild_ims_socket base_typeattr_1181;
+typeattribute rild_ims_socket base_typeattr_1186;
+typeattribute rild_ims_socket base_typeattr_1191;
+typeattribute rild_ims_socket base_typeattr_1199;
+typeattribute rild_ims_socket base_typeattr_1208;
+typeattribute rild_ims_socket base_typeattr_1214;
+typeattribute rild_ims_socket base_typeattr_1219;
+typeattribute rild_ims_socket base_typeattr_1225;
+typeattribute rild_ims_socket base_typeattr_1231;
+typeattribute rild_ims_socket base_typeattr_1237;
+typeattribute rild_ims_socket base_typeattr_1242;
+typeattribute rild_ims_socket base_typeattr_1250;
+typeattribute rild_ims_socket base_typeattr_1255;
+typeattribute rild_ims_socket base_typeattr_1262;
+typeattribute rild_ims_socket base_typeattr_1269;
+
+# --- rild_imsm_socket ---
+typeattribute rild_imsm_socket base_typeattr_1181;
+typeattribute rild_imsm_socket base_typeattr_1186;
+typeattribute rild_imsm_socket base_typeattr_1191;
+typeattribute rild_imsm_socket base_typeattr_1199;
+typeattribute rild_imsm_socket base_typeattr_1208;
+typeattribute rild_imsm_socket base_typeattr_1214;
+typeattribute rild_imsm_socket base_typeattr_1219;
+typeattribute rild_imsm_socket base_typeattr_1225;
+typeattribute rild_imsm_socket base_typeattr_1231;
+typeattribute rild_imsm_socket base_typeattr_1237;
+typeattribute rild_imsm_socket base_typeattr_1242;
+typeattribute rild_imsm_socket base_typeattr_1250;
+typeattribute rild_imsm_socket base_typeattr_1255;
+typeattribute rild_imsm_socket base_typeattr_1262;
+typeattribute rild_imsm_socket base_typeattr_1269;
+
+# --- rild_mal_at_md2_socket ---
+typeattribute rild_mal_at_md2_socket base_typeattr_1181;
+typeattribute rild_mal_at_md2_socket base_typeattr_1186;
+typeattribute rild_mal_at_md2_socket base_typeattr_1191;
+typeattribute rild_mal_at_md2_socket base_typeattr_1199;
+typeattribute rild_mal_at_md2_socket base_typeattr_1208;
+typeattribute rild_mal_at_md2_socket base_typeattr_1214;
+typeattribute rild_mal_at_md2_socket base_typeattr_1219;
+typeattribute rild_mal_at_md2_socket base_typeattr_1225;
+typeattribute rild_mal_at_md2_socket base_typeattr_1231;
+typeattribute rild_mal_at_md2_socket base_typeattr_1237;
+typeattribute rild_mal_at_md2_socket base_typeattr_1242;
+typeattribute rild_mal_at_md2_socket base_typeattr_1250;
+typeattribute rild_mal_at_md2_socket base_typeattr_1255;
+typeattribute rild_mal_at_md2_socket base_typeattr_1262;
+typeattribute rild_mal_at_md2_socket base_typeattr_1269;
+
+# --- rild_mal_at_socket ---
+typeattribute rild_mal_at_socket base_typeattr_1181;
+typeattribute rild_mal_at_socket base_typeattr_1186;
+typeattribute rild_mal_at_socket base_typeattr_1191;
+typeattribute rild_mal_at_socket base_typeattr_1199;
+typeattribute rild_mal_at_socket base_typeattr_1208;
+typeattribute rild_mal_at_socket base_typeattr_1214;
+typeattribute rild_mal_at_socket base_typeattr_1219;
+typeattribute rild_mal_at_socket base_typeattr_1225;
+typeattribute rild_mal_at_socket base_typeattr_1231;
+typeattribute rild_mal_at_socket base_typeattr_1237;
+typeattribute rild_mal_at_socket base_typeattr_1242;
+typeattribute rild_mal_at_socket base_typeattr_1250;
+typeattribute rild_mal_at_socket base_typeattr_1255;
+typeattribute rild_mal_at_socket base_typeattr_1262;
+typeattribute rild_mal_at_socket base_typeattr_1269;
+
+# --- rild_mal_md2_socket ---
+typeattribute rild_mal_md2_socket base_typeattr_1181;
+typeattribute rild_mal_md2_socket base_typeattr_1186;
+typeattribute rild_mal_md2_socket base_typeattr_1191;
+typeattribute rild_mal_md2_socket base_typeattr_1199;
+typeattribute rild_mal_md2_socket base_typeattr_1208;
+typeattribute rild_mal_md2_socket base_typeattr_1214;
+typeattribute rild_mal_md2_socket base_typeattr_1219;
+typeattribute rild_mal_md2_socket base_typeattr_1225;
+typeattribute rild_mal_md2_socket base_typeattr_1231;
+typeattribute rild_mal_md2_socket base_typeattr_1237;
+typeattribute rild_mal_md2_socket base_typeattr_1242;
+typeattribute rild_mal_md2_socket base_typeattr_1250;
+typeattribute rild_mal_md2_socket base_typeattr_1255;
+typeattribute rild_mal_md2_socket base_typeattr_1262;
+typeattribute rild_mal_md2_socket base_typeattr_1269;
+
+# --- rild_mal_socket ---
+typeattribute rild_mal_socket base_typeattr_1181;
+typeattribute rild_mal_socket base_typeattr_1186;
+typeattribute rild_mal_socket base_typeattr_1191;
+typeattribute rild_mal_socket base_typeattr_1199;
+typeattribute rild_mal_socket base_typeattr_1208;
+typeattribute rild_mal_socket base_typeattr_1214;
+typeattribute rild_mal_socket base_typeattr_1219;
+typeattribute rild_mal_socket base_typeattr_1225;
+typeattribute rild_mal_socket base_typeattr_1231;
+typeattribute rild_mal_socket base_typeattr_1237;
+typeattribute rild_mal_socket base_typeattr_1242;
+typeattribute rild_mal_socket base_typeattr_1250;
+typeattribute rild_mal_socket base_typeattr_1255;
+typeattribute rild_mal_socket base_typeattr_1262;
+typeattribute rild_mal_socket base_typeattr_1269;
+
+# --- rild_md2_socket ---
+typeattribute rild_md2_socket base_typeattr_1181;
+typeattribute rild_md2_socket base_typeattr_1186;
+typeattribute rild_md2_socket base_typeattr_1191;
+typeattribute rild_md2_socket base_typeattr_1199;
+typeattribute rild_md2_socket base_typeattr_1208;
+typeattribute rild_md2_socket base_typeattr_1214;
+typeattribute rild_md2_socket base_typeattr_1219;
+typeattribute rild_md2_socket base_typeattr_1225;
+typeattribute rild_md2_socket base_typeattr_1231;
+typeattribute rild_md2_socket base_typeattr_1237;
+typeattribute rild_md2_socket base_typeattr_1242;
+typeattribute rild_md2_socket base_typeattr_1250;
+typeattribute rild_md2_socket base_typeattr_1255;
+typeattribute rild_md2_socket base_typeattr_1262;
+typeattribute rild_md2_socket base_typeattr_1269;
+
+# --- rild_mtk_modem_md2_socket ---
+typeattribute rild_mtk_modem_md2_socket base_typeattr_1181;
+typeattribute rild_mtk_modem_md2_socket base_typeattr_1186;
+typeattribute rild_mtk_modem_md2_socket base_typeattr_1191;
+typeattribute rild_mtk_modem_md2_socket base_typeattr_1199;
+typeattribute rild_mtk_modem_md2_socket base_typeattr_1208;
+typeattribute rild_mtk_modem_md2_socket base_typeattr_1214;
+typeattribute rild_mtk_modem_md2_socket base_typeattr_1219;
+typeattribute rild_mtk_modem_md2_socket base_typeattr_1225;
+typeattribute rild_mtk_modem_md2_socket base_typeattr_1231;
+typeattribute rild_mtk_modem_md2_socket base_typeattr_1237;
+typeattribute rild_mtk_modem_md2_socket base_typeattr_1242;
+typeattribute rild_mtk_modem_md2_socket base_typeattr_1250;
+typeattribute rild_mtk_modem_md2_socket base_typeattr_1255;
+typeattribute rild_mtk_modem_md2_socket base_typeattr_1262;
+typeattribute rild_mtk_modem_md2_socket base_typeattr_1269;
+
+# --- rild_mtk_modem_socket ---
+typeattribute rild_mtk_modem_socket base_typeattr_1181;
+typeattribute rild_mtk_modem_socket base_typeattr_1186;
+typeattribute rild_mtk_modem_socket base_typeattr_1191;
+typeattribute rild_mtk_modem_socket base_typeattr_1199;
+typeattribute rild_mtk_modem_socket base_typeattr_1208;
+typeattribute rild_mtk_modem_socket base_typeattr_1214;
+typeattribute rild_mtk_modem_socket base_typeattr_1219;
+typeattribute rild_mtk_modem_socket base_typeattr_1225;
+typeattribute rild_mtk_modem_socket base_typeattr_1231;
+typeattribute rild_mtk_modem_socket base_typeattr_1237;
+typeattribute rild_mtk_modem_socket base_typeattr_1242;
+typeattribute rild_mtk_modem_socket base_typeattr_1250;
+typeattribute rild_mtk_modem_socket base_typeattr_1255;
+typeattribute rild_mtk_modem_socket base_typeattr_1262;
+typeattribute rild_mtk_modem_socket base_typeattr_1269;
+
+# --- rild_mtk_ut_2_md2_socket ---
+typeattribute rild_mtk_ut_2_md2_socket base_typeattr_1181;
+typeattribute rild_mtk_ut_2_md2_socket base_typeattr_1186;
+typeattribute rild_mtk_ut_2_md2_socket base_typeattr_1191;
+typeattribute rild_mtk_ut_2_md2_socket base_typeattr_1199;
+typeattribute rild_mtk_ut_2_md2_socket base_typeattr_1208;
+typeattribute rild_mtk_ut_2_md2_socket base_typeattr_1214;
+typeattribute rild_mtk_ut_2_md2_socket base_typeattr_1219;
+typeattribute rild_mtk_ut_2_md2_socket base_typeattr_1225;
+typeattribute rild_mtk_ut_2_md2_socket base_typeattr_1231;
+typeattribute rild_mtk_ut_2_md2_socket base_typeattr_1237;
+typeattribute rild_mtk_ut_2_md2_socket base_typeattr_1242;
+typeattribute rild_mtk_ut_2_md2_socket base_typeattr_1250;
+typeattribute rild_mtk_ut_2_md2_socket base_typeattr_1255;
+typeattribute rild_mtk_ut_2_md2_socket base_typeattr_1262;
+typeattribute rild_mtk_ut_2_md2_socket base_typeattr_1269;
+
+# --- rild_mtk_ut_2_socket ---
+typeattribute rild_mtk_ut_2_socket base_typeattr_1181;
+typeattribute rild_mtk_ut_2_socket base_typeattr_1186;
+typeattribute rild_mtk_ut_2_socket base_typeattr_1191;
+typeattribute rild_mtk_ut_2_socket base_typeattr_1199;
+typeattribute rild_mtk_ut_2_socket base_typeattr_1208;
+typeattribute rild_mtk_ut_2_socket base_typeattr_1214;
+typeattribute rild_mtk_ut_2_socket base_typeattr_1219;
+typeattribute rild_mtk_ut_2_socket base_typeattr_1225;
+typeattribute rild_mtk_ut_2_socket base_typeattr_1231;
+typeattribute rild_mtk_ut_2_socket base_typeattr_1237;
+typeattribute rild_mtk_ut_2_socket base_typeattr_1242;
+typeattribute rild_mtk_ut_2_socket base_typeattr_1250;
+typeattribute rild_mtk_ut_2_socket base_typeattr_1255;
+typeattribute rild_mtk_ut_2_socket base_typeattr_1262;
+typeattribute rild_mtk_ut_2_socket base_typeattr_1269;
+
+# --- rild_mtk_ut_md2_socket ---
+typeattribute rild_mtk_ut_md2_socket base_typeattr_1181;
+typeattribute rild_mtk_ut_md2_socket base_typeattr_1186;
+typeattribute rild_mtk_ut_md2_socket base_typeattr_1191;
+typeattribute rild_mtk_ut_md2_socket base_typeattr_1199;
+typeattribute rild_mtk_ut_md2_socket base_typeattr_1208;
+typeattribute rild_mtk_ut_md2_socket base_typeattr_1214;
+typeattribute rild_mtk_ut_md2_socket base_typeattr_1219;
+typeattribute rild_mtk_ut_md2_socket base_typeattr_1225;
+typeattribute rild_mtk_ut_md2_socket base_typeattr_1231;
+typeattribute rild_mtk_ut_md2_socket base_typeattr_1237;
+typeattribute rild_mtk_ut_md2_socket base_typeattr_1242;
+typeattribute rild_mtk_ut_md2_socket base_typeattr_1250;
+typeattribute rild_mtk_ut_md2_socket base_typeattr_1255;
+typeattribute rild_mtk_ut_md2_socket base_typeattr_1262;
+typeattribute rild_mtk_ut_md2_socket base_typeattr_1269;
+
+# --- rild_mtk_ut_socket ---
+typeattribute rild_mtk_ut_socket base_typeattr_1181;
+typeattribute rild_mtk_ut_socket base_typeattr_1186;
+typeattribute rild_mtk_ut_socket base_typeattr_1191;
+typeattribute rild_mtk_ut_socket base_typeattr_1199;
+typeattribute rild_mtk_ut_socket base_typeattr_1208;
+typeattribute rild_mtk_ut_socket base_typeattr_1214;
+typeattribute rild_mtk_ut_socket base_typeattr_1219;
+typeattribute rild_mtk_ut_socket base_typeattr_1225;
+typeattribute rild_mtk_ut_socket base_typeattr_1231;
+typeattribute rild_mtk_ut_socket base_typeattr_1237;
+typeattribute rild_mtk_ut_socket base_typeattr_1242;
+typeattribute rild_mtk_ut_socket base_typeattr_1250;
+typeattribute rild_mtk_ut_socket base_typeattr_1255;
+typeattribute rild_mtk_ut_socket base_typeattr_1262;
+typeattribute rild_mtk_ut_socket base_typeattr_1269;
+
+# --- rild_oem_md2_socket ---
+typeattribute rild_oem_md2_socket base_typeattr_1181;
+typeattribute rild_oem_md2_socket base_typeattr_1186;
+typeattribute rild_oem_md2_socket base_typeattr_1191;
+typeattribute rild_oem_md2_socket base_typeattr_1199;
+typeattribute rild_oem_md2_socket base_typeattr_1208;
+typeattribute rild_oem_md2_socket base_typeattr_1214;
+typeattribute rild_oem_md2_socket base_typeattr_1219;
+typeattribute rild_oem_md2_socket base_typeattr_1225;
+typeattribute rild_oem_md2_socket base_typeattr_1231;
+typeattribute rild_oem_md2_socket base_typeattr_1237;
+typeattribute rild_oem_md2_socket base_typeattr_1242;
+typeattribute rild_oem_md2_socket base_typeattr_1250;
+typeattribute rild_oem_md2_socket base_typeattr_1255;
+typeattribute rild_oem_md2_socket base_typeattr_1262;
+typeattribute rild_oem_md2_socket base_typeattr_1269;
+
+# --- rild_oem_socket ---
+typeattribute rild_oem_socket base_typeattr_1181;
+typeattribute rild_oem_socket base_typeattr_1186;
+typeattribute rild_oem_socket base_typeattr_1191;
+typeattribute rild_oem_socket base_typeattr_1199;
+typeattribute rild_oem_socket base_typeattr_1208;
+typeattribute rild_oem_socket base_typeattr_1214;
+typeattribute rild_oem_socket base_typeattr_1219;
+typeattribute rild_oem_socket base_typeattr_1225;
+typeattribute rild_oem_socket base_typeattr_1231;
+typeattribute rild_oem_socket base_typeattr_1237;
+typeattribute rild_oem_socket base_typeattr_1242;
+typeattribute rild_oem_socket base_typeattr_1250;
+typeattribute rild_oem_socket base_typeattr_1255;
+typeattribute rild_oem_socket base_typeattr_1262;
+typeattribute rild_oem_socket base_typeattr_1269;
+
 # --- rild_socket ---
 typeattribute rild_socket file_type;
+
+# --- rild_via_socket ---
+typeattribute rild_via_socket base_typeattr_1181;
+typeattribute rild_via_socket base_typeattr_1186;
+typeattribute rild_via_socket base_typeattr_1191;
+typeattribute rild_via_socket base_typeattr_1199;
+typeattribute rild_via_socket base_typeattr_1208;
+typeattribute rild_via_socket base_typeattr_1214;
+typeattribute rild_via_socket base_typeattr_1219;
+typeattribute rild_via_socket base_typeattr_1225;
+typeattribute rild_via_socket base_typeattr_1231;
+typeattribute rild_via_socket base_typeattr_1237;
+typeattribute rild_via_socket base_typeattr_1242;
+typeattribute rild_via_socket base_typeattr_1250;
+typeattribute rild_via_socket base_typeattr_1255;
+typeattribute rild_via_socket base_typeattr_1262;
+typeattribute rild_via_socket base_typeattr_1269;
+
+# --- rild_vsim_md2_socket ---
+typeattribute rild_vsim_md2_socket base_typeattr_1181;
+typeattribute rild_vsim_md2_socket base_typeattr_1186;
+typeattribute rild_vsim_md2_socket base_typeattr_1191;
+typeattribute rild_vsim_md2_socket base_typeattr_1199;
+typeattribute rild_vsim_md2_socket base_typeattr_1208;
+typeattribute rild_vsim_md2_socket base_typeattr_1214;
+typeattribute rild_vsim_md2_socket base_typeattr_1219;
+typeattribute rild_vsim_md2_socket base_typeattr_1225;
+typeattribute rild_vsim_md2_socket base_typeattr_1231;
+typeattribute rild_vsim_md2_socket base_typeattr_1237;
+typeattribute rild_vsim_md2_socket base_typeattr_1242;
+typeattribute rild_vsim_md2_socket base_typeattr_1250;
+typeattribute rild_vsim_md2_socket base_typeattr_1255;
+typeattribute rild_vsim_md2_socket base_typeattr_1262;
+typeattribute rild_vsim_md2_socket base_typeattr_1269;
+
+# --- rild_vsim_socket ---
+typeattribute rild_vsim_socket base_typeattr_1181;
+typeattribute rild_vsim_socket base_typeattr_1186;
+typeattribute rild_vsim_socket base_typeattr_1191;
+typeattribute rild_vsim_socket base_typeattr_1199;
+typeattribute rild_vsim_socket base_typeattr_1208;
+typeattribute rild_vsim_socket base_typeattr_1214;
+typeattribute rild_vsim_socket base_typeattr_1219;
+typeattribute rild_vsim_socket base_typeattr_1225;
+typeattribute rild_vsim_socket base_typeattr_1231;
+typeattribute rild_vsim_socket base_typeattr_1237;
+typeattribute rild_vsim_socket base_typeattr_1242;
+typeattribute rild_vsim_socket base_typeattr_1250;
+typeattribute rild_vsim_socket base_typeattr_1255;
+typeattribute rild_vsim_socket base_typeattr_1262;
+typeattribute rild_vsim_socket base_typeattr_1269;
 

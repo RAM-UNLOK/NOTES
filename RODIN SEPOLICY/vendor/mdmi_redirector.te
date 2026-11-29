@@ -192,6 +192,8 @@ typeattribute mdmi_redirector base_typeattr_414;
 typeattribute mdmi_redirector base_typeattr_415;
 typeattribute mdmi_redirector base_typeattr_416;
 typeattribute mdmi_redirector base_typeattr_417;
+typeattribute mdmi_redirector base_typeattr_418;
+typeattribute mdmi_redirector base_typeattr_419;
 typeattribute mdmi_redirector domain;
 
 get_prop(mdmi_redirector, vendor_mtk_dmc_prop)

@@ -193,6 +193,8 @@ typeattribute netdiag base_typeattr_414;
 typeattribute netdiag base_typeattr_415;
 typeattribute netdiag base_typeattr_416;
 typeattribute netdiag base_typeattr_417;
+typeattribute netdiag base_typeattr_418;
+typeattribute netdiag base_typeattr_419;
 typeattribute netdiag domain;
 
 allow netdiag media_rw_data_file:dir create_dir_perms;

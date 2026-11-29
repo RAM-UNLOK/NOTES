@@ -13,25 +13,29 @@
 typeattribute system_server binderservicedomain;
 typeattribute system_server coredomain;
 typeattribute system_server domain;
+typeattribute system_server gpu_sphal_domain;
 typeattribute system_server hypsys_ssi_client;
 typeattribute system_server mlstrustedsubject;
 
+binder_call(system_server, bpfloader)
 binder_call(system_server, facemiui)
-binder_call(system_server, fbo_native_service)
-binder_call(system_server, iorapd_service)
 binder_call(system_server, magt)
-binder_call(system_server, nativehang_native_service)
-binder_call(system_server, swap_native_service)
 binder_call(system_server, swapboost_native)
 binder_call(system_server, teed_app)
 binder_call(system_server, teeregistryd_app)
 bluetooth_domain(system_server)
 get_prop(system_server, camera_config_prop)
 get_prop(system_server, ctl_bootanim_prop)
+get_prop(system_server, ctl_mipatch_engine_prop)
+get_prop(system_server, dfcservice_prop)
 get_prop(system_server, force_32bit_install_prop)
 get_prop(system_server, log_tag_prop)
 get_prop(system_server, miui_multisence_prop)
+get_prop(system_server, miui_tcp_tracker_prop)
+get_prop(system_server, perfobserve_prop)
 get_prop(system_server, persist_debug_prop)
+get_prop(system_server, release_stage_prop)
+get_prop(system_server, scx_daemon_prop)
 get_prop(system_server, sf_dynamic_log_prop)
 get_prop(system_server, snapshot_prop)
 get_prop(system_server, sno_prop)
@@ -68,7 +72,9 @@ get_prop(system_server, system_perf_init_prop)
 get_prop(system_server, system_pm_install_prop)
 get_prop(system_server, system_private_prop)
 get_prop(system_server, traced_bpf_trace_prop)
+get_prop(system_server, update_engine_memopt_prop)
 get_prop(system_server, vendor_audio_wps_prop)
+get_prop(system_server, vendor_mm_mi_prop)
 get_prop(system_server, vendor_swap_hal_prop)
 get_prop(system_server, vendor_turbosched_prop)
 get_prop(system_server, vendor_wmark_prop)
@@ -87,12 +93,16 @@ hal_client_domain(system_server, hal_mtk_power)
 hal_client_domain(system_server, hal_mtk_touchll)
 hal_client_domain(system_server, hal_omx)
 hal_client_domain(system_server, hal_power)
+hal_client_domain(system_server, hal_secretkeeper)
 hal_client_domain(system_server, hal_thermal)
 hal_client_domain(system_server, hal_wifi_supplicant)
 net_domain(system_server)
+allow system_server CloudAccelerationService:service_manager { add find };
 allow system_server NetworkBoostService:service_manager { add find };
+allow system_server NetworkValidityService:service_manager { add find };
 allow system_server SLAService:service_manager { add find };
 allow system_server aal_service:service_manager find;
+allow system_server aipolicy_service:service_manager add;
 allow system_server app_cache_optimization_file:dir rw_dir_perms;
 allow system_server app_cache_optimization_file:file create_file_perms;
 allow system_server app_debug_service:service_manager add;
@@ -105,10 +115,11 @@ allow system_server atomic_data_file:file { getattr open read };
 allow system_server audioserver:process sigkill;
 allow system_server audioserver_tmpfs:file write;
 allow system_server binderfs_logs_proc:dir r_dir_perms;
-allow system_server binderfs_logs_transaction_history:file r_file_perms;
+allow system_server bpf_sys_kprobe_file:file r_file_perms;
 allow system_server bpfloader:unix_stream_socket connectto;
 allow system_server bsp_data_log_file:dir create_dir_perms;
 allow system_server bsp_data_log_file:file create_file_perms;
+allow system_server cam_meminfo_device:chr_file { getattr open read };
 allow system_server camera_intentaware_filesys_driver:chr_file { append getattr ioctl open read watch watch_reads write };
 allow system_server cameramind_app:unix_stream_socket { connectto getattr read write };
 allow system_server cameraopt_service:service_manager { add find };
@@ -119,6 +130,7 @@ allow system_server crash_dump:fd use;
 allow system_server crash_dump:fifo_file w_file_perms;
 allow system_server crash_dump:process { getpgid setsched };
 allow system_server ctl_bootanim_prop:property_service set;
+allow system_server ctl_mipatch_engine_prop:property_service set;
 allow system_server damoncontrol_service:service_manager add;
 allow system_server data_log_camera_file:dir { add_name append create getattr open read remove_name search setattr unlink write };
 allow system_server data_log_camera_file:file { append create getattr open read rename setattr unlink write };
@@ -132,7 +144,9 @@ allow system_server data_log_stability_file:file { append create getattr open re
 allow system_server debugfs_trace_marker:file { getattr open write };
 allow system_server debugfs_tracing:dir r_dir_perms;
 allow system_server debugfs_tracing:file rw_file_perms;
+allow system_server device_guard_service:service_manager { add find };
 allow system_server dex2oat:process { getsched setsched sigkill };
+allow system_server dfcservice_prop:property_service set;
 allow system_server dynamic_island_service:service_manager add;
 allow system_server ese_updatemgmt_service:service_manager { add find };
 allow system_server fbo_native_service:service_manager find;
@@ -143,11 +157,19 @@ allow system_server fs_sys_miui:file { getattr open read write };
 allow system_server gas_srv_service:service_manager find;
 allow system_server gatekeeperd:process signal;
 allow system_server hal_displayfeature_xiaomi_default:process signal;
+allow system_server hal_mtk_applist:memfd_file { getattr map read write };
+allow system_server hal_mtk_fm:memfd_file { getattr map read write };
+allow system_server hal_mtk_jxnosfastswitch:memfd_file { getattr map read write };
+allow system_server hal_mtk_mbrain:memfd_file { getattr map read write };
+allow system_server hal_mtk_power:memfd_file { getattr map read write };
 allow system_server hal_mtk_pq:process signal;
+allow system_server hal_mtk_touchll:memfd_file { getattr map read write };
 allow system_server hal_power_hwservice:hwservice_manager find;
+allow system_server hwconf_data_file:file { getattr open read };
 allow system_server hyper_bpfloader_socket:sock_file { read write };
 allow system_server hyper_stability_sdk_service:service_manager add;
 allow system_server hypsys_ssi_default:fifo_file write;
+allow system_server hypsys_ssi_default:packet_socket { getattr getopt read setopt shutdown write };
 allow system_server hypsys_ssi_default:process signal;
 allow system_server hypsys_ssi_default:unix_dgram_socket sendto;
 allow system_server hypsys_ssi_default:unix_stream_socket { read write };
@@ -174,8 +196,11 @@ allow system_server mediaserver:process sigkill;
 allow system_server memfreeze_service:service_manager add;
 allow system_server memgreezer_data_file:dir { search write };
 allow system_server memgreezer_data_file:file { getattr open relabelto setattr write };
+allow system_server mi_bt_dump_data_file:dir { create_dir_perms relabelto };
+allow system_server mi_bt_dump_data_file:file create_file_perms;
 allow system_server mibbr_config_file:dir search;
 allow system_server mibbr_config_file:file { getattr open read setattr write };
+allow system_server mieed_service:service_manager find;
 allow system_server migard_data_file:dir create_dir_perms;
 allow system_server migard_data_file:file create_file_perms;
 allow system_server migt_dev:chr_file rw_file_perms;
@@ -191,6 +216,7 @@ allow system_server miui_car_service:service_manager add;
 allow system_server miui_cld_service:service_manager add;
 allow system_server miui_coredump_file:dir { add_name search write };
 allow system_server miui_coredump_file:file { create open read write };
+allow system_server miui_device_lock:service_manager { add find };
 allow system_server miui_dfc_service:service_manager add;
 allow system_server miui_downscale_service:service_manager add;
 allow system_server miui_fbo_service:service_manager add;
@@ -210,12 +236,16 @@ allow system_server miui_sentinel_service:service_manager add;
 allow system_server miui_size_compat_service:service_manager add;
 allow system_server miui_snapshot_service:service_manager add;
 allow system_server miui_swap_service:service_manager add;
+allow system_server miui_tcp_tracker_prop:property_service set;
+allow system_server miui_unifiedmemory_service:service_manager add;
 allow system_server miui_whetstone_service:service_manager find;
 allow system_server miui_wifi_service:service_manager add;
 allow system_server miuibooster:unix_stream_socket connectto;
 allow system_server miuibooster_service:service_manager find;
 allow system_server miuilog_data_file:dir { add_name create getattr read search setattr write };
 allow system_server miuilog_data_file:file { create getattr open read setattr write };
+allow system_server mmperf_file:dir rw_dir_perms;
+allow system_server mmperf_file:file create_file_perms;
 allow system_server mqs_service:service_manager find;
 allow system_server mqsas:binder call;
 allow system_server mqsas:fd use;
@@ -243,12 +273,26 @@ allow system_server netd:process setsched;
 allow system_server netdiag:fd use;
 allow system_server ota_package_file:dir getattr;
 allow system_server payjoy_access_service:service_manager { add find };
+allow system_server perfetto:binder { call transfer };
+allow system_server perfobserve_prop:property_service set;
+allow system_server perfobserve_service:service_manager find;
+allow system_server perfobserve_traceout_data_file:dir { getattr open read search };
+allow system_server perfobserve_traceout_data_file:file { getattr open read };
 allow system_server persist_debug_prop:property_service set;
+allow system_server pipelinecache_data_file:dir { getattr map open read search };
+allow system_server pipelinecache_data_file:file { getattr map open read };
+allow system_server pipelineinfosuploader_service:service_manager find;
 allow system_server platform_app:process sigstop;
 allow system_server platform_app:{ rose_socket xdp_socket } { getopt read write };
+allow system_server powerinsight_service:service_manager { add find };
 allow system_server powerkeeper_millet_service:service_manager find;
 allow system_server proc_battery_cmd:dir search;
+allow system_server proc_camera_mind:file { getattr open read };
+allow system_server proc_gpu_memory:dir r_dir_perms;
+allow system_server proc_gpu_memory:file r_file_perms;
 allow system_server proc_greeze:file rw_file_perms;
+allow system_server proc_iostat_enhance:dir search;
+allow system_server proc_iostat_enhance:file { getattr open read };
 allow system_server proc_ioturbo:dir r_dir_perms;
 allow system_server proc_ioturbo:file rw_file_perms;
 allow system_server proc_mi_mem:dir search;
@@ -257,29 +301,47 @@ allow system_server proc_net:dir search;
 allow system_server proc_net:file { getattr open read setattr write };
 allow system_server proc_pressure_cpu:file rw_file_perms;
 allow system_server proc_pressure_io:file rw_file_perms;
-allow system_server proc_slabinfo:file r_file_perms;
+allow system_server proc_rss_monitor:dir search;
+allow system_server proc_rss_monitor:file rw_file_perms;
+allow system_server proc_swaps:file r_file_perms;
 allow system_server proc_union_power:dir search;
 allow system_server proc_union_power:file { getattr ioctl open read };
 allow system_server proc_zoneinfo:file r_file_perms;
 allow system_server procprophet_service:service_manager add;
 allow system_server rs:process getpgid;
 allow system_server scenariorecognition_service:service_manager add;
+allow system_server scx_daemon_prop:property_service set;
+allow system_server scx_daemon_service:service_manager find;
 allow system_server sf_dynamic_log_prop:property_service set;
 allow system_server shelld_service:service_manager find;
 allow system_server slave_p2p_service:service_manager add;
 allow system_server slave_wifi_service:service_manager add;
 allow system_server smartpower_service:service_manager add;
 allow system_server snapshot_prop:property_service set;
+allow system_server ssru_cpuloadrecord_data_file:dir create_dir_perms;
+allow system_server ssru_cpuloadrecord_data_file:file create_file_perms;
 allow system_server swap_native_service:service_manager find;
 allow system_server sysfs_HDMI_audio_extcon_state:file r_file_perms;
+allow system_server sysfs_battery_supply:file r_file_perms;
 allow system_server sysfs_damon:dir { getattr open read };
 allow system_server sysfs_damon:file { getattr open read setattr write };
 allow system_server sysfs_fs_erofs:file { getattr open read };
 allow system_server sysfs_ktrace:dir search;
 allow system_server sysfs_ktrace:file rw_file_perms;
+allow system_server sysfs_llm_target:dir { getattr open read setattr };
+allow system_server sysfs_llm_target:file rw_file_perms;
+allow system_server sysfs_mem_fault:dir { getattr open read setattr };
+allow system_server sysfs_mem_fault:file rw_file_perms;
+allow system_server sysfs_mi_memory_monitor:dir { getattr open read setattr };
+allow system_server sysfs_mi_memory_monitor:file rw_file_perms;
+allow system_server sysfs_mi_mempool:dir search;
+allow system_server sysfs_mi_mempool:file { rw_file_perms setattr };
+allow system_server sysfs_mi_mtmr:file { append getattr open read setattr write };
 allow system_server sysfs_migt:dir r_dir_perms;
 allow system_server sysfs_migt:{ file lnk_file } rw_file_perms;
 allow system_server sysfs_mimdtrigger:file { getattr open write };
+allow system_server sysfs_mimon:dir r_dir_perms;
+allow system_server sysfs_mimon:file rw_file_perms;
 allow system_server sysfs_mthp_control:dir { getattr open read setattr };
 allow system_server sysfs_mthp_control:file rw_file_perms;
 allow system_server sysfs_perf:dir r_dir_perms;
@@ -317,17 +379,20 @@ allow system_server tombstone_data_file:dir create_dir_perms;
 allow system_server trace_data_file:dir rw_dir_perms;
 allow system_server trace_data_file:file create_file_perms;
 allow system_server traced_bpf_trace_prop:property_service set;
+allow system_server traced_consumer_socket:sock_file { read write };
 allow system_server ui_service:service_manager add;
 allow system_server untrusted_app:process sigstop;
 allow system_server untrusted_app_25:process sigstop;
 allow system_server untrusted_app_all:process sigstop;
+allow system_server update_engine_memopt_prop:property_service set;
 allow system_server vendor_audio_wps_prop:property_service set;
 allow system_server vendor_hal_displayfeature_xiaomi_default:process signal;
+allow system_server vendor_mm_mi_prop:property_service set;
 allow system_server vendor_swap_hal_prop:property_service set;
 allow system_server vendor_turbosched_prop:property_service set;
 allow system_server vendor_wmark_prop:property_service set;
-allow system_server wae_daemon:process setsched;
 allow system_server webview_zygote:process getpgid;
+allow system_server whetstone_service:service_manager find;
 allow system_server wifi_prop:property_service set;
 allow system_server wm_trace_data_file:dir rw_dir_perms;
 allow system_server wm_trace_data_file:file { rw_file_perms create setattr unlink };

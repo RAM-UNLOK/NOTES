@@ -17,8 +17,11 @@ typeattribute mediaextractor mlstrustedsubject;
 
 hal_client_domain(mediaextractor, hal_allocator)
 set_prop(mediaextractor, vendor_audio_wanos_prop)
+allow mediaextractor audioserver_service:service_manager find;
 allow mediaextractor bluetooth_data_file:file { getattr read };
 allow mediaextractor init_tmpfs:file { getattr map open read };
+allow mediaextractor mediatranscoding:memfd_file { getattr map open read write };
+allow mediaextractor theme_data_file:file read;
 allow mediaextractor tmpfs:{ dir file } { getattr map open read };
 
 # --- mediaextractor_exec ---

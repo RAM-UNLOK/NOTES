@@ -196,6 +196,8 @@ typeattribute rsu_app base_typeattr_414;
 typeattribute rsu_app base_typeattr_415;
 typeattribute rsu_app base_typeattr_416;
 typeattribute rsu_app base_typeattr_417;
+typeattribute rsu_app base_typeattr_418;
+typeattribute rsu_app base_typeattr_419;
 typeattribute rsu_app domain;
 
 hal_client_domain(rsu_app, hal_telephony)

@@ -57,6 +57,7 @@ allow crash_dump proc_version:file r_file_perms;
 allow crash_dump sdcard_type:dir create_dir_perms;
 allow crash_dump sdcard_type:file create_file_perms;
 allow crash_dump self:capability { chown fowner fsetid kill net_admin setgid setuid sys_module sys_nice sys_resource };
+allow crash_dump self:memfd_file { getattr map open read write };
 allow crash_dump self:process execmem;
 allow crash_dump servicemanager:binder call;
 allow crash_dump shell_exec:file rx_file_perms;

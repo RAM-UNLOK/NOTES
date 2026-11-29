@@ -193,6 +193,8 @@ typeattribute mslgd base_typeattr_414;
 typeattribute mslgd base_typeattr_415;
 typeattribute mslgd base_typeattr_416;
 typeattribute mslgd base_typeattr_417;
+typeattribute mslgd base_typeattr_418;
+typeattribute mslgd base_typeattr_419;
 
 # --- mslgd_exec ---
 typeattribute mslgd_exec base_typeattr_242;

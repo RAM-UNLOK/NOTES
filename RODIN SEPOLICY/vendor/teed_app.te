@@ -194,6 +194,8 @@ typeattribute teed_app base_typeattr_414;
 typeattribute teed_app base_typeattr_415;
 typeattribute teed_app base_typeattr_416;
 typeattribute teed_app base_typeattr_417;
+typeattribute teed_app base_typeattr_418;
+typeattribute teed_app base_typeattr_419;
 
 # --- teed_app_userfaultfd ---
 typeattribute teed_app_userfaultfd base_typeattr_242;

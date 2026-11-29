@@ -10,7 +10,7 @@
 # ============================================================
 
 # --- em_app ---
-type em_app, appdomain, base_typeattr_1062, base_typeattr_1064, base_typeattr_1065, base_typeattr_1066, base_typeattr_1068, base_typeattr_1069, base_typeattr_1070, base_typeattr_1072, base_typeattr_1073, base_typeattr_1075, base_typeattr_1077, base_typeattr_1078, base_typeattr_1079, base_typeattr_1080, base_typeattr_1081, base_typeattr_1082, base_typeattr_1083, base_typeattr_1085, base_typeattr_1086, base_typeattr_1087, base_typeattr_1088, base_typeattr_1090, base_typeattr_1091, base_typeattr_1092, base_typeattr_1094, base_typeattr_1095, base_typeattr_1096, base_typeattr_1097, base_typeattr_1099, base_typeattr_1100, base_typeattr_1101, base_typeattr_1103, base_typeattr_1106, base_typeattr_1108, base_typeattr_1109, base_typeattr_1110, base_typeattr_1111, base_typeattr_1112, base_typeattr_1113, base_typeattr_1115, base_typeattr_1116, base_typeattr_1117, base_typeattr_1119, base_typeattr_1120, base_typeattr_1122, base_typeattr_1124, base_typeattr_1125, base_typeattr_1126, base_typeattr_1127, base_typeattr_1129, base_typeattr_1130, base_typeattr_1131, base_typeattr_1133, base_typeattr_1134, coredomain, domain, md_monitor_hal_client, mlstrustedsubject, mtk_hal_netdagent_client;
+type em_app, appdomain, base_typeattr_1177, base_typeattr_1179, base_typeattr_1180, base_typeattr_1181, base_typeattr_1182, base_typeattr_1184, base_typeattr_1185, base_typeattr_1186, base_typeattr_1187, base_typeattr_1189, base_typeattr_1190, base_typeattr_1191, base_typeattr_1195, base_typeattr_1197, base_typeattr_1198, base_typeattr_1199, base_typeattr_1200, base_typeattr_1201, base_typeattr_1202, base_typeattr_1203, base_typeattr_1204, base_typeattr_1206, base_typeattr_1207, base_typeattr_1208, base_typeattr_1209, base_typeattr_1210, base_typeattr_1212, base_typeattr_1213, base_typeattr_1214, base_typeattr_1215, base_typeattr_1217, base_typeattr_1218, base_typeattr_1219, base_typeattr_1220, base_typeattr_1221, base_typeattr_1223, base_typeattr_1224, base_typeattr_1225, base_typeattr_1226, base_typeattr_1227, base_typeattr_1229, base_typeattr_1230, base_typeattr_1231, base_typeattr_1232, base_typeattr_1234, base_typeattr_1237, base_typeattr_1238, base_typeattr_1240, base_typeattr_1241, base_typeattr_1242, base_typeattr_1243, base_typeattr_1244, base_typeattr_1245, base_typeattr_1246, base_typeattr_1248, base_typeattr_1249, base_typeattr_1250, base_typeattr_1251, base_typeattr_1253, base_typeattr_1254, base_typeattr_1255, base_typeattr_1256, base_typeattr_1258, base_typeattr_1260, base_typeattr_1261, base_typeattr_1262, base_typeattr_1263, base_typeattr_1264, base_typeattr_1265, base_typeattr_1267, base_typeattr_1268, base_typeattr_1269, coredomain, domain, md_monitor_hal_client, mlstrustedsubject, mtk_hal_netdagent_client;
 
 binder_call(em_app, gpuservice)
 get_prop(em_app, build_prop)
@@ -45,7 +45,8 @@ hal_client_domain(em_app, hal_mtk_mdm)
 hal_client_domain(em_app, hal_telephony)
 set_prop(em_app, config_prop)
 allow em_app app_api_service:service_manager find;
-allow em_app appdomain_tmpfs:file { execute getattr ioctl map read write };
+allow em_app appdomain:memfd_file { execute getattr map read write };
+allow em_app appdomain_tmpfs:file { execute getattr map read write };
 allow em_app audioserver_service:service_manager find;
 allow em_app cameraserver_service:service_manager find;
 allow em_app crash_dump:unix_stream_socket connectto;
@@ -58,9 +59,14 @@ allow em_app em_app_data_file:file create_file_perms;
 allow em_app em_app_userfaultfd:anon_inode { create ioctl read };
 allow em_app em_svr:unix_stream_socket connectto;
 allow em_app fwmarkd_socket:sock_file write;
+allow em_app hal_mtk_em:memfd_file { getattr map read write };
+allow em_app hal_mtk_mdm:memfd_file { getattr map read write };
+allow em_app hal_telephony:memfd_file { getattr map read write };
 allow em_app log_tag_prop:property_service set;
+allow em_app md_monitor_hal:memfd_file { getattr map read write };
 allow em_app mediaserver_service:service_manager find;
 allow em_app mtk_gwsd_service:service_manager find;
+allow em_app mtk_hal_netdagent:memfd_file { getattr map read write };
 allow em_app mtk_radio_service:service_manager find;
 allow em_app mtk_vodata_service:service_manager find;
 allow em_app netd:unix_stream_socket connectto;
@@ -105,11 +111,13 @@ allow em_app system_mtk_wfc_entitlement_prop:property_service set;
 allow em_app uce_service:service_manager find;
 allow em_app usb_control_prop:property_service set;
 allow em_app usb_prop:property_service set;
-allowxperm em_app appdomain_tmpfs:file ioctl 0x7701-0x770b;
+neverallow em_app base_typeattr_1237:anon_inode { append audit_access create execmod execute getattr ioctl link lock map mounton open quotaon read relabelfrom relabelto rename setattr unlink watch watch_mount watch_reads watch_sb watch_with_perm write };
 allowxperm em_app self:udp_socket ioctl { 0x89f2 0x8b06 0x8be1 0x8be9 0x8beb 0x8bef };
+type_transition em_app em_app:anon_inode em_app_block_io_uring "[io_uring]";
 type_transition em_app em_app:anon_inode em_app_userfaultfd "[userfaultfd]";
+type_transition em_app em_app:anon_inode em_app_wrapfd "[wrapfd]";
 type_transition em_app tmpfs:file appdomain_tmpfs;
 
 # --- em_app_userfaultfd ---
-type em_app_userfaultfd;
+type em_app_userfaultfd, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269;
 

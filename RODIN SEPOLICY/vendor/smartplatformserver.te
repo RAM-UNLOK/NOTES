@@ -194,6 +194,8 @@ typeattribute smartplatformserver base_typeattr_414;
 typeattribute smartplatformserver base_typeattr_415;
 typeattribute smartplatformserver base_typeattr_416;
 typeattribute smartplatformserver base_typeattr_417;
+typeattribute smartplatformserver base_typeattr_418;
+typeattribute smartplatformserver base_typeattr_419;
 typeattribute smartplatformserver binderservicedomain;
 typeattribute smartplatformserver domain;
 

@@ -14,6 +14,7 @@
 # --- Audio & Video ---
 /(system_ext|system/system_ext)/bin/hw/android\.hardware\.audio\.parameter_parser\.service               u:object_r:audio_vendor_parameter_parser_exec:s0
 /(system_ext|system/system_ext)/bin/mediahelper                                                          u:object_r:mediahelper_exec:s0
+/data/misc/mediametrics(/.*)?                                                                            u:object_r:mediametrics_data_file:s0
 /system_ext/bin/audioshell_system                                                                        u:object_r:audioshell_system_exec:s0
 
 # --- Camera ---
@@ -78,6 +79,7 @@
 /(system_ext|system/system_ext)/bin/usp_service                                                          u:object_r:usp_service_exec:s0
 /(system_ext|system/system_ext)/bin/vtservice                                                            u:object_r:vtservice_exec:s0
 /(system|system/system_ext|system_ext)/bin/magt                                                          u:object_r:magt_exec:s0
+/(system|system_ext|product)/bin/po_helper\.sh                                                           u:object_r:po_helper_exec:s0
 /(vendor|system/vendor)/data-app(/.*)?                                                                   u:object_r:vendor_app_file:s0
 /cache/mqsas(/.*)?                                                                                       u:object_r:mqsas_data_file:s0
 /cust(/.*)?                                                                                              u:object_r:system_file:s0
@@ -93,6 +95,7 @@
 /data/local/maintenance_mode(/.*)?                                                                       u:object_r:auto_test_file:s0
 /data/local/nativehang(/.*)?                                                                             u:object_r:nativehang_file:s0
 /data/local/reuse_back(/.*)?                                                                             u:object_r:abreuse_back_file:s0
+/data/misc/bt_dump(/.*)?                                                                                 u:object_r:mi_bt_dump_data_file:s0
 /data/misc/bthci(/.*)?                                                                                   u:object_r:debuglog_data_file:s0
 /data/misc/iorapd(/.*)?                                                                                  u:object_r:iorapd_data_file:s0
 /data/misc/lut(/.*)?                                                                                     u:object_r:surfaceflinger_lut_file:s0
@@ -105,6 +108,7 @@
 /data/system/app_cache_optimization(/.*)?                                                                u:object_r:app_cache_optimization_file:s0
 /data/system/app_launch_preload(/.*)?                                                                    u:object_r:app_launch_preload_file:s0
 /data/system/atomic_replace(/.*)?                                                                        u:object_r:atomic_data_file:s0
+/data/system/bootlog(/.*)?                                                                               u:object_r:bootlog_data_file:s0
 /data/system/fonts(/.*)?                                                                                 u:object_r:theme_data_file:s0
 /data/system/framepredict(/.*)?                                                                          u:object_r:miuibooster_file:s0
 /data/system/mcd(/.*)?                                                                                   u:object_r:mcd_data_file:s0
@@ -112,18 +116,25 @@
 /data/system/migard(/.*)?                                                                                u:object_r:migard_data_file:s0
 /data/system/migt(/.*)?                                                                                  u:object_r:migt_file:s0
 /data/system/millet(/.*)?                                                                                u:object_r:millet_data:s0
+/data/system/ota_exception(/.*)?                                                                         u:object_r:ota_exception_data_file:s0
+/data/system/pipelineinfos(/.*)?                                                                         u:object_r:pipelineinfos_data_file:s0
+/data/system/ssru_cpuloadrecord(/.*)?                                                                    u:object_r:ssru_cpuloadrecord_data_file:s0
 /data/system/theme(/.*)?                                                                                 u:object_r:theme_data_file:s0
 /data/system/theme_magic(/.*)?                                                                           u:object_r:theme_data_file:s0
 /data/system/whetstone(/.*)?                                                                             u:object_r:whetstone_data_file:s0
 /data/system_de/mdfilter(/.*)?                                                                           u:object_r:mddb_filter_data_file:s0
+/data/user_ee                                                                                            u:object_r:system_userdir_file:s0
+/data/user_ee/[0-9]{1,3}/.*                                                                              u:object_r:miee_app_data_file:s0
 /data/vendor_de/meta                                                                                     u:object_r:vendor_data_file:s0
-/data/wae(/.*)?                                                                                          u:object_r:wae_data_file:s0
 /dev/block/by-name/blackbox                                                                              u:object_r:blackbox_block_device:s0
+/dev/block/by-name/mipatch                                                                               u:object_r:mipatch_block_device:s0
 /dev/block/by-name/opconfig                                                                              u:object_r:miupdate_block_device:s0
 /dev/block/by-name/opcust                                                                                u:object_r:miupdate_block_device:s0
 /dev/block/mntlblk(.*)?                                                                                  u:object_r:mtd_device:s0
 /dev/cam_intentaware_fsys                                                                                u:object_r:camera_intentaware_filesys_driver:s0
+/dev/cam_meminfo                                                                                         u:object_r:cam_meminfo_device:s0
 /dev/cam_msger                                                                                           u:object_r:cammsger_device:s0
+/dev/camlog                                                                                              u:object_r:camlog_device:s0
 /dev/hbt                                                                                                 u:object_r:hbt_device:s0
 /dev/iorap_dev                                                                                           u:object_r:lb_device:s0
 /dev/mcupm(/.*)?                                                                                         u:object_r:mcupm_device:s0
@@ -136,6 +147,7 @@
 /dev/migt                                                                                                u:object_r:migt_dev:s0
 /dev/migt_reset                                                                                          u:object_r:migt_dev:s0
 /dev/millet_sched                                                                                        u:object_r:millet_dev:s0
+/dev/mipatch(/.*)?                                                                                       u:object_r:mipatch_result_file:s0
 /dev/misysinfofreader                                                                                    u:object_r:misysinfofreader_device:s0
 /dev/msl(/.*)?                                                                                           u:object_r:mslg_device:s0
 /dev/shm(/.*)?                                                                                           u:object_r:mslg_device:s0
@@ -152,23 +164,31 @@
 /dev/ubi[_0-9]*                                                                                          u:object_r:mtd_device:s0
 /dev/ubi_ctrl                                                                                            u:object_r:mtd_device:s0
 /eng                                                                                                     u:object_r:rootfs:s0
+/metadata/gptresize(/.*)?                                                                                u:object_r:gptresize_metadata_file:s0
 /mi_ext(/.*)?                                                                                            u:object_r:system_file:s0
 /mi_ext/product/etc/ecc_list.xml                                                                         u:object_r:vendor_configs_file:s0
 /mi_ext/product/lib(64)?(/.*)?                                                                           u:object_r:system_lib_file:s0
 /mi_ext/root/bin/remount                                                                                 u:object_r:remount_exec:s0
 /mi_ext/root/xbin/su                                                                                     u:object_r:su_exec:s0
+/mi_ext/vendor/etc/cust_features(/.*)?                                                                   u:object_r:vendor_configs_file:s0
+/mi_product(/.*)?                                                                                        u:object_r:system_file:s0
+/mi_product/product/lib(64)?(/.*)?                                                                       u:object_r:system_lib_file:s0
+/mipatch(/.*)?                                                                                           u:object_r:mipatch_file:s0
 /mnt/miuserfs(/.*)?                                                                                      u:object_r:miuserfs:s0
 /mnt/rescue/mqsas(/.*)?                                                                                  u:object_r:mqsas_data_file:s0
 /mnt/reuse(/.*)?                                                                                         u:object_r:vfat:s0
 /opconfig(/.*)?                                                                                          u:object_r:system_file:s0
 /opcust(/.*)?                                                                                            u:object_r:system_file:s0
+/proc/dfx_switch                                                                                         u:object_r:proc_dfx_switch:s0
 /sys/fs/erofs/dm-[0-9]+/iostat_.*                                                                        u:object_r:sysfs_fs_erofs:s0
 /system/bin/aal                                                                                          u:object_r:aal_exec:s0
 /system/bin/copy_bugreport_file.sh                                                                       u:object_r:shell_exec:s0
 /system/bin/logturbo                                                                                     u:object_r:logturbo_exec:s0
 /system/bin/micd                                                                                         u:object_r:micd_exec:s0
+/system/bin/mieed                                                                                        u:object_r:mieed_exec:s0
 /system/bin/migameengine                                                                                 u:object_r:migameengine_exec:s0
 /system/bin/osi                                                                                          u:object_r:osi_exec:s0
+/system/bin/pipelineinfosuploader                                                                        u:object_r:pipelineinfosuploader_exec:s0
 /system/bin/resize.f2fs                                                                                  u:object_r:resize_exec:s0
 /system/bin/update_theme_files_uid.sh                                                                    u:object_r:vold_exec:s0
 /system/bin/userdata_setup                                                                               u:object_r:userdata_setup_recovery_exec:s0
@@ -179,9 +199,12 @@
 /system_ext/bin/NativeHangService                                                                        u:object_r:dumpstate_exec:s0
 /system_ext/bin/SwapNativeService                                                                        u:object_r:swapboost_native_exec:s0
 /system_ext/bin/check_lightweight_trace.sh                                                               u:object_r:shell_exec:s0
+/system_ext/bin/conn_info                                                                                u:object_r:bpfloader_exec:s0
+/system_ext/bin/conn_info_d                                                                              u:object_r:system_file:s0
 /system_ext/bin/dump_lightweight_trace.sh                                                                u:object_r:shell_exec:s0
 /system_ext/bin/fdpp                                                                                     u:object_r:fdpp_exec:s0
 /system_ext/bin/fsck\.ntfs                                                                               u:object_r:fsck_exec:s0
+/system_ext/bin/hybrid_control                                                                           u:object_r:hybrid_control_exec:s0
 /system_ext/bin/hyos_spawner                                                                             u:object_r:zygote_exec:s0
 /system_ext/bin/hyper_bpf_monitor                                                                        u:object_r:bpfloader_exec:s0
 /system_ext/bin/hyper_bpfloader                                                                          u:object_r:bpfloader_exec:s0
@@ -190,10 +213,13 @@
 /system_ext/bin/iorapd                                                                                   u:object_r:artd_exec:s0
 /system_ext/bin/mcd                                                                                      u:object_r:mcd_exec:s0
 /system_ext/bin/millet_monitor                                                                           u:object_r:millet_exec:s0
+/system_ext/bin/mipatch_engine                                                                           u:object_r:mipatch_engine_exec:s0
 /system_ext/bin/misight                                                                                  u:object_r:misight_exec:s0
 /system_ext/bin/miuserfsd                                                                                u:object_r:miuserfsd_exec:s0
 /system_ext/bin/mkfs\.ntfs                                                                               u:object_r:e2fs_exec:s0
+/system_ext/bin/mosey_server                                                                             u:object_r:mosey_server_exec:s0
 /system_ext/bin/qadaemon                                                                                 u:object_r:qadaemon_exec:s0
+/system_ext/bin/scx_daemon                                                                               u:object_r:bpfloader_exec:s0
 /system_ext/bin/smartplatformserver                                                                      u:object_r:smartplatformserver_exec:s0
 /system_ext/xbin/mqsasd                                                                                  u:object_r:mqsasd_exec:s0
 
@@ -204,7 +230,14 @@
 # --- Power & Thermal ---
 /(system_ext|system/system_ext)/bin/batterywarning                                                       u:object_r:batterywarning_exec:s0
 /(system_ext|system/system_ext)/bin/kpoc_charger                                                         u:object_r:kpoc_charger_exec:s0
+/(system_ext|system/system_ext)/bin/kpoc_rtc_reboot                                                      u:object_r:kpoc_rtc_reboot_exec:s0
 /(system_ext|system/system_ext)/bin/thermald                                                             u:object_r:thermald_exec:s0
+/(system|system_ext|product)/bin/perfobserve                                                             u:object_r:perfetto_exec:s0
+/(system|system_ext|product)/etc/perfobserve(/.*)?                                                       u:object_r:system_perfetto_config_file:s0
+/data/local/mmperf(/.*)?                                                                                 u:object_r:mmperf_file:s0
+/data/misc/perfobserve/configs(/.*)?                                                                     u:object_r:perfetto_configs_data_file:s0
+/data/misc/perfobserve/logs(/.*)?                                                                        u:object_r:perfetto_traces_data_file:s0
+/data/misc/perfobserve/traces(/.*)?                                                                      u:object_r:perfobserve_traceout_data_file:s0
 /dev/device_kperfevents                                                                                  u:object_r:device_kperfevents_device:s0
 /dev/proc_kperfevents                                                                                    u:object_r:proc_kperfevents_device:s0
 /sys/power/last_wake_time                                                                                u:object_r:sys_power_file:s0
@@ -261,24 +294,22 @@
 /sys/kernel/debug/system_stats                                                                           u:object_r:debugfs_subsys:s0
 /sys/kernel/ktrace(/.*)?                                                                                 u:object_r:sysfs_ktrace:s0
 /sys/kernel/mi_reclaim(/.*)?                                                                             u:object_r:sysfs_reclaim:s0
+/sys/kernel/mimon(/.*)?                                                                                  u:object_r:sysfs_mimon:s0
 /sys/kernel/mm/damon(/.*)?                                                                               u:object_r:sysfs_damon:s0
 /sys/kernel/mm/rtmm(/.*)?                                                                                u:object_r:sysfs_rtmm:s0
 /sys/kernel/reserve_pool(/.*)?                                                                           u:object_r:sysfs_perf:s0
 /sys/kernel/smart_cache(/.*)?                                                                            u:object_r:sysfs_smartcache:s0
-/sys/module/gaea/parameters(/.*)?                                                                        u:object_r:sysfs_migt:s0
-/sys/module/metis/parameters(/.*)?                                                                       u:object_r:sysfs_migt:s0
-/sys/module/migt(/.*)?                                                                                   u:object_r:sysfs_migt:s0
-/sys/module/miloadtrace/parameters(/.*)?                                                                 u:object_r:sysfs_migt:s0
-/sys/module/mist/parameters(/.*)?                                                                        u:object_r:sysfs_migt:s0
 /sys/module/perf_helper/mimd(/.*)?                                                                       u:object_r:sysfs_mimdtrigger:s0
-/sys/module/speed_touch/parameters(/.*)?                                                                 u:object_r:sysfs_migt:s0
-/sys/module/turbo_sched(/.*)?                                                                            u:object_r:sysfs_migt:s0
 /system_ext/bin/init.dumpaudiobinderInfo.sh                                                              u:object_r:dumpstate_exec:s0
 /system_ext/bin/init\.stabilitysetup\.sh                                                                 u:object_r:stabilitysetup_exec:s0
 /system_ext/xbin/system_perf_init                                                                        u:object_r:system_perf_init_exec:s0
 
+# --- Update & Provisioning ---
+/system/bin/update_engine_client                                                                         u:object_r:update_engine_client_exec:s0
+
 # [ Vendor: MediaTek ]
 # --- Misc ---
+/(system_ext|system/system_ext)/bin/mtk_app.system                                                       u:object_r:mtk_app_pvm_exec:s0
 /(system|system/system_ext|system_ext)/bin/mtk_plpath_utils                                              u:object_r:mtk_plpath_utils_exec:s0
 /system/bin/mtkbootanimation                                                                             u:object_r:mtkbootanimation_exec:s0
 

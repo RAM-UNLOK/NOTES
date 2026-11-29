@@ -193,6 +193,8 @@ typeattribute kpoc_charger base_typeattr_414;
 typeattribute kpoc_charger base_typeattr_415;
 typeattribute kpoc_charger base_typeattr_416;
 typeattribute kpoc_charger base_typeattr_417;
+typeattribute kpoc_charger base_typeattr_418;
+typeattribute kpoc_charger base_typeattr_419;
 typeattribute kpoc_charger domain;
 
 allow kpoc_charger RT_Monitor_device:chr_file r_file_perms;

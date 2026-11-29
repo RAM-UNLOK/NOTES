@@ -211,6 +211,9 @@ type sysfs_dvfsrc_devfreq, base_typeattr_242, fs_type, sysfs_type;
 # --- sysfs_dvfsrc_freq ---
 type sysfs_dvfsrc_freq, base_typeattr_242, fs_type, sysfs_type;
 
+# --- sysfs_dynamic_fault_around ---
+type sysfs_dynamic_fault_around, base_typeattr_242, fs_type, sysfs_type;
+
 # --- sysfs_eara_thermal ---
 type sysfs_eara_thermal, base_typeattr_242, fs_type, sysfs_type;
 
@@ -315,6 +318,9 @@ typeattribute sysfs_headset sysfs_type;
 typeattribute sysfs_hwrandom fs_type;
 typeattribute sysfs_hwrandom sysfs_type;
 
+# --- sysfs_io_sched ---
+typeattribute sysfs_io_sched base_typeattr_242;
+
 # --- sysfs_ion ---
 typeattribute sysfs_ion fs_type;
 typeattribute sysfs_ion sysfs_type;
@@ -346,6 +352,9 @@ typeattribute sysfs_leds sysfs_type;
 
 # --- sysfs_leds_setting ---
 type sysfs_leds_setting, base_typeattr_242, fs_type, sysfs_type;
+
+# --- sysfs_llm_target ---
+typeattribute sysfs_llm_target base_typeattr_242;
 
 # --- sysfs_logstore ---
 type sysfs_logstore, base_typeattr_242, fs_type, sysfs_type;
@@ -383,6 +392,9 @@ type sysfs_md32, base_typeattr_242, fs_type, sysfs_type;
 # --- sysfs_mdinfo ---
 type sysfs_mdinfo, base_typeattr_242, fs_type, sysfs_type;
 
+# --- sysfs_mem_fault ---
+typeattribute sysfs_mem_fault base_typeattr_242;
+
 # --- sysfs_memory ---
 type sysfs_memory, base_typeattr_242, fs_type, sysfs_type;
 
@@ -392,14 +404,23 @@ type sysfs_meta_info, base_typeattr_242, fs_type, sysfs_type;
 # --- sysfs_mi_gps_pwr ---
 type sysfs_mi_gps_pwr, base_typeattr_242, fs_type, sysfs_type;
 
+# --- sysfs_mi_memory_monitor ---
+typeattribute sysfs_mi_memory_monitor base_typeattr_242;
+
 # --- sysfs_mi_mempool ---
 type sysfs_mi_mempool, base_typeattr_242, fs_type, sysfs_type;
+
+# --- sysfs_mi_mtmr ---
+typeattribute sysfs_mi_mtmr base_typeattr_242;
 
 # --- sysfs_migt ---
 typeattribute sysfs_migt base_typeattr_242;
 
 # --- sysfs_mimdtrigger ---
 type sysfs_mimdtrigger, base_typeattr_242, fs_type, sysfs_type;
+
+# --- sysfs_mimon ---
+typeattribute sysfs_mimon base_typeattr_242;
 
 # --- sysfs_mm ---
 type sysfs_mm, base_typeattr_242, fs_type, sysfs_type;
@@ -530,6 +551,9 @@ typeattribute sysfs_rtc sysfs_type;
 
 # --- sysfs_rtmm ---
 typeattribute sysfs_rtmm base_typeattr_242;
+
+# --- sysfs_sched_ext ---
+typeattribute sysfs_sched_ext base_typeattr_242;
 
 # --- sysfs_scp ---
 type sysfs_scp, base_typeattr_242, fs_type, sysfs_type;

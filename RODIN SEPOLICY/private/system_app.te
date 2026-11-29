@@ -17,14 +17,18 @@ typeattribute system_app hypsys_ssi_client;
 typeattribute system_app mlstrustedsubject;
 
 binder_call(system_app, fdpp)
+binder_call(system_app, perfetto)
 get_prop(system_app, audio_prop)
 get_prop(system_app, config_prop)
 get_prop(system_app, force_32bit_install_prop)
 get_prop(system_app, log_prop)
+get_prop(system_app, mipatch_prop)
 get_prop(system_app, miui_sno_prop)
-get_prop(system_app, miui_tcp_tracker_prop)
+get_prop(system_app, perfobserve_prop)
 get_prop(system_app, persist_debug_prop)
+get_prop(system_app, powerinsight_prop)
 get_prop(system_app, radio_prop)
+get_prop(system_app, release_stage_prop)
 get_prop(system_app, sno_prop)
 get_prop(system_app, system_boot_reason_prop)
 get_prop(system_app, system_cit_prop)
@@ -81,6 +85,7 @@ allow system_app abreuse_prop:property_service set;
 allow system_app anr_data_file:dir { create remove_name write };
 allow system_app app_cache_optimization_file:dir rw_dir_perms;
 allow system_app app_cache_optimization_file:file create_file_perms;
+allow system_app app_data_file:file { append lock };
 allow system_app app_launch_preload_file:dir rw_dir_perms;
 allow system_app app_launch_preload_file:file create_file_perms;
 allow system_app appdomain:dir r_dir_perms;
@@ -90,7 +95,6 @@ allow system_app atomic_data_file:file { getattr open read write };
 allow system_app audio_prop:property_service set;
 allow system_app auto_test_file:dir { add_name getattr open read remove_name search write };
 allow system_app auto_test_file:file { rw_file_perms create setattr unlink };
-allow system_app block_device:dir search;
 allow system_app bluetooth:unix_stream_socket setopt;
 allow system_app bluetooth_data_file:dir search;
 allow system_app bluetooth_data_file:file read;
@@ -136,6 +140,11 @@ allow system_app dumpstate:unix_stream_socket connectto;
 allow system_app dumpstate_socket:sock_file write;
 allow system_app fdpp_service:service_manager find;
 allow system_app force_32bit_install_prop:property_service set;
+allow system_app hal_audio:memfd_file { getattr map read write };
+allow system_app hal_mtk_power:memfd_file { getattr map read write };
+allow system_app hal_power:memfd_file { getattr map read write };
+allow system_app hal_teei_ifaa:memfd_file { getattr map read write };
+allow system_app hal_teei_wechat:memfd_file { getattr map read write };
 allow system_app hwconf_data_file:dir search;
 allow system_app hwconf_data_file:file { getattr open read };
 allow system_app hypsys_ssi_default:packet_socket { getattr getopt read setopt shutdown write };
@@ -152,6 +161,11 @@ allow system_app mcd_data_file:file create_file_perms;
 allow system_app mcd_device:chr_file rw_file_perms;
 allow system_app media_rw_data_file:dir rw_dir_perms;
 allow system_app media_rw_data_file:file rw_file_perms;
+allow system_app mediaserver_tmpfs:file { getattr map open read write };
+allow system_app mi_bt_dump_data_file:dir r_dir_perms;
+allow system_app mi_bt_dump_data_file:file r_file_perms;
+allow system_app miee_app_data_file:dir create_dir_perms;
+allow system_app miee_app_data_file:file create_file_perms;
 allow system_app migt_dev:chr_file rw_file_perms;
 allow system_app migt_file:dir rw_dir_perms;
 allow system_app migt_file:file create_file_perms;
@@ -167,7 +181,6 @@ allow system_app miui_netpathoptimizer_service:service_manager find;
 allow system_app miui_pai_file:dir search;
 allow system_app miui_pai_file:file { getattr open read write };
 allow system_app miui_sno_prop:property_service set;
-allow system_app miui_tcp_tracker_prop:property_service set;
 allow system_app miui_whetstone_service:service_manager add;
 allow system_app miui_wifi_service:service_manager find;
 allow system_app miuibooster_exec:file getattr;
@@ -193,10 +206,18 @@ allow system_app offlinedb_data_file:file { append create getattr open read unli
 allow system_app offlinelog_file:dir create_dir_perms;
 allow system_app offlinelog_file:file create_file_perms;
 allow system_app osi:tcp_socket create_socket_perms_no_ioctl;
+allow system_app perfetto_configs_data_file:dir { add_name remove_name search write };
+allow system_app perfetto_configs_data_file:file { create getattr open read rename setattr unlink write };
 allow system_app perfetto_exec:file rx_file_perms;
+allow system_app perfobserve_prop:property_service set;
+allow system_app perfobserve_service:service_manager find;
+allow system_app perfobserve_traceout_data_file:dir { getattr open read remove_name rmdir search write };
+allow system_app perfobserve_traceout_data_file:file { getattr map open read unlink };
 allow system_app persist_debug_prop:property_service set;
 allow system_app pipelinecache_data_file:dir { getattr map open read search };
 allow system_app pipelinecache_data_file:file { getattr map open read };
+allow system_app pipelineinfosuploader_service:service_manager find;
+allow system_app powerinsight_service:service_manager find;
 allow system_app powerkeeper_millet_service:service_manager { add find };
 allow system_app proc:dir r_dir_perms;
 allow system_app proc_deviceinfo:file r_file_perms;
@@ -221,6 +242,8 @@ allow system_app self:netlink_socket create_socket_perms_no_ioctl;
 allow system_app shelld_exec:file getattr;
 allow system_app slave_p2p_service:service_manager find;
 allow system_app slave_wifi_service:service_manager find;
+allow system_app ssru_cpuloadrecord_data_file:dir r_dir_perms;
+allow system_app ssru_cpuloadrecord_data_file:file r_file_perms;
 allow system_app sysfs:dir r_dir_perms;
 allow system_app sysfs_bootinfo:dir search;
 allow system_app sysfs_bootinfo:file { getattr open read };
@@ -262,14 +285,15 @@ allow system_app system_server:unix_stream_socket { connectto read setopt write 
 allow system_app teei_ifaa_service:service_manager { add find };
 allow system_app theme_data_file:dir { create_dir_perms relabelfrom relabelto unlink };
 allow system_app theme_data_file:{ file lnk_file } { create_file_perms relabelfrom relabelto };
-allow system_app tmpfs:{ dir file } { getattr map open read };
+allow system_app tmpfs:dir { getattr map open read };
+allow system_app tmpfs:file { getattr map open read write };
 allow system_app tombstone_data_file:dir r_dir_perms;
 allow system_app tombstone_data_file:file { getattr read };
 allow system_app trace_data_file:dir rw_dir_perms;
 allow system_app trace_data_file:file create_file_perms;
 allow system_app trace_package_file:file rw_file_perms;
 allow system_app traced:unix_stream_socket connectto;
-allow system_app traced_consumer_socket:sock_file write;
+allow system_app traced_consumer_socket:sock_file { read write };
 allow system_app traced_enabled_prop:property_service set;
 allow system_app ufs_error_data_file:dir { add_name getattr open read remove_name rmdir search watch write };
 allow system_app ufs_error_data_file:file { create getattr open unlink write };
@@ -283,6 +307,7 @@ allow system_app vendor_sensors_log_prop:property_service set;
 allow system_app vfat:dir create_dir_perms;
 allow system_app whetstone_data_file:dir create_dir_perms;
 allow system_app whetstone_data_file:file create_file_perms;
+allow system_app whetstone_service:service_manager find;
 allow system_app wm_trace_data_file:dir rw_dir_perms;
 allow system_app wm_trace_data_file:file { rw_file_perms create setattr };
 allow system_app zygote:unix_stream_socket getopt;

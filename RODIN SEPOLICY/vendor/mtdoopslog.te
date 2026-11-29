@@ -193,6 +193,8 @@ typeattribute mtdoopslog base_typeattr_414;
 typeattribute mtdoopslog base_typeattr_415;
 typeattribute mtdoopslog base_typeattr_416;
 typeattribute mtdoopslog base_typeattr_417;
+typeattribute mtdoopslog base_typeattr_418;
+typeattribute mtdoopslog base_typeattr_419;
 
 # --- mtdoopslog_exec ---
 typeattribute mtdoopslog_exec base_typeattr_242;

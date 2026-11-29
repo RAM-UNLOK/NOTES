@@ -10,7 +10,7 @@
 # ============================================================
 
 # --- hypsys_ssi_default ---
-type hypsys_ssi_default, base_typeattr_1062, base_typeattr_1065, base_typeattr_1066, base_typeattr_1069, base_typeattr_1070, base_typeattr_1073, base_typeattr_1075, base_typeattr_1078, base_typeattr_1079, base_typeattr_1080, base_typeattr_1081, base_typeattr_1082, base_typeattr_1083, base_typeattr_1086, base_typeattr_1087, base_typeattr_1088, base_typeattr_1091, base_typeattr_1092, base_typeattr_1095, base_typeattr_1096, base_typeattr_1097, base_typeattr_1100, base_typeattr_1101, base_typeattr_1102, base_typeattr_1105, base_typeattr_1106, base_typeattr_1109, base_typeattr_1110, base_typeattr_1111, base_typeattr_1112, base_typeattr_1113, base_typeattr_1116, base_typeattr_1117, base_typeattr_1120, base_typeattr_1121, base_typeattr_1122, base_typeattr_1125, base_typeattr_1127, base_typeattr_1130, base_typeattr_1131, base_typeattr_1134, binderservicedomain, coredomain, domain, hypsys_ssi, hypsys_ssi_client, hypsys_ssi_server, mlstrustedsubject;
+type hypsys_ssi_default, base_typeattr_1177, base_typeattr_1180, base_typeattr_1181, base_typeattr_1182, base_typeattr_1185, base_typeattr_1186, base_typeattr_1187, base_typeattr_1190, base_typeattr_1191, base_typeattr_1195, base_typeattr_1198, base_typeattr_1199, base_typeattr_1200, base_typeattr_1201, base_typeattr_1202, base_typeattr_1203, base_typeattr_1204, base_typeattr_1207, base_typeattr_1208, base_typeattr_1209, base_typeattr_1210, base_typeattr_1213, base_typeattr_1214, base_typeattr_1215, base_typeattr_1218, base_typeattr_1219, base_typeattr_1220, base_typeattr_1221, base_typeattr_1224, base_typeattr_1225, base_typeattr_1226, base_typeattr_1227, base_typeattr_1230, base_typeattr_1231, base_typeattr_1232, base_typeattr_1233, base_typeattr_1236, base_typeattr_1237, base_typeattr_1238, base_typeattr_1241, base_typeattr_1242, base_typeattr_1243, base_typeattr_1244, base_typeattr_1245, base_typeattr_1246, base_typeattr_1249, base_typeattr_1250, base_typeattr_1251, base_typeattr_1254, base_typeattr_1255, base_typeattr_1256, base_typeattr_1257, base_typeattr_1258, base_typeattr_1261, base_typeattr_1262, base_typeattr_1264, base_typeattr_1265, base_typeattr_1268, base_typeattr_1269, binderservicedomain, coredomain, domain, hypsys_ssi, hypsys_ssi_client, hypsys_ssi_server, mlstrustedsubject;
 
 binder_call(hypsys_ssi_default, appdomain)
 binder_call(hypsys_ssi_default, binderservicedomain)
@@ -18,6 +18,7 @@ binder_call(hypsys_ssi_default, system_server)
 get_prop(hypsys_ssi_default, abreuse_prop)
 get_prop(hypsys_ssi_default, boot_status_prop)
 get_prop(hypsys_ssi_default, bootloader_prop)
+get_prop(hypsys_ssi_default, config_prop)
 get_prop(hypsys_ssi_default, ctl_start_prop)
 get_prop(hypsys_ssi_default, ctl_stop_prop)
 get_prop(hypsys_ssi_default, log_manager_prop)
@@ -26,7 +27,6 @@ get_prop(hypsys_ssi_default, safemode_prop)
 get_prop(hypsys_ssi_default, snapshot_prop)
 get_prop(hypsys_ssi_default, system_mtk_debug_mtk_aee_prop)
 get_prop(hypsys_ssi_default, system_prop)
-get_prop(hypsys_ssi_default, wae_prop)
 init_daemon_domain(hypsys_ssi_default)
 net_domain(hypsys_ssi_default)
 set_prop(hypsys_ssi_default, ctl_dumpstate_prop)
@@ -40,6 +40,9 @@ allow hypsys_ssi_default appdomain:process signal;
 allow hypsys_ssi_default batterystats_service:service_manager find;
 allow hypsys_ssi_default blackbox_block_device:blk_file rw_file_perms;
 allow hypsys_ssi_default block_device:dir search;
+allow hypsys_ssi_default bluetooth_data_file:dir search;
+allow hypsys_ssi_default bluetooth_logs_data_file:dir { getattr open read search };
+allow hypsys_ssi_default bluetooth_logs_data_file:file { getattr open read };
 allow hypsys_ssi_default bsp_data_log_file:dir { create_dir_perms relabelto };
 allow hypsys_ssi_default bsp_data_log_file:file create_file_perms;
 allow hypsys_ssi_default cache_file:dir { add_name create getattr open read remove_name search setattr write };
@@ -128,6 +131,10 @@ allow hypsys_ssi_default proc:dir r_dir_perms;
 allow hypsys_ssi_default proc_buddyinfo:file { open read };
 allow hypsys_ssi_default proc_cmdline:file { open read };
 allow hypsys_ssi_default proc_f2fs_status:file { getattr open read };
+allow hypsys_ssi_default proc_fs_f2fs:dir search;
+allow hypsys_ssi_default proc_fs_f2fs:file { getattr open read };
+allow hypsys_ssi_default proc_iostat_enhance:dir search;
+allow hypsys_ssi_default proc_iostat_enhance:file { getattr open read write };
 allow hypsys_ssi_default proc_meminfo:file { open read };
 allow hypsys_ssi_default proc_net_tcp_udp:file { getattr open read };
 allow hypsys_ssi_default proc_pagetypeinfo:file { open read };
@@ -141,6 +148,7 @@ allow hypsys_ssi_default proc_stat:file r_file_perms;
 allow hypsys_ssi_default proc_vmallocinfo:file { open read };
 allow hypsys_ssi_default proc_vmstat:file { open read };
 allow hypsys_ssi_default proc_zoneinfo:file { open read write };
+allow hypsys_ssi_default procfs_memory:file { getattr open read };
 allow hypsys_ssi_default property_data_file:dir r_dir_perms;
 allow hypsys_ssi_default property_data_file:file r_file_perms;
 allow hypsys_ssi_default pstorefs:dir search;
@@ -152,7 +160,7 @@ allow hypsys_ssi_default sdcardfs:file { append create getattr open read setattr
 allow hypsys_ssi_default self:capability { chown fowner fsetid net_admin net_bind_service net_raw };
 allow hypsys_ssi_default self:capability2 syslog;
 allow hypsys_ssi_default self:netlink_generic_socket { bind create getattr read setopt write };
-allow hypsys_ssi_default self:netlink_socket { bind create read write };
+allow hypsys_ssi_default self:netlink_socket { bind create read setopt shutdown write };
 allow hypsys_ssi_default self:netlink_tcpdiag_socket { create_socket_perms_no_ioctl nlmsg_read nlmsg_write };
 allow hypsys_ssi_default self:packet_socket create_socket_perms_no_ioctl;
 allow hypsys_ssi_default self:udp_socket { create ioctl };
@@ -164,6 +172,8 @@ allow hypsys_ssi_default storage_file:lnk_file read;
 allow hypsys_ssi_default su:binder { call transfer };
 allow hypsys_ssi_default surfaceflinger:process signal;
 allow hypsys_ssi_default surfaceflinger_service:service_manager find;
+allow hypsys_ssi_default sysfs_block:dir search;
+allow hypsys_ssi_default sysfs_devices_block:dir search;
 allow hypsys_ssi_default sysfs_fs_erofs:file { getattr open read write };
 allow hypsys_ssi_default sysfs_fs_f2fs:dir search;
 allow hypsys_ssi_default sysfs_fs_f2fs:file { getattr open read write };
@@ -201,9 +211,6 @@ allow hypsys_ssi_default vendor_file:dir read;
 allow hypsys_ssi_default vfat:dir create_dir_perms;
 allow hypsys_ssi_default vfat:file create_file_perms;
 allow hypsys_ssi_default vpn_management_service:service_manager find;
-allow hypsys_ssi_default wae_data_file:dir create_dir_perms;
-allow hypsys_ssi_default wae_data_file:{ file lnk_file } create_file_perms;
-allow hypsys_ssi_default wae_prop:property_service set;
 allow hypsys_ssi_default wallpaper_service:service_manager find;
 allow hypsys_ssi_default wifi_service:service_manager find;
 allow hypsys_ssi_default wificond:binder call;
@@ -218,5 +225,5 @@ allowxperm hypsys_ssi_default proc_pressure_mem:file ioctl 0x7001;
 type_transition hypsys_ssi_default netutils_wrapper_exec:process netutils_wrapper;
 
 # --- hypsys_ssi_default_exec ---
-type hypsys_ssi_default_exec, exec_type, file_type, system_file_type;
+type hypsys_ssi_default_exec, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, exec_type, file_type, system_file_type;
 

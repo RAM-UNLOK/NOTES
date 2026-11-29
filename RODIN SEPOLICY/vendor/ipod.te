@@ -193,6 +193,8 @@ typeattribute ipod base_typeattr_414;
 typeattribute ipod base_typeattr_415;
 typeattribute ipod base_typeattr_416;
 typeattribute ipod base_typeattr_417;
+typeattribute ipod base_typeattr_418;
+typeattribute ipod base_typeattr_419;
 
 # --- ipod_exec ---
 typeattribute ipod_exec base_typeattr_242;

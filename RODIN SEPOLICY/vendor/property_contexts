@@ -9,6 +9,7 @@
 init.svc.vendor.displayfeatureaidl-hal                    u:object_r:vendor_displayfeature_prop:s0
 ro.vendor.display.lastnozerobrightness.initvalue          u:object_r:vendor_displayfeature_prop:s0
 ro.vendor.init.sensor.rc                                  u:object_r:vendor_mtk_sensor_prop:s0
+vendor.mi_ric.initialized                                 u:object_r:vendor_mi_ric_prop:s0
 vendor.service.nvram_init                                 u:object_r:vendor_mtk_service_nvram_init_prop:s0
 
 # --- Kernel & Devices ---
@@ -197,6 +198,7 @@ vendor.panel.display.                                     u:object_r:vendor_fp_p
 
 # --- GPU Stack ---
 persist.vendor.debug.gpud.                                u:object_r:vendor_mtk_gpu_prop:s0
+ro.vendor.display.forceGpuOnHdrExit                       u:object_r:vendor_displayfeature_prop:s0
 vendor.debug.gpu.                                         u:object_r:vendor_mtk_gpu_prop:s0
 vendor.debug.gpud.                                        u:object_r:vendor_mtk_gpu_prop:s0
 vendor.mali.                                              u:object_r:vendor_mtk_gpu_prop:s0
@@ -290,6 +292,8 @@ persist.vendor.radio.vsim.timeout                         u:object_r:vendor_mtk_
 persist.vendor.st_nfc_ignore_modem                        u:object_r:vendor_mtk_st_nfc_ignore_modem_prop:s0
 ro.vendor.radio.                                          u:object_r:vendor_mtk_radio_prop:s0
 ro.vendor.ril.                                            u:object_r:vendor_mtk_radio_prop:s0
+ro.vendor.ril.oem.btmac                                   u:object_r:vendor_ril_oem_prop:s0
+ro.vendor.ril.oem.wifimac                                 u:object_r:vendor_ril_oem_prop:s0
 vendor.cdma.                                              u:object_r:vendor_mtk_cdma_prop:s0
 vendor.gsm.modem.vsim.capability                          u:object_r:vendor_mtk_vsim_prop:s0
 vendor.net.cdma.mdmstat                                   u:object_r:vendor_mtk_net_cdma_mdmstat_prop:s0
@@ -378,6 +382,8 @@ ro.vendor.mtk_perf_plus                                   u:object_r:vendor_mtk_
 
 # --- Power Management ---
 persist.vendor.powerhal.                                  u:object_r:vendor_mtk_powerhal_prop:s0
+persist.vendor.uniperf.debug.loglevel                     u:object_r:vendor_uniperf_debug:s0
+persist.vendor.uniperf.debug.trace                        u:object_r:vendor_uniperf_debug:s0
 ro.boot.perf_state                                        u:object_r:vendor_mtk_boot_perf_prop:s0
 vendor.mi.mpbe.perf.mode                                  u:object_r:vendor_mpbe_prop:s0
 vendor.performance.frs                                    u:object_r:vendor_mtk_frs_prop:s0
@@ -910,6 +916,8 @@ vendor.mi_ric.io.starttime                                u:object_r:vendor_mi_r
 vendor.mi_ric.io.workgap                                  u:object_r:vendor_mi_ric_prop:s0
 vendor.mi_ric.io.worktime                                 u:object_r:vendor_mi_ric_prop:s0
 vendor.mi_ric.is.valid                                    u:object_r:vendor_mi_ric_prop:s0
+vendor.mi_ric.start                                       u:object_r:vendor_mi_ric_prop:s0
+vendor.mi_ric.upload                                      u:object_r:vendor_mi_ric_prop:s0
 vendor.mi_sf.                                             u:object_r:vendor_displayfeature_prop:s0
 vendor.miface.                                            u:object_r:vendor_miface_prop:s0
 vendor.minidump.crash_reason                              u:object_r:vendor_minidump_prop:s0

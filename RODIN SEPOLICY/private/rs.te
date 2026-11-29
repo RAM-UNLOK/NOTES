@@ -14,7 +14,6 @@ typeattribute rs coredomain;
 typeattribute rs domain;
 
 allow rs mslg_app:process sigchld;
-allow rs wae_app:process sigchld;
 
 # --- rs_exec ---
 typeattribute rs_exec exec_type;

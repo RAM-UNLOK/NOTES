@@ -147,6 +147,9 @@ typeattribute debugfs_tracing_debug mlstrustedobject;
 typeattribute debugfs_tracing_instances debugfs_type;
 typeattribute debugfs_tracing_instances fs_type;
 
+# --- debugfs_tracing_instances_km ---
+typeattribute debugfs_tracing_instances_km base_typeattr_242;
+
 # --- debugfs_tracing_printk_formats ---
 typeattribute debugfs_tracing_printk_formats debugfs_type;
 typeattribute debugfs_tracing_printk_formats fs_type;

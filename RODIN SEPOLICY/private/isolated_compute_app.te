@@ -12,10 +12,13 @@
 typeattribute isolated_compute_app appdomain;
 typeattribute isolated_compute_app coredomain;
 typeattribute isolated_compute_app domain;
+typeattribute isolated_compute_app gpu_sphal_domain;
 
 hal_client_domain(isolated_compute_app, hal_allocator)
 hal_client_domain(isolated_compute_app, hal_codec2)
 allow isolated_compute_app migt_dev:chr_file rw_file_perms;
 allow isolated_compute_app migt_file:dir r_dir_perms;
 allow isolated_compute_app migt_file:file r_file_perms;
+neverallow isolated_compute_app miee_app_data_file:dir { create_dir_perms append audit_access execmod execute link map mounton quotaon relabelfrom relabelto unlink watch_mount watch_sb watch_with_perm };
+neverallow isolated_compute_app miee_app_data_file:file { create_file_perms audit_access entrypoint execmod execute execute_no_trans link mounton quotaon relabelfrom relabelto watch_mount watch_sb watch_with_perm };
 

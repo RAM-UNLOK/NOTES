@@ -195,6 +195,8 @@ typeattribute theme base_typeattr_414;
 typeattribute theme base_typeattr_415;
 typeattribute theme base_typeattr_416;
 typeattribute theme base_typeattr_417;
+typeattribute theme base_typeattr_418;
+typeattribute theme base_typeattr_419;
 
 # --- theme_userfaultfd ---
 typeattribute theme_userfaultfd base_typeattr_242;

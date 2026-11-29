@@ -15,54 +15,542 @@ typeattribute sysfs mlstrustedobject;
 typeattribute sysfs sysfs_type;
 
 # --- sysfs_HDMI_audio_extcon_state ---
-type sysfs_HDMI_audio_extcon_state, fs_type, sysfs_type;
+type sysfs_HDMI_audio_extcon_state, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_adsp ---
+typeattribute sysfs_adsp base_typeattr_1181;
+typeattribute sysfs_adsp base_typeattr_1186;
+typeattribute sysfs_adsp base_typeattr_1191;
+typeattribute sysfs_adsp base_typeattr_1199;
+typeattribute sysfs_adsp base_typeattr_1208;
+typeattribute sysfs_adsp base_typeattr_1214;
+typeattribute sysfs_adsp base_typeattr_1219;
+typeattribute sysfs_adsp base_typeattr_1225;
+typeattribute sysfs_adsp base_typeattr_1231;
+typeattribute sysfs_adsp base_typeattr_1237;
+typeattribute sysfs_adsp base_typeattr_1242;
+typeattribute sysfs_adsp base_typeattr_1250;
+typeattribute sysfs_adsp base_typeattr_1255;
+typeattribute sysfs_adsp base_typeattr_1262;
+typeattribute sysfs_adsp base_typeattr_1269;
+
+# --- sysfs_aee_enable ---
+typeattribute sysfs_aee_enable base_typeattr_1181;
+typeattribute sysfs_aee_enable base_typeattr_1186;
+typeattribute sysfs_aee_enable base_typeattr_1191;
+typeattribute sysfs_aee_enable base_typeattr_1199;
+typeattribute sysfs_aee_enable base_typeattr_1208;
+typeattribute sysfs_aee_enable base_typeattr_1214;
+typeattribute sysfs_aee_enable base_typeattr_1219;
+typeattribute sysfs_aee_enable base_typeattr_1225;
+typeattribute sysfs_aee_enable base_typeattr_1231;
+typeattribute sysfs_aee_enable base_typeattr_1237;
+typeattribute sysfs_aee_enable base_typeattr_1242;
+typeattribute sysfs_aee_enable base_typeattr_1250;
+typeattribute sysfs_aee_enable base_typeattr_1255;
+typeattribute sysfs_aee_enable base_typeattr_1262;
+typeattribute sysfs_aee_enable base_typeattr_1269;
+
+# --- sysfs_aee_encrypt ---
+typeattribute sysfs_aee_encrypt base_typeattr_1181;
+typeattribute sysfs_aee_encrypt base_typeattr_1186;
+typeattribute sysfs_aee_encrypt base_typeattr_1191;
+typeattribute sysfs_aee_encrypt base_typeattr_1199;
+typeattribute sysfs_aee_encrypt base_typeattr_1208;
+typeattribute sysfs_aee_encrypt base_typeattr_1214;
+typeattribute sysfs_aee_encrypt base_typeattr_1219;
+typeattribute sysfs_aee_encrypt base_typeattr_1225;
+typeattribute sysfs_aee_encrypt base_typeattr_1231;
+typeattribute sysfs_aee_encrypt base_typeattr_1237;
+typeattribute sysfs_aee_encrypt base_typeattr_1242;
+typeattribute sysfs_aee_encrypt base_typeattr_1250;
+typeattribute sysfs_aee_encrypt base_typeattr_1255;
+typeattribute sysfs_aee_encrypt base_typeattr_1262;
+typeattribute sysfs_aee_encrypt base_typeattr_1269;
 
 # --- sysfs_android0_usb ---
-type sysfs_android0_usb, fs_type, sysfs_type;
+type sysfs_android0_usb, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
 
 # --- sysfs_android_usb ---
 typeattribute sysfs_android_usb fs_type;
 typeattribute sysfs_android_usb sysfs_type;
 
+# --- sysfs_apusys ---
+typeattribute sysfs_apusys base_typeattr_1181;
+typeattribute sysfs_apusys base_typeattr_1186;
+typeattribute sysfs_apusys base_typeattr_1191;
+typeattribute sysfs_apusys base_typeattr_1199;
+typeattribute sysfs_apusys base_typeattr_1208;
+typeattribute sysfs_apusys base_typeattr_1214;
+typeattribute sysfs_apusys base_typeattr_1219;
+typeattribute sysfs_apusys base_typeattr_1225;
+typeattribute sysfs_apusys base_typeattr_1231;
+typeattribute sysfs_apusys base_typeattr_1237;
+typeattribute sysfs_apusys base_typeattr_1242;
+typeattribute sysfs_apusys base_typeattr_1250;
+typeattribute sysfs_apusys base_typeattr_1255;
+typeattribute sysfs_apusys base_typeattr_1262;
+typeattribute sysfs_apusys base_typeattr_1269;
+
+# --- sysfs_apusys_queue ---
+typeattribute sysfs_apusys_queue base_typeattr_1181;
+typeattribute sysfs_apusys_queue base_typeattr_1186;
+typeattribute sysfs_apusys_queue base_typeattr_1191;
+typeattribute sysfs_apusys_queue base_typeattr_1199;
+typeattribute sysfs_apusys_queue base_typeattr_1208;
+typeattribute sysfs_apusys_queue base_typeattr_1214;
+typeattribute sysfs_apusys_queue base_typeattr_1219;
+typeattribute sysfs_apusys_queue base_typeattr_1225;
+typeattribute sysfs_apusys_queue base_typeattr_1231;
+typeattribute sysfs_apusys_queue base_typeattr_1237;
+typeattribute sysfs_apusys_queue base_typeattr_1242;
+typeattribute sysfs_apusys_queue base_typeattr_1250;
+typeattribute sysfs_apusys_queue base_typeattr_1255;
+typeattribute sysfs_apusys_queue base_typeattr_1262;
+typeattribute sysfs_apusys_queue base_typeattr_1269;
+
 # --- sysfs_battery_consumption ---
-type sysfs_battery_consumption, fs_type, sysfs_type;
+type sysfs_battery_consumption, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
 
 # --- sysfs_battery_supply ---
-type sysfs_battery_supply, fs_type, sysfs_type;
+type sysfs_battery_supply, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
 
 # --- sysfs_battery_temp ---
-type sysfs_battery_temp, fs_type, sysfs_type;
+type sysfs_battery_temp, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
 
 # --- sysfs_battery_warning ---
-type sysfs_battery_warning, fs_type, sysfs_type;
+type sysfs_battery_warning, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
 
 # --- sysfs_batteryinfo ---
 typeattribute sysfs_batteryinfo fs_type;
 typeattribute sysfs_batteryinfo sysfs_type;
+
+# --- sysfs_binder_impl ---
+typeattribute sysfs_binder_impl fs_type;
+typeattribute sysfs_binder_impl sysfs_type;
+
+# --- sysfs_block ---
+typeattribute sysfs_block fs_type;
+typeattribute sysfs_block sysfs_type;
+
+# --- sysfs_blockio ---
+typeattribute sysfs_blockio base_typeattr_1181;
+typeattribute sysfs_blockio base_typeattr_1186;
+typeattribute sysfs_blockio base_typeattr_1191;
+typeattribute sysfs_blockio base_typeattr_1199;
+typeattribute sysfs_blockio base_typeattr_1208;
+typeattribute sysfs_blockio base_typeattr_1214;
+typeattribute sysfs_blockio base_typeattr_1219;
+typeattribute sysfs_blockio base_typeattr_1225;
+typeattribute sysfs_blockio base_typeattr_1231;
+typeattribute sysfs_blockio base_typeattr_1237;
+typeattribute sysfs_blockio base_typeattr_1242;
+typeattribute sysfs_blockio base_typeattr_1250;
+typeattribute sysfs_blockio base_typeattr_1255;
+typeattribute sysfs_blockio base_typeattr_1262;
+typeattribute sysfs_blockio base_typeattr_1269;
 
 # --- sysfs_bluetooth_writable ---
 typeattribute sysfs_bluetooth_writable fs_type;
 typeattribute sysfs_bluetooth_writable mlstrustedobject;
 typeattribute sysfs_bluetooth_writable sysfs_type;
 
+# --- sysfs_boot_info ---
+typeattribute sysfs_boot_info base_typeattr_1181;
+typeattribute sysfs_boot_info base_typeattr_1186;
+typeattribute sysfs_boot_info base_typeattr_1191;
+typeattribute sysfs_boot_info base_typeattr_1199;
+typeattribute sysfs_boot_info base_typeattr_1208;
+typeattribute sysfs_boot_info base_typeattr_1214;
+typeattribute sysfs_boot_info base_typeattr_1219;
+typeattribute sysfs_boot_info base_typeattr_1225;
+typeattribute sysfs_boot_info base_typeattr_1231;
+typeattribute sysfs_boot_info base_typeattr_1237;
+typeattribute sysfs_boot_info base_typeattr_1242;
+typeattribute sysfs_boot_info base_typeattr_1250;
+typeattribute sysfs_boot_info base_typeattr_1255;
+typeattribute sysfs_boot_info base_typeattr_1262;
+typeattribute sysfs_boot_info base_typeattr_1269;
+
 # --- sysfs_boot_mode ---
-type sysfs_boot_mode, fs_type, sysfs_type;
+type sysfs_boot_mode, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_boot_type ---
+typeattribute sysfs_boot_type base_typeattr_1181;
+typeattribute sysfs_boot_type base_typeattr_1186;
+typeattribute sysfs_boot_type base_typeattr_1191;
+typeattribute sysfs_boot_type base_typeattr_1199;
+typeattribute sysfs_boot_type base_typeattr_1208;
+typeattribute sysfs_boot_type base_typeattr_1214;
+typeattribute sysfs_boot_type base_typeattr_1219;
+typeattribute sysfs_boot_type base_typeattr_1225;
+typeattribute sysfs_boot_type base_typeattr_1231;
+typeattribute sysfs_boot_type base_typeattr_1237;
+typeattribute sysfs_boot_type base_typeattr_1242;
+typeattribute sysfs_boot_type base_typeattr_1250;
+typeattribute sysfs_boot_type base_typeattr_1255;
+typeattribute sysfs_boot_type base_typeattr_1262;
+typeattribute sysfs_boot_type base_typeattr_1269;
 
 # --- sysfs_bootinfo ---
-type sysfs_bootinfo, fs_type, sysfs_type;
+type sysfs_bootinfo, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_btf ---
+typeattribute sysfs_btf fs_type;
+typeattribute sysfs_btf sysfs_type;
+
+# --- sysfs_c2ps ---
+typeattribute sysfs_c2ps base_typeattr_1181;
+typeattribute sysfs_c2ps base_typeattr_1186;
+typeattribute sysfs_c2ps base_typeattr_1191;
+typeattribute sysfs_c2ps base_typeattr_1199;
+typeattribute sysfs_c2ps base_typeattr_1208;
+typeattribute sysfs_c2ps base_typeattr_1214;
+typeattribute sysfs_c2ps base_typeattr_1219;
+typeattribute sysfs_c2ps base_typeattr_1225;
+typeattribute sysfs_c2ps base_typeattr_1231;
+typeattribute sysfs_c2ps base_typeattr_1237;
+typeattribute sysfs_c2ps base_typeattr_1242;
+typeattribute sysfs_c2ps base_typeattr_1250;
+typeattribute sysfs_c2ps base_typeattr_1255;
+typeattribute sysfs_c2ps base_typeattr_1262;
+typeattribute sysfs_c2ps base_typeattr_1269;
+
+# --- sysfs_cache_ctrl ---
+typeattribute sysfs_cache_ctrl base_typeattr_1181;
+typeattribute sysfs_cache_ctrl base_typeattr_1186;
+typeattribute sysfs_cache_ctrl base_typeattr_1191;
+typeattribute sysfs_cache_ctrl base_typeattr_1199;
+typeattribute sysfs_cache_ctrl base_typeattr_1208;
+typeattribute sysfs_cache_ctrl base_typeattr_1214;
+typeattribute sysfs_cache_ctrl base_typeattr_1219;
+typeattribute sysfs_cache_ctrl base_typeattr_1225;
+typeattribute sysfs_cache_ctrl base_typeattr_1231;
+typeattribute sysfs_cache_ctrl base_typeattr_1237;
+typeattribute sysfs_cache_ctrl base_typeattr_1242;
+typeattribute sysfs_cache_ctrl base_typeattr_1250;
+typeattribute sysfs_cache_ctrl base_typeattr_1255;
+typeattribute sysfs_cache_ctrl base_typeattr_1262;
+typeattribute sysfs_cache_ctrl base_typeattr_1269;
+
+# --- sysfs_cache_status ---
+typeattribute sysfs_cache_status base_typeattr_1181;
+typeattribute sysfs_cache_status base_typeattr_1186;
+typeattribute sysfs_cache_status base_typeattr_1191;
+typeattribute sysfs_cache_status base_typeattr_1199;
+typeattribute sysfs_cache_status base_typeattr_1208;
+typeattribute sysfs_cache_status base_typeattr_1214;
+typeattribute sysfs_cache_status base_typeattr_1219;
+typeattribute sysfs_cache_status base_typeattr_1225;
+typeattribute sysfs_cache_status base_typeattr_1231;
+typeattribute sysfs_cache_status base_typeattr_1237;
+typeattribute sysfs_cache_status base_typeattr_1242;
+typeattribute sysfs_cache_status base_typeattr_1250;
+typeattribute sysfs_cache_status base_typeattr_1255;
+typeattribute sysfs_cache_status base_typeattr_1262;
+typeattribute sysfs_cache_status base_typeattr_1269;
+
+# --- sysfs_camera_max_bw ---
+typeattribute sysfs_camera_max_bw base_typeattr_1181;
+typeattribute sysfs_camera_max_bw base_typeattr_1186;
+typeattribute sysfs_camera_max_bw base_typeattr_1191;
+typeattribute sysfs_camera_max_bw base_typeattr_1199;
+typeattribute sysfs_camera_max_bw base_typeattr_1208;
+typeattribute sysfs_camera_max_bw base_typeattr_1214;
+typeattribute sysfs_camera_max_bw base_typeattr_1219;
+typeattribute sysfs_camera_max_bw base_typeattr_1225;
+typeattribute sysfs_camera_max_bw base_typeattr_1231;
+typeattribute sysfs_camera_max_bw base_typeattr_1237;
+typeattribute sysfs_camera_max_bw base_typeattr_1242;
+typeattribute sysfs_camera_max_bw base_typeattr_1250;
+typeattribute sysfs_camera_max_bw base_typeattr_1255;
+typeattribute sysfs_camera_max_bw base_typeattr_1262;
+typeattribute sysfs_camera_max_bw base_typeattr_1269;
+
+# --- sysfs_camera_max_bw_v2 ---
+typeattribute sysfs_camera_max_bw_v2 base_typeattr_1181;
+typeattribute sysfs_camera_max_bw_v2 base_typeattr_1186;
+typeattribute sysfs_camera_max_bw_v2 base_typeattr_1191;
+typeattribute sysfs_camera_max_bw_v2 base_typeattr_1199;
+typeattribute sysfs_camera_max_bw_v2 base_typeattr_1208;
+typeattribute sysfs_camera_max_bw_v2 base_typeattr_1214;
+typeattribute sysfs_camera_max_bw_v2 base_typeattr_1219;
+typeattribute sysfs_camera_max_bw_v2 base_typeattr_1225;
+typeattribute sysfs_camera_max_bw_v2 base_typeattr_1231;
+typeattribute sysfs_camera_max_bw_v2 base_typeattr_1237;
+typeattribute sysfs_camera_max_bw_v2 base_typeattr_1242;
+typeattribute sysfs_camera_max_bw_v2 base_typeattr_1250;
+typeattribute sysfs_camera_max_bw_v2 base_typeattr_1255;
+typeattribute sysfs_camera_max_bw_v2 base_typeattr_1262;
+typeattribute sysfs_camera_max_bw_v2 base_typeattr_1269;
 
 # --- sysfs_camreclaim ---
-type sysfs_camreclaim, fs_type, sysfs_type;
+type sysfs_camreclaim, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_ccb_gear ---
+typeattribute sysfs_ccb_gear base_typeattr_1181;
+typeattribute sysfs_ccb_gear base_typeattr_1186;
+typeattribute sysfs_ccb_gear base_typeattr_1191;
+typeattribute sysfs_ccb_gear base_typeattr_1199;
+typeattribute sysfs_ccb_gear base_typeattr_1208;
+typeattribute sysfs_ccb_gear base_typeattr_1214;
+typeattribute sysfs_ccb_gear base_typeattr_1219;
+typeattribute sysfs_ccb_gear base_typeattr_1225;
+typeattribute sysfs_ccb_gear base_typeattr_1231;
+typeattribute sysfs_ccb_gear base_typeattr_1237;
+typeattribute sysfs_ccb_gear base_typeattr_1242;
+typeattribute sysfs_ccb_gear base_typeattr_1250;
+typeattribute sysfs_ccb_gear base_typeattr_1255;
+typeattribute sysfs_ccb_gear base_typeattr_1262;
+typeattribute sysfs_ccb_gear base_typeattr_1269;
+
+# --- sysfs_ccci ---
+typeattribute sysfs_ccci base_typeattr_1181;
+typeattribute sysfs_ccci base_typeattr_1186;
+typeattribute sysfs_ccci base_typeattr_1191;
+typeattribute sysfs_ccci base_typeattr_1199;
+typeattribute sysfs_ccci base_typeattr_1208;
+typeattribute sysfs_ccci base_typeattr_1214;
+typeattribute sysfs_ccci base_typeattr_1219;
+typeattribute sysfs_ccci base_typeattr_1225;
+typeattribute sysfs_ccci base_typeattr_1231;
+typeattribute sysfs_ccci base_typeattr_1237;
+typeattribute sysfs_ccci base_typeattr_1242;
+typeattribute sysfs_ccci base_typeattr_1250;
+typeattribute sysfs_ccci base_typeattr_1255;
+typeattribute sysfs_ccci base_typeattr_1262;
+typeattribute sysfs_ccci base_typeattr_1269;
+
+# --- sysfs_change_rate ---
+typeattribute sysfs_change_rate base_typeattr_1181;
+typeattribute sysfs_change_rate base_typeattr_1186;
+typeattribute sysfs_change_rate base_typeattr_1191;
+typeattribute sysfs_change_rate base_typeattr_1199;
+typeattribute sysfs_change_rate base_typeattr_1208;
+typeattribute sysfs_change_rate base_typeattr_1214;
+typeattribute sysfs_change_rate base_typeattr_1219;
+typeattribute sysfs_change_rate base_typeattr_1225;
+typeattribute sysfs_change_rate base_typeattr_1231;
+typeattribute sysfs_change_rate base_typeattr_1237;
+typeattribute sysfs_change_rate base_typeattr_1242;
+typeattribute sysfs_change_rate base_typeattr_1250;
+typeattribute sysfs_change_rate base_typeattr_1255;
+typeattribute sysfs_change_rate base_typeattr_1262;
+typeattribute sysfs_change_rate base_typeattr_1269;
+
+# --- sysfs_charger_cooler ---
+typeattribute sysfs_charger_cooler base_typeattr_1181;
+typeattribute sysfs_charger_cooler base_typeattr_1186;
+typeattribute sysfs_charger_cooler base_typeattr_1191;
+typeattribute sysfs_charger_cooler base_typeattr_1199;
+typeattribute sysfs_charger_cooler base_typeattr_1208;
+typeattribute sysfs_charger_cooler base_typeattr_1214;
+typeattribute sysfs_charger_cooler base_typeattr_1219;
+typeattribute sysfs_charger_cooler base_typeattr_1225;
+typeattribute sysfs_charger_cooler base_typeattr_1231;
+typeattribute sysfs_charger_cooler base_typeattr_1237;
+typeattribute sysfs_charger_cooler base_typeattr_1242;
+typeattribute sysfs_charger_cooler base_typeattr_1250;
+typeattribute sysfs_charger_cooler base_typeattr_1255;
+typeattribute sysfs_charger_cooler base_typeattr_1262;
+typeattribute sysfs_charger_cooler base_typeattr_1269;
+
+# --- sysfs_chg2_present ---
+typeattribute sysfs_chg2_present base_typeattr_1181;
+typeattribute sysfs_chg2_present base_typeattr_1186;
+typeattribute sysfs_chg2_present base_typeattr_1191;
+typeattribute sysfs_chg2_present base_typeattr_1199;
+typeattribute sysfs_chg2_present base_typeattr_1208;
+typeattribute sysfs_chg2_present base_typeattr_1214;
+typeattribute sysfs_chg2_present base_typeattr_1219;
+typeattribute sysfs_chg2_present base_typeattr_1225;
+typeattribute sysfs_chg2_present base_typeattr_1231;
+typeattribute sysfs_chg2_present base_typeattr_1237;
+typeattribute sysfs_chg2_present base_typeattr_1242;
+typeattribute sysfs_chg2_present base_typeattr_1250;
+typeattribute sysfs_chg2_present base_typeattr_1255;
+typeattribute sysfs_chg2_present base_typeattr_1262;
+typeattribute sysfs_chg2_present base_typeattr_1269;
+
+# --- sysfs_chg_cfg ---
+typeattribute sysfs_chg_cfg base_typeattr_1181;
+typeattribute sysfs_chg_cfg base_typeattr_1186;
+typeattribute sysfs_chg_cfg base_typeattr_1191;
+typeattribute sysfs_chg_cfg base_typeattr_1199;
+typeattribute sysfs_chg_cfg base_typeattr_1208;
+typeattribute sysfs_chg_cfg base_typeattr_1214;
+typeattribute sysfs_chg_cfg base_typeattr_1219;
+typeattribute sysfs_chg_cfg base_typeattr_1225;
+typeattribute sysfs_chg_cfg base_typeattr_1231;
+typeattribute sysfs_chg_cfg base_typeattr_1237;
+typeattribute sysfs_chg_cfg base_typeattr_1242;
+typeattribute sysfs_chg_cfg base_typeattr_1250;
+typeattribute sysfs_chg_cfg base_typeattr_1255;
+typeattribute sysfs_chg_cfg base_typeattr_1262;
+typeattribute sysfs_chg_cfg base_typeattr_1269;
+
+# --- sysfs_chip_vendor ---
+typeattribute sysfs_chip_vendor base_typeattr_1181;
+typeattribute sysfs_chip_vendor base_typeattr_1186;
+typeattribute sysfs_chip_vendor base_typeattr_1191;
+typeattribute sysfs_chip_vendor base_typeattr_1199;
+typeattribute sysfs_chip_vendor base_typeattr_1208;
+typeattribute sysfs_chip_vendor base_typeattr_1214;
+typeattribute sysfs_chip_vendor base_typeattr_1219;
+typeattribute sysfs_chip_vendor base_typeattr_1225;
+typeattribute sysfs_chip_vendor base_typeattr_1231;
+typeattribute sysfs_chip_vendor base_typeattr_1237;
+typeattribute sysfs_chip_vendor base_typeattr_1242;
+typeattribute sysfs_chip_vendor base_typeattr_1250;
+typeattribute sysfs_chip_vendor base_typeattr_1255;
+typeattribute sysfs_chip_vendor base_typeattr_1262;
+typeattribute sysfs_chip_vendor base_typeattr_1269;
+
+# --- sysfs_chipid ---
+typeattribute sysfs_chipid base_typeattr_1181;
+typeattribute sysfs_chipid base_typeattr_1186;
+typeattribute sysfs_chipid base_typeattr_1191;
+typeattribute sysfs_chipid base_typeattr_1199;
+typeattribute sysfs_chipid base_typeattr_1208;
+typeattribute sysfs_chipid base_typeattr_1214;
+typeattribute sysfs_chipid base_typeattr_1219;
+typeattribute sysfs_chipid base_typeattr_1225;
+typeattribute sysfs_chipid base_typeattr_1231;
+typeattribute sysfs_chipid base_typeattr_1237;
+typeattribute sysfs_chipid base_typeattr_1242;
+typeattribute sysfs_chipid base_typeattr_1250;
+typeattribute sysfs_chipid base_typeattr_1255;
+typeattribute sysfs_chipid base_typeattr_1262;
+typeattribute sysfs_chipid base_typeattr_1269;
+
+# --- sysfs_cm_mgr ---
+typeattribute sysfs_cm_mgr base_typeattr_1181;
+typeattribute sysfs_cm_mgr base_typeattr_1186;
+typeattribute sysfs_cm_mgr base_typeattr_1191;
+typeattribute sysfs_cm_mgr base_typeattr_1199;
+typeattribute sysfs_cm_mgr base_typeattr_1208;
+typeattribute sysfs_cm_mgr base_typeattr_1214;
+typeattribute sysfs_cm_mgr base_typeattr_1219;
+typeattribute sysfs_cm_mgr base_typeattr_1225;
+typeattribute sysfs_cm_mgr base_typeattr_1231;
+typeattribute sysfs_cm_mgr base_typeattr_1237;
+typeattribute sysfs_cm_mgr base_typeattr_1242;
+typeattribute sysfs_cm_mgr base_typeattr_1250;
+typeattribute sysfs_cm_mgr base_typeattr_1255;
+typeattribute sysfs_cm_mgr base_typeattr_1262;
+typeattribute sysfs_cm_mgr base_typeattr_1269;
 
 # --- sysfs_cma ---
 typeattribute sysfs_cma fs_type;
 typeattribute sysfs_cma sysfs_type;
 
+# --- sysfs_comport_type ---
+typeattribute sysfs_comport_type base_typeattr_1181;
+typeattribute sysfs_comport_type base_typeattr_1186;
+typeattribute sysfs_comport_type base_typeattr_1191;
+typeattribute sysfs_comport_type base_typeattr_1199;
+typeattribute sysfs_comport_type base_typeattr_1208;
+typeattribute sysfs_comport_type base_typeattr_1214;
+typeattribute sysfs_comport_type base_typeattr_1219;
+typeattribute sysfs_comport_type base_typeattr_1225;
+typeattribute sysfs_comport_type base_typeattr_1231;
+typeattribute sysfs_comport_type base_typeattr_1237;
+typeattribute sysfs_comport_type base_typeattr_1242;
+typeattribute sysfs_comport_type base_typeattr_1250;
+typeattribute sysfs_comport_type base_typeattr_1255;
+typeattribute sysfs_comport_type base_typeattr_1262;
+typeattribute sysfs_comport_type base_typeattr_1269;
+
+# --- sysfs_concurrency_scenario ---
+typeattribute sysfs_concurrency_scenario base_typeattr_1181;
+typeattribute sysfs_concurrency_scenario base_typeattr_1186;
+typeattribute sysfs_concurrency_scenario base_typeattr_1191;
+typeattribute sysfs_concurrency_scenario base_typeattr_1199;
+typeattribute sysfs_concurrency_scenario base_typeattr_1208;
+typeattribute sysfs_concurrency_scenario base_typeattr_1214;
+typeattribute sysfs_concurrency_scenario base_typeattr_1219;
+typeattribute sysfs_concurrency_scenario base_typeattr_1225;
+typeattribute sysfs_concurrency_scenario base_typeattr_1231;
+typeattribute sysfs_concurrency_scenario base_typeattr_1237;
+typeattribute sysfs_concurrency_scenario base_typeattr_1242;
+typeattribute sysfs_concurrency_scenario base_typeattr_1250;
+typeattribute sysfs_concurrency_scenario base_typeattr_1255;
+typeattribute sysfs_concurrency_scenario base_typeattr_1262;
+typeattribute sysfs_concurrency_scenario base_typeattr_1269;
+
 # --- sysfs_cpu0maxfreq ---
-type sysfs_cpu0maxfreq, fs_type, sysfs_type;
+type sysfs_cpu0maxfreq, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_cpu_map ---
+typeattribute sysfs_cpu_map base_typeattr_1181;
+typeattribute sysfs_cpu_map base_typeattr_1186;
+typeattribute sysfs_cpu_map base_typeattr_1191;
+typeattribute sysfs_cpu_map base_typeattr_1199;
+typeattribute sysfs_cpu_map base_typeattr_1208;
+typeattribute sysfs_cpu_map base_typeattr_1214;
+typeattribute sysfs_cpu_map base_typeattr_1219;
+typeattribute sysfs_cpu_map base_typeattr_1225;
+typeattribute sysfs_cpu_map base_typeattr_1231;
+typeattribute sysfs_cpu_map base_typeattr_1237;
+typeattribute sysfs_cpu_map base_typeattr_1242;
+typeattribute sysfs_cpu_map base_typeattr_1250;
+typeattribute sysfs_cpu_map base_typeattr_1255;
+typeattribute sysfs_cpu_map base_typeattr_1262;
+typeattribute sysfs_cpu_map base_typeattr_1269;
 
 # --- sysfs_damon ---
-type sysfs_damon, fs_type, sysfs_type;
+type sysfs_damon, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_dcm ---
+typeattribute sysfs_dcm base_typeattr_1181;
+typeattribute sysfs_dcm base_typeattr_1186;
+typeattribute sysfs_dcm base_typeattr_1191;
+typeattribute sysfs_dcm base_typeattr_1199;
+typeattribute sysfs_dcm base_typeattr_1208;
+typeattribute sysfs_dcm base_typeattr_1214;
+typeattribute sysfs_dcm base_typeattr_1219;
+typeattribute sysfs_dcm base_typeattr_1225;
+typeattribute sysfs_dcm base_typeattr_1231;
+typeattribute sysfs_dcm base_typeattr_1237;
+typeattribute sysfs_dcm base_typeattr_1242;
+typeattribute sysfs_dcm base_typeattr_1250;
+typeattribute sysfs_dcm base_typeattr_1255;
+typeattribute sysfs_dcm base_typeattr_1262;
+typeattribute sysfs_dcm base_typeattr_1269;
+
+# --- sysfs_dcs ---
+typeattribute sysfs_dcs base_typeattr_1181;
+typeattribute sysfs_dcs base_typeattr_1186;
+typeattribute sysfs_dcs base_typeattr_1191;
+typeattribute sysfs_dcs base_typeattr_1199;
+typeattribute sysfs_dcs base_typeattr_1208;
+typeattribute sysfs_dcs base_typeattr_1214;
+typeattribute sysfs_dcs base_typeattr_1219;
+typeattribute sysfs_dcs base_typeattr_1225;
+typeattribute sysfs_dcs base_typeattr_1231;
+typeattribute sysfs_dcs base_typeattr_1237;
+typeattribute sysfs_dcs base_typeattr_1242;
+typeattribute sysfs_dcs base_typeattr_1250;
+typeattribute sysfs_dcs base_typeattr_1255;
+typeattribute sysfs_dcs base_typeattr_1262;
+typeattribute sysfs_dcs base_typeattr_1269;
+
+# --- sysfs_dcxo ---
+typeattribute sysfs_dcxo base_typeattr_1181;
+typeattribute sysfs_dcxo base_typeattr_1186;
+typeattribute sysfs_dcxo base_typeattr_1191;
+typeattribute sysfs_dcxo base_typeattr_1199;
+typeattribute sysfs_dcxo base_typeattr_1208;
+typeattribute sysfs_dcxo base_typeattr_1214;
+typeattribute sysfs_dcxo base_typeattr_1219;
+typeattribute sysfs_dcxo base_typeattr_1225;
+typeattribute sysfs_dcxo base_typeattr_1231;
+typeattribute sysfs_dcxo base_typeattr_1237;
+typeattribute sysfs_dcxo base_typeattr_1242;
+typeattribute sysfs_dcxo base_typeattr_1250;
+typeattribute sysfs_dcxo base_typeattr_1255;
+typeattribute sysfs_dcxo base_typeattr_1262;
+typeattribute sysfs_dcxo base_typeattr_1269;
 
 # --- sysfs_devfreq_cur ---
 typeattribute sysfs_devfreq_cur fs_type;
@@ -71,6 +559,23 @@ typeattribute sysfs_devfreq_cur sysfs_type;
 # --- sysfs_devfreq_dir ---
 typeattribute sysfs_devfreq_dir fs_type;
 typeattribute sysfs_devfreq_dir sysfs_type;
+
+# --- sysfs_device_tree_model ---
+typeattribute sysfs_device_tree_model base_typeattr_1181;
+typeattribute sysfs_device_tree_model base_typeattr_1186;
+typeattribute sysfs_device_tree_model base_typeattr_1191;
+typeattribute sysfs_device_tree_model base_typeattr_1199;
+typeattribute sysfs_device_tree_model base_typeattr_1208;
+typeattribute sysfs_device_tree_model base_typeattr_1214;
+typeattribute sysfs_device_tree_model base_typeattr_1219;
+typeattribute sysfs_device_tree_model base_typeattr_1225;
+typeattribute sysfs_device_tree_model base_typeattr_1231;
+typeattribute sysfs_device_tree_model base_typeattr_1237;
+typeattribute sysfs_device_tree_model base_typeattr_1242;
+typeattribute sysfs_device_tree_model base_typeattr_1250;
+typeattribute sysfs_device_tree_model base_typeattr_1255;
+typeattribute sysfs_device_tree_model base_typeattr_1262;
+typeattribute sysfs_device_tree_model base_typeattr_1269;
 
 # --- sysfs_devices_block ---
 typeattribute sysfs_devices_block fs_type;
@@ -84,8 +589,42 @@ typeattribute sysfs_devices_cs_etm sysfs_type;
 typeattribute sysfs_devices_system_cpu fs_type;
 typeattribute sysfs_devices_system_cpu sysfs_type;
 
+# --- sysfs_devinfo ---
+typeattribute sysfs_devinfo base_typeattr_1181;
+typeattribute sysfs_devinfo base_typeattr_1186;
+typeattribute sysfs_devinfo base_typeattr_1191;
+typeattribute sysfs_devinfo base_typeattr_1199;
+typeattribute sysfs_devinfo base_typeattr_1208;
+typeattribute sysfs_devinfo base_typeattr_1214;
+typeattribute sysfs_devinfo base_typeattr_1219;
+typeattribute sysfs_devinfo base_typeattr_1225;
+typeattribute sysfs_devinfo base_typeattr_1231;
+typeattribute sysfs_devinfo base_typeattr_1237;
+typeattribute sysfs_devinfo base_typeattr_1242;
+typeattribute sysfs_devinfo base_typeattr_1250;
+typeattribute sysfs_devinfo base_typeattr_1255;
+typeattribute sysfs_devinfo base_typeattr_1262;
+typeattribute sysfs_devinfo base_typeattr_1269;
+
 # --- sysfs_dis_nafg ---
-type sysfs_dis_nafg, fs_type, sysfs_type;
+type sysfs_dis_nafg, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_disp_plat_dbg ---
+typeattribute sysfs_disp_plat_dbg base_typeattr_1181;
+typeattribute sysfs_disp_plat_dbg base_typeattr_1186;
+typeattribute sysfs_disp_plat_dbg base_typeattr_1191;
+typeattribute sysfs_disp_plat_dbg base_typeattr_1199;
+typeattribute sysfs_disp_plat_dbg base_typeattr_1208;
+typeattribute sysfs_disp_plat_dbg base_typeattr_1214;
+typeattribute sysfs_disp_plat_dbg base_typeattr_1219;
+typeattribute sysfs_disp_plat_dbg base_typeattr_1225;
+typeattribute sysfs_disp_plat_dbg base_typeattr_1231;
+typeattribute sysfs_disp_plat_dbg base_typeattr_1237;
+typeattribute sysfs_disp_plat_dbg base_typeattr_1242;
+typeattribute sysfs_disp_plat_dbg base_typeattr_1250;
+typeattribute sysfs_disp_plat_dbg base_typeattr_1255;
+typeattribute sysfs_disp_plat_dbg base_typeattr_1262;
+typeattribute sysfs_disp_plat_dbg base_typeattr_1269;
 
 # --- sysfs_dm ---
 typeattribute sysfs_dm fs_type;
@@ -100,11 +639,28 @@ typeattribute sysfs_dma_heap fs_type;
 typeattribute sysfs_dma_heap sysfs_type;
 
 # --- sysfs_dmabuf ---
-type sysfs_dmabuf, fs_type, sysfs_type;
+type sysfs_dmabuf, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
 
 # --- sysfs_dmabuf_stats ---
 typeattribute sysfs_dmabuf_stats fs_type;
 typeattribute sysfs_dmabuf_stats sysfs_type;
+
+# --- sysfs_dpswitch ---
+typeattribute sysfs_dpswitch base_typeattr_1181;
+typeattribute sysfs_dpswitch base_typeattr_1186;
+typeattribute sysfs_dpswitch base_typeattr_1191;
+typeattribute sysfs_dpswitch base_typeattr_1199;
+typeattribute sysfs_dpswitch base_typeattr_1208;
+typeattribute sysfs_dpswitch base_typeattr_1214;
+typeattribute sysfs_dpswitch base_typeattr_1219;
+typeattribute sysfs_dpswitch base_typeattr_1225;
+typeattribute sysfs_dpswitch base_typeattr_1231;
+typeattribute sysfs_dpswitch base_typeattr_1237;
+typeattribute sysfs_dpswitch base_typeattr_1242;
+typeattribute sysfs_dpswitch base_typeattr_1250;
+typeattribute sysfs_dpswitch base_typeattr_1255;
+typeattribute sysfs_dpswitch base_typeattr_1262;
+typeattribute sysfs_dpswitch base_typeattr_1269;
 
 # --- sysfs_dt_avf ---
 typeattribute sysfs_dt_avf fs_type;
@@ -114,22 +670,294 @@ typeattribute sysfs_dt_avf sysfs_type;
 typeattribute sysfs_dt_firmware_android fs_type;
 typeattribute sysfs_dt_firmware_android sysfs_type;
 
+# --- sysfs_dvfsrc_dbg ---
+typeattribute sysfs_dvfsrc_dbg base_typeattr_1181;
+typeattribute sysfs_dvfsrc_dbg base_typeattr_1186;
+typeattribute sysfs_dvfsrc_dbg base_typeattr_1191;
+typeattribute sysfs_dvfsrc_dbg base_typeattr_1199;
+typeattribute sysfs_dvfsrc_dbg base_typeattr_1208;
+typeattribute sysfs_dvfsrc_dbg base_typeattr_1214;
+typeattribute sysfs_dvfsrc_dbg base_typeattr_1219;
+typeattribute sysfs_dvfsrc_dbg base_typeattr_1225;
+typeattribute sysfs_dvfsrc_dbg base_typeattr_1231;
+typeattribute sysfs_dvfsrc_dbg base_typeattr_1237;
+typeattribute sysfs_dvfsrc_dbg base_typeattr_1242;
+typeattribute sysfs_dvfsrc_dbg base_typeattr_1250;
+typeattribute sysfs_dvfsrc_dbg base_typeattr_1255;
+typeattribute sysfs_dvfsrc_dbg base_typeattr_1262;
+typeattribute sysfs_dvfsrc_dbg base_typeattr_1269;
+
+# --- sysfs_dvfsrc_devfreq ---
+typeattribute sysfs_dvfsrc_devfreq base_typeattr_1181;
+typeattribute sysfs_dvfsrc_devfreq base_typeattr_1186;
+typeattribute sysfs_dvfsrc_devfreq base_typeattr_1191;
+typeattribute sysfs_dvfsrc_devfreq base_typeattr_1199;
+typeattribute sysfs_dvfsrc_devfreq base_typeattr_1208;
+typeattribute sysfs_dvfsrc_devfreq base_typeattr_1214;
+typeattribute sysfs_dvfsrc_devfreq base_typeattr_1219;
+typeattribute sysfs_dvfsrc_devfreq base_typeattr_1225;
+typeattribute sysfs_dvfsrc_devfreq base_typeattr_1231;
+typeattribute sysfs_dvfsrc_devfreq base_typeattr_1237;
+typeattribute sysfs_dvfsrc_devfreq base_typeattr_1242;
+typeattribute sysfs_dvfsrc_devfreq base_typeattr_1250;
+typeattribute sysfs_dvfsrc_devfreq base_typeattr_1255;
+typeattribute sysfs_dvfsrc_devfreq base_typeattr_1262;
+typeattribute sysfs_dvfsrc_devfreq base_typeattr_1269;
+
+# --- sysfs_dvfsrc_freq ---
+typeattribute sysfs_dvfsrc_freq base_typeattr_1181;
+typeattribute sysfs_dvfsrc_freq base_typeattr_1186;
+typeattribute sysfs_dvfsrc_freq base_typeattr_1191;
+typeattribute sysfs_dvfsrc_freq base_typeattr_1199;
+typeattribute sysfs_dvfsrc_freq base_typeattr_1208;
+typeattribute sysfs_dvfsrc_freq base_typeattr_1214;
+typeattribute sysfs_dvfsrc_freq base_typeattr_1219;
+typeattribute sysfs_dvfsrc_freq base_typeattr_1225;
+typeattribute sysfs_dvfsrc_freq base_typeattr_1231;
+typeattribute sysfs_dvfsrc_freq base_typeattr_1237;
+typeattribute sysfs_dvfsrc_freq base_typeattr_1242;
+typeattribute sysfs_dvfsrc_freq base_typeattr_1250;
+typeattribute sysfs_dvfsrc_freq base_typeattr_1255;
+typeattribute sysfs_dvfsrc_freq base_typeattr_1262;
+typeattribute sysfs_dvfsrc_freq base_typeattr_1269;
+
+# --- sysfs_dynamic_fault_around ---
+typeattribute sysfs_dynamic_fault_around base_typeattr_1181;
+typeattribute sysfs_dynamic_fault_around base_typeattr_1186;
+typeattribute sysfs_dynamic_fault_around base_typeattr_1191;
+typeattribute sysfs_dynamic_fault_around base_typeattr_1199;
+typeattribute sysfs_dynamic_fault_around base_typeattr_1208;
+typeattribute sysfs_dynamic_fault_around base_typeattr_1214;
+typeattribute sysfs_dynamic_fault_around base_typeattr_1219;
+typeattribute sysfs_dynamic_fault_around base_typeattr_1225;
+typeattribute sysfs_dynamic_fault_around base_typeattr_1231;
+typeattribute sysfs_dynamic_fault_around base_typeattr_1237;
+typeattribute sysfs_dynamic_fault_around base_typeattr_1242;
+typeattribute sysfs_dynamic_fault_around base_typeattr_1250;
+typeattribute sysfs_dynamic_fault_around base_typeattr_1255;
+typeattribute sysfs_dynamic_fault_around base_typeattr_1262;
+typeattribute sysfs_dynamic_fault_around base_typeattr_1269;
+
+# --- sysfs_eara_thermal ---
+typeattribute sysfs_eara_thermal base_typeattr_1181;
+typeattribute sysfs_eara_thermal base_typeattr_1186;
+typeattribute sysfs_eara_thermal base_typeattr_1191;
+typeattribute sysfs_eara_thermal base_typeattr_1199;
+typeattribute sysfs_eara_thermal base_typeattr_1208;
+typeattribute sysfs_eara_thermal base_typeattr_1214;
+typeattribute sysfs_eara_thermal base_typeattr_1219;
+typeattribute sysfs_eara_thermal base_typeattr_1225;
+typeattribute sysfs_eara_thermal base_typeattr_1231;
+typeattribute sysfs_eara_thermal base_typeattr_1237;
+typeattribute sysfs_eara_thermal base_typeattr_1242;
+typeattribute sysfs_eara_thermal base_typeattr_1250;
+typeattribute sysfs_eara_thermal base_typeattr_1255;
+typeattribute sysfs_eara_thermal base_typeattr_1262;
+typeattribute sysfs_eara_thermal base_typeattr_1269;
+
+# --- sysfs_edpswitch ---
+typeattribute sysfs_edpswitch base_typeattr_1181;
+typeattribute sysfs_edpswitch base_typeattr_1186;
+typeattribute sysfs_edpswitch base_typeattr_1191;
+typeattribute sysfs_edpswitch base_typeattr_1199;
+typeattribute sysfs_edpswitch base_typeattr_1208;
+typeattribute sysfs_edpswitch base_typeattr_1214;
+typeattribute sysfs_edpswitch base_typeattr_1219;
+typeattribute sysfs_edpswitch base_typeattr_1225;
+typeattribute sysfs_edpswitch base_typeattr_1231;
+typeattribute sysfs_edpswitch base_typeattr_1237;
+typeattribute sysfs_edpswitch base_typeattr_1242;
+typeattribute sysfs_edpswitch base_typeattr_1250;
+typeattribute sysfs_edpswitch base_typeattr_1255;
+typeattribute sysfs_edpswitch base_typeattr_1262;
+typeattribute sysfs_edpswitch base_typeattr_1269;
+
+# --- sysfs_emi_ctrl_concurrency_scenario ---
+typeattribute sysfs_emi_ctrl_concurrency_scenario base_typeattr_1181;
+typeattribute sysfs_emi_ctrl_concurrency_scenario base_typeattr_1186;
+typeattribute sysfs_emi_ctrl_concurrency_scenario base_typeattr_1191;
+typeattribute sysfs_emi_ctrl_concurrency_scenario base_typeattr_1199;
+typeattribute sysfs_emi_ctrl_concurrency_scenario base_typeattr_1208;
+typeattribute sysfs_emi_ctrl_concurrency_scenario base_typeattr_1214;
+typeattribute sysfs_emi_ctrl_concurrency_scenario base_typeattr_1219;
+typeattribute sysfs_emi_ctrl_concurrency_scenario base_typeattr_1225;
+typeattribute sysfs_emi_ctrl_concurrency_scenario base_typeattr_1231;
+typeattribute sysfs_emi_ctrl_concurrency_scenario base_typeattr_1237;
+typeattribute sysfs_emi_ctrl_concurrency_scenario base_typeattr_1242;
+typeattribute sysfs_emi_ctrl_concurrency_scenario base_typeattr_1250;
+typeattribute sysfs_emi_ctrl_concurrency_scenario base_typeattr_1255;
+typeattribute sysfs_emi_ctrl_concurrency_scenario base_typeattr_1262;
+typeattribute sysfs_emi_ctrl_concurrency_scenario base_typeattr_1269;
+
+# --- sysfs_emiisu ---
+typeattribute sysfs_emiisu base_typeattr_1181;
+typeattribute sysfs_emiisu base_typeattr_1186;
+typeattribute sysfs_emiisu base_typeattr_1191;
+typeattribute sysfs_emiisu base_typeattr_1199;
+typeattribute sysfs_emiisu base_typeattr_1208;
+typeattribute sysfs_emiisu base_typeattr_1214;
+typeattribute sysfs_emiisu base_typeattr_1219;
+typeattribute sysfs_emiisu base_typeattr_1225;
+typeattribute sysfs_emiisu base_typeattr_1231;
+typeattribute sysfs_emiisu base_typeattr_1237;
+typeattribute sysfs_emiisu base_typeattr_1242;
+typeattribute sysfs_emiisu base_typeattr_1250;
+typeattribute sysfs_emiisu base_typeattr_1255;
+typeattribute sysfs_emiisu base_typeattr_1262;
+typeattribute sysfs_emiisu base_typeattr_1269;
+
+# --- sysfs_execstate ---
+typeattribute sysfs_execstate base_typeattr_1181;
+typeattribute sysfs_execstate base_typeattr_1186;
+typeattribute sysfs_execstate base_typeattr_1191;
+typeattribute sysfs_execstate base_typeattr_1199;
+typeattribute sysfs_execstate base_typeattr_1208;
+typeattribute sysfs_execstate base_typeattr_1214;
+typeattribute sysfs_execstate base_typeattr_1219;
+typeattribute sysfs_execstate base_typeattr_1225;
+typeattribute sysfs_execstate base_typeattr_1231;
+typeattribute sysfs_execstate base_typeattr_1237;
+typeattribute sysfs_execstate base_typeattr_1242;
+typeattribute sysfs_execstate base_typeattr_1250;
+typeattribute sysfs_execstate base_typeattr_1255;
+typeattribute sysfs_execstate base_typeattr_1262;
+typeattribute sysfs_execstate base_typeattr_1269;
+
+# --- sysfs_ext4_disable_barrier ---
+typeattribute sysfs_ext4_disable_barrier base_typeattr_1181;
+typeattribute sysfs_ext4_disable_barrier base_typeattr_1186;
+typeattribute sysfs_ext4_disable_barrier base_typeattr_1191;
+typeattribute sysfs_ext4_disable_barrier base_typeattr_1199;
+typeattribute sysfs_ext4_disable_barrier base_typeattr_1208;
+typeattribute sysfs_ext4_disable_barrier base_typeattr_1214;
+typeattribute sysfs_ext4_disable_barrier base_typeattr_1219;
+typeattribute sysfs_ext4_disable_barrier base_typeattr_1225;
+typeattribute sysfs_ext4_disable_barrier base_typeattr_1231;
+typeattribute sysfs_ext4_disable_barrier base_typeattr_1237;
+typeattribute sysfs_ext4_disable_barrier base_typeattr_1242;
+typeattribute sysfs_ext4_disable_barrier base_typeattr_1250;
+typeattribute sysfs_ext4_disable_barrier base_typeattr_1255;
+typeattribute sysfs_ext4_disable_barrier base_typeattr_1262;
+typeattribute sysfs_ext4_disable_barrier base_typeattr_1269;
+
 # --- sysfs_extcon ---
 typeattribute sysfs_extcon fs_type;
 typeattribute sysfs_extcon sysfs_type;
 
+# --- sysfs_extdev ---
+typeattribute sysfs_extdev base_typeattr_1181;
+typeattribute sysfs_extdev base_typeattr_1186;
+typeattribute sysfs_extdev base_typeattr_1191;
+typeattribute sysfs_extdev base_typeattr_1199;
+typeattribute sysfs_extdev base_typeattr_1208;
+typeattribute sysfs_extdev base_typeattr_1214;
+typeattribute sysfs_extdev base_typeattr_1219;
+typeattribute sysfs_extdev base_typeattr_1225;
+typeattribute sysfs_extdev base_typeattr_1231;
+typeattribute sysfs_extdev base_typeattr_1237;
+typeattribute sysfs_extdev base_typeattr_1242;
+typeattribute sysfs_extdev base_typeattr_1250;
+typeattribute sysfs_extdev base_typeattr_1255;
+typeattribute sysfs_extdev base_typeattr_1262;
+typeattribute sysfs_extdev base_typeattr_1269;
+
+# --- sysfs_f0_value ---
+typeattribute sysfs_f0_value base_typeattr_1181;
+typeattribute sysfs_f0_value base_typeattr_1186;
+typeattribute sysfs_f0_value base_typeattr_1191;
+typeattribute sysfs_f0_value base_typeattr_1199;
+typeattribute sysfs_f0_value base_typeattr_1208;
+typeattribute sysfs_f0_value base_typeattr_1214;
+typeattribute sysfs_f0_value base_typeattr_1219;
+typeattribute sysfs_f0_value base_typeattr_1225;
+typeattribute sysfs_f0_value base_typeattr_1231;
+typeattribute sysfs_f0_value base_typeattr_1237;
+typeattribute sysfs_f0_value base_typeattr_1242;
+typeattribute sysfs_f0_value base_typeattr_1250;
+typeattribute sysfs_f0_value base_typeattr_1255;
+typeattribute sysfs_f0_value base_typeattr_1262;
+typeattribute sysfs_f0_value base_typeattr_1269;
+
+# --- sysfs_fbt_cpu ---
+typeattribute sysfs_fbt_cpu base_typeattr_1181;
+typeattribute sysfs_fbt_cpu base_typeattr_1186;
+typeattribute sysfs_fbt_cpu base_typeattr_1191;
+typeattribute sysfs_fbt_cpu base_typeattr_1199;
+typeattribute sysfs_fbt_cpu base_typeattr_1208;
+typeattribute sysfs_fbt_cpu base_typeattr_1214;
+typeattribute sysfs_fbt_cpu base_typeattr_1219;
+typeattribute sysfs_fbt_cpu base_typeattr_1225;
+typeattribute sysfs_fbt_cpu base_typeattr_1231;
+typeattribute sysfs_fbt_cpu base_typeattr_1237;
+typeattribute sysfs_fbt_cpu base_typeattr_1242;
+typeattribute sysfs_fbt_cpu base_typeattr_1250;
+typeattribute sysfs_fbt_cpu base_typeattr_1255;
+typeattribute sysfs_fbt_cpu base_typeattr_1262;
+typeattribute sysfs_fbt_cpu base_typeattr_1269;
+
+# --- sysfs_fbt_fteh ---
+typeattribute sysfs_fbt_fteh base_typeattr_1181;
+typeattribute sysfs_fbt_fteh base_typeattr_1186;
+typeattribute sysfs_fbt_fteh base_typeattr_1191;
+typeattribute sysfs_fbt_fteh base_typeattr_1199;
+typeattribute sysfs_fbt_fteh base_typeattr_1208;
+typeattribute sysfs_fbt_fteh base_typeattr_1214;
+typeattribute sysfs_fbt_fteh base_typeattr_1219;
+typeattribute sysfs_fbt_fteh base_typeattr_1225;
+typeattribute sysfs_fbt_fteh base_typeattr_1231;
+typeattribute sysfs_fbt_fteh base_typeattr_1237;
+typeattribute sysfs_fbt_fteh base_typeattr_1242;
+typeattribute sysfs_fbt_fteh base_typeattr_1250;
+typeattribute sysfs_fbt_fteh base_typeattr_1255;
+typeattribute sysfs_fbt_fteh base_typeattr_1262;
+typeattribute sysfs_fbt_fteh base_typeattr_1269;
+
 # --- sysfs_fg_disable ---
-type sysfs_fg_disable, fs_type, sysfs_type;
+type sysfs_fg_disable, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
 
 # --- sysfs_firmware_acpi_tables ---
 typeattribute sysfs_firmware_acpi_tables fs_type;
 typeattribute sysfs_firmware_acpi_tables sysfs_type;
 
+# --- sysfs_fps ---
+typeattribute sysfs_fps base_typeattr_1181;
+typeattribute sysfs_fps base_typeattr_1186;
+typeattribute sysfs_fps base_typeattr_1191;
+typeattribute sysfs_fps base_typeattr_1199;
+typeattribute sysfs_fps base_typeattr_1208;
+typeattribute sysfs_fps base_typeattr_1214;
+typeattribute sysfs_fps base_typeattr_1219;
+typeattribute sysfs_fps base_typeattr_1225;
+typeattribute sysfs_fps base_typeattr_1231;
+typeattribute sysfs_fps base_typeattr_1237;
+typeattribute sysfs_fps base_typeattr_1242;
+typeattribute sysfs_fps base_typeattr_1250;
+typeattribute sysfs_fps base_typeattr_1255;
+typeattribute sysfs_fps base_typeattr_1262;
+typeattribute sysfs_fps base_typeattr_1269;
+
 # --- sysfs_fpsgo ---
-type sysfs_fpsgo, fs_type, sysfs_type;
+type sysfs_fpsgo, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_fs_chg_file ---
+typeattribute sysfs_fs_chg_file base_typeattr_1181;
+typeattribute sysfs_fs_chg_file base_typeattr_1186;
+typeattribute sysfs_fs_chg_file base_typeattr_1191;
+typeattribute sysfs_fs_chg_file base_typeattr_1199;
+typeattribute sysfs_fs_chg_file base_typeattr_1208;
+typeattribute sysfs_fs_chg_file base_typeattr_1214;
+typeattribute sysfs_fs_chg_file base_typeattr_1219;
+typeattribute sysfs_fs_chg_file base_typeattr_1225;
+typeattribute sysfs_fs_chg_file base_typeattr_1231;
+typeattribute sysfs_fs_chg_file base_typeattr_1237;
+typeattribute sysfs_fs_chg_file base_typeattr_1242;
+typeattribute sysfs_fs_chg_file base_typeattr_1250;
+typeattribute sysfs_fs_chg_file base_typeattr_1255;
+typeattribute sysfs_fs_chg_file base_typeattr_1262;
+typeattribute sysfs_fs_chg_file base_typeattr_1269;
 
 # --- sysfs_fs_erofs ---
-type sysfs_fs_erofs, fs_type, sysfs_type;
+type sysfs_fs_erofs, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
 
 # --- sysfs_fs_ext4_features ---
 typeattribute sysfs_fs_ext4_features fs_type;
@@ -155,16 +983,121 @@ typeattribute sysfs_fs_incfs_features sysfs_type;
 typeattribute sysfs_fs_incfs_metrics fs_type;
 typeattribute sysfs_fs_incfs_metrics sysfs_type;
 
+# --- sysfs_fsm_f0 ---
+typeattribute sysfs_fsm_f0 base_typeattr_1181;
+typeattribute sysfs_fsm_f0 base_typeattr_1186;
+typeattribute sysfs_fsm_f0 base_typeattr_1191;
+typeattribute sysfs_fsm_f0 base_typeattr_1199;
+typeattribute sysfs_fsm_f0 base_typeattr_1208;
+typeattribute sysfs_fsm_f0 base_typeattr_1214;
+typeattribute sysfs_fsm_f0 base_typeattr_1219;
+typeattribute sysfs_fsm_f0 base_typeattr_1225;
+typeattribute sysfs_fsm_f0 base_typeattr_1231;
+typeattribute sysfs_fsm_f0 base_typeattr_1237;
+typeattribute sysfs_fsm_f0 base_typeattr_1242;
+typeattribute sysfs_fsm_f0 base_typeattr_1250;
+typeattribute sysfs_fsm_f0 base_typeattr_1255;
+typeattribute sysfs_fsm_f0 base_typeattr_1262;
+typeattribute sysfs_fsm_f0 base_typeattr_1269;
+
+# --- sysfs_fsm_re25 ---
+typeattribute sysfs_fsm_re25 base_typeattr_1181;
+typeattribute sysfs_fsm_re25 base_typeattr_1186;
+typeattribute sysfs_fsm_re25 base_typeattr_1191;
+typeattribute sysfs_fsm_re25 base_typeattr_1199;
+typeattribute sysfs_fsm_re25 base_typeattr_1208;
+typeattribute sysfs_fsm_re25 base_typeattr_1214;
+typeattribute sysfs_fsm_re25 base_typeattr_1219;
+typeattribute sysfs_fsm_re25 base_typeattr_1225;
+typeattribute sysfs_fsm_re25 base_typeattr_1231;
+typeattribute sysfs_fsm_re25 base_typeattr_1237;
+typeattribute sysfs_fsm_re25 base_typeattr_1242;
+typeattribute sysfs_fsm_re25 base_typeattr_1250;
+typeattribute sysfs_fsm_re25 base_typeattr_1255;
+typeattribute sysfs_fsm_re25 base_typeattr_1262;
+typeattribute sysfs_fsm_re25 base_typeattr_1269;
+
+# --- sysfs_gbe ---
+typeattribute sysfs_gbe base_typeattr_1181;
+typeattribute sysfs_gbe base_typeattr_1186;
+typeattribute sysfs_gbe base_typeattr_1191;
+typeattribute sysfs_gbe base_typeattr_1199;
+typeattribute sysfs_gbe base_typeattr_1208;
+typeattribute sysfs_gbe base_typeattr_1214;
+typeattribute sysfs_gbe base_typeattr_1219;
+typeattribute sysfs_gbe base_typeattr_1225;
+typeattribute sysfs_gbe base_typeattr_1231;
+typeattribute sysfs_gbe base_typeattr_1237;
+typeattribute sysfs_gbe base_typeattr_1242;
+typeattribute sysfs_gbe base_typeattr_1250;
+typeattribute sysfs_gbe base_typeattr_1255;
+typeattribute sysfs_gbe base_typeattr_1262;
+typeattribute sysfs_gbe base_typeattr_1269;
+
+# --- sysfs_ged ---
+typeattribute sysfs_ged base_typeattr_1181;
+typeattribute sysfs_ged base_typeattr_1186;
+typeattribute sysfs_ged base_typeattr_1191;
+typeattribute sysfs_ged base_typeattr_1199;
+typeattribute sysfs_ged base_typeattr_1208;
+typeattribute sysfs_ged base_typeattr_1214;
+typeattribute sysfs_ged base_typeattr_1219;
+typeattribute sysfs_ged base_typeattr_1225;
+typeattribute sysfs_ged base_typeattr_1231;
+typeattribute sysfs_ged base_typeattr_1237;
+typeattribute sysfs_ged base_typeattr_1242;
+typeattribute sysfs_ged base_typeattr_1250;
+typeattribute sysfs_ged base_typeattr_1255;
+typeattribute sysfs_ged base_typeattr_1262;
+typeattribute sysfs_ged base_typeattr_1269;
+
+# --- sysfs_gf_spi_tee ---
+typeattribute sysfs_gf_spi_tee base_typeattr_1181;
+typeattribute sysfs_gf_spi_tee base_typeattr_1186;
+typeattribute sysfs_gf_spi_tee base_typeattr_1191;
+typeattribute sysfs_gf_spi_tee base_typeattr_1199;
+typeattribute sysfs_gf_spi_tee base_typeattr_1208;
+typeattribute sysfs_gf_spi_tee base_typeattr_1214;
+typeattribute sysfs_gf_spi_tee base_typeattr_1219;
+typeattribute sysfs_gf_spi_tee base_typeattr_1225;
+typeattribute sysfs_gf_spi_tee base_typeattr_1231;
+typeattribute sysfs_gf_spi_tee base_typeattr_1237;
+typeattribute sysfs_gf_spi_tee base_typeattr_1242;
+typeattribute sysfs_gf_spi_tee base_typeattr_1250;
+typeattribute sysfs_gf_spi_tee base_typeattr_1255;
+typeattribute sysfs_gf_spi_tee base_typeattr_1262;
+typeattribute sysfs_gf_spi_tee base_typeattr_1269;
+
 # --- sysfs_gpu ---
 typeattribute sysfs_gpu fs_type;
 typeattribute sysfs_gpu sysfs_type;
 
+# --- sysfs_gpu_fwpath ---
+typeattribute sysfs_gpu_fwpath base_typeattr_1181;
+typeattribute sysfs_gpu_fwpath base_typeattr_1186;
+typeattribute sysfs_gpu_fwpath base_typeattr_1191;
+typeattribute sysfs_gpu_fwpath base_typeattr_1199;
+typeattribute sysfs_gpu_fwpath base_typeattr_1208;
+typeattribute sysfs_gpu_fwpath base_typeattr_1214;
+typeattribute sysfs_gpu_fwpath base_typeattr_1219;
+typeattribute sysfs_gpu_fwpath base_typeattr_1225;
+typeattribute sysfs_gpu_fwpath base_typeattr_1231;
+typeattribute sysfs_gpu_fwpath base_typeattr_1237;
+typeattribute sysfs_gpu_fwpath base_typeattr_1242;
+typeattribute sysfs_gpu_fwpath base_typeattr_1250;
+typeattribute sysfs_gpu_fwpath base_typeattr_1255;
+typeattribute sysfs_gpu_fwpath base_typeattr_1262;
+typeattribute sysfs_gpu_fwpath base_typeattr_1269;
+
 # --- sysfs_headset ---
-type sysfs_headset, fs_type, sysfs_type;
+type sysfs_headset, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
 
 # --- sysfs_hwrandom ---
 typeattribute sysfs_hwrandom fs_type;
 typeattribute sysfs_hwrandom sysfs_type;
+
+# --- sysfs_io_sched ---
+type sysfs_io_sched, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
 
 # --- sysfs_ion ---
 typeattribute sysfs_ion fs_type;
@@ -174,21 +1107,126 @@ typeattribute sysfs_ion sysfs_type;
 typeattribute sysfs_ipv4 fs_type;
 typeattribute sysfs_ipv4 sysfs_type;
 
+# --- sysfs_jank_detection_sram ---
+typeattribute sysfs_jank_detection_sram base_typeattr_1181;
+typeattribute sysfs_jank_detection_sram base_typeattr_1186;
+typeattribute sysfs_jank_detection_sram base_typeattr_1191;
+typeattribute sysfs_jank_detection_sram base_typeattr_1199;
+typeattribute sysfs_jank_detection_sram base_typeattr_1208;
+typeattribute sysfs_jank_detection_sram base_typeattr_1214;
+typeattribute sysfs_jank_detection_sram base_typeattr_1219;
+typeattribute sysfs_jank_detection_sram base_typeattr_1225;
+typeattribute sysfs_jank_detection_sram base_typeattr_1231;
+typeattribute sysfs_jank_detection_sram base_typeattr_1237;
+typeattribute sysfs_jank_detection_sram base_typeattr_1242;
+typeattribute sysfs_jank_detection_sram base_typeattr_1250;
+typeattribute sysfs_jank_detection_sram base_typeattr_1255;
+typeattribute sysfs_jank_detection_sram base_typeattr_1262;
+typeattribute sysfs_jank_detection_sram base_typeattr_1269;
+
 # --- sysfs_kernel_notes ---
 typeattribute sysfs_kernel_notes fs_type;
 typeattribute sysfs_kernel_notes mlstrustedobject;
 typeattribute sysfs_kernel_notes sysfs_type;
 
+# --- sysfs_keypad_file ---
+typeattribute sysfs_keypad_file base_typeattr_1181;
+typeattribute sysfs_keypad_file base_typeattr_1186;
+typeattribute sysfs_keypad_file base_typeattr_1191;
+typeattribute sysfs_keypad_file base_typeattr_1199;
+typeattribute sysfs_keypad_file base_typeattr_1208;
+typeattribute sysfs_keypad_file base_typeattr_1214;
+typeattribute sysfs_keypad_file base_typeattr_1219;
+typeattribute sysfs_keypad_file base_typeattr_1225;
+typeattribute sysfs_keypad_file base_typeattr_1231;
+typeattribute sysfs_keypad_file base_typeattr_1237;
+typeattribute sysfs_keypad_file base_typeattr_1242;
+typeattribute sysfs_keypad_file base_typeattr_1250;
+typeattribute sysfs_keypad_file base_typeattr_1255;
+typeattribute sysfs_keypad_file base_typeattr_1262;
+typeattribute sysfs_keypad_file base_typeattr_1269;
+
 # --- sysfs_ktrace ---
-type sysfs_ktrace, fs_type, sysfs_type;
+type sysfs_ktrace, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_led_torch ---
+typeattribute sysfs_led_torch base_typeattr_1181;
+typeattribute sysfs_led_torch base_typeattr_1186;
+typeattribute sysfs_led_torch base_typeattr_1191;
+typeattribute sysfs_led_torch base_typeattr_1199;
+typeattribute sysfs_led_torch base_typeattr_1208;
+typeattribute sysfs_led_torch base_typeattr_1214;
+typeattribute sysfs_led_torch base_typeattr_1219;
+typeattribute sysfs_led_torch base_typeattr_1225;
+typeattribute sysfs_led_torch base_typeattr_1231;
+typeattribute sysfs_led_torch base_typeattr_1237;
+typeattribute sysfs_led_torch base_typeattr_1242;
+typeattribute sysfs_led_torch base_typeattr_1250;
+typeattribute sysfs_led_torch base_typeattr_1255;
+typeattribute sysfs_led_torch base_typeattr_1262;
+typeattribute sysfs_led_torch base_typeattr_1269;
 
 # --- sysfs_leds ---
 typeattribute sysfs_leds fs_type;
 typeattribute sysfs_leds sysfs_type;
 
+# --- sysfs_leds_setting ---
+typeattribute sysfs_leds_setting base_typeattr_1181;
+typeattribute sysfs_leds_setting base_typeattr_1186;
+typeattribute sysfs_leds_setting base_typeattr_1191;
+typeattribute sysfs_leds_setting base_typeattr_1199;
+typeattribute sysfs_leds_setting base_typeattr_1208;
+typeattribute sysfs_leds_setting base_typeattr_1214;
+typeattribute sysfs_leds_setting base_typeattr_1219;
+typeattribute sysfs_leds_setting base_typeattr_1225;
+typeattribute sysfs_leds_setting base_typeattr_1231;
+typeattribute sysfs_leds_setting base_typeattr_1237;
+typeattribute sysfs_leds_setting base_typeattr_1242;
+typeattribute sysfs_leds_setting base_typeattr_1250;
+typeattribute sysfs_leds_setting base_typeattr_1255;
+typeattribute sysfs_leds_setting base_typeattr_1262;
+typeattribute sysfs_leds_setting base_typeattr_1269;
+
+# --- sysfs_llm_target ---
+type sysfs_llm_target, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_logstore ---
+typeattribute sysfs_logstore base_typeattr_1181;
+typeattribute sysfs_logstore base_typeattr_1186;
+typeattribute sysfs_logstore base_typeattr_1191;
+typeattribute sysfs_logstore base_typeattr_1199;
+typeattribute sysfs_logstore base_typeattr_1208;
+typeattribute sysfs_logstore base_typeattr_1214;
+typeattribute sysfs_logstore base_typeattr_1219;
+typeattribute sysfs_logstore base_typeattr_1225;
+typeattribute sysfs_logstore base_typeattr_1231;
+typeattribute sysfs_logstore base_typeattr_1237;
+typeattribute sysfs_logstore base_typeattr_1242;
+typeattribute sysfs_logstore base_typeattr_1250;
+typeattribute sysfs_logstore base_typeattr_1255;
+typeattribute sysfs_logstore base_typeattr_1262;
+typeattribute sysfs_logstore base_typeattr_1269;
+
 # --- sysfs_loop ---
 typeattribute sysfs_loop fs_type;
 typeattribute sysfs_loop sysfs_type;
+
+# --- sysfs_low_battery ---
+typeattribute sysfs_low_battery base_typeattr_1181;
+typeattribute sysfs_low_battery base_typeattr_1186;
+typeattribute sysfs_low_battery base_typeattr_1191;
+typeattribute sysfs_low_battery base_typeattr_1199;
+typeattribute sysfs_low_battery base_typeattr_1208;
+typeattribute sysfs_low_battery base_typeattr_1214;
+typeattribute sysfs_low_battery base_typeattr_1219;
+typeattribute sysfs_low_battery base_typeattr_1225;
+typeattribute sysfs_low_battery base_typeattr_1231;
+typeattribute sysfs_low_battery base_typeattr_1237;
+typeattribute sysfs_low_battery base_typeattr_1242;
+typeattribute sysfs_low_battery base_typeattr_1250;
+typeattribute sysfs_low_battery base_typeattr_1255;
+typeattribute sysfs_low_battery base_typeattr_1262;
+typeattribute sysfs_low_battery base_typeattr_1269;
 
 # --- sysfs_lowmemorykiller ---
 typeattribute sysfs_lowmemorykiller fs_type;
@@ -198,24 +1236,345 @@ typeattribute sysfs_lowmemorykiller sysfs_type;
 typeattribute sysfs_lru_gen_enabled fs_type;
 typeattribute sysfs_lru_gen_enabled sysfs_type;
 
+# --- sysfs_mali_power_policy ---
+typeattribute sysfs_mali_power_policy base_typeattr_1181;
+typeattribute sysfs_mali_power_policy base_typeattr_1186;
+typeattribute sysfs_mali_power_policy base_typeattr_1191;
+typeattribute sysfs_mali_power_policy base_typeattr_1199;
+typeattribute sysfs_mali_power_policy base_typeattr_1208;
+typeattribute sysfs_mali_power_policy base_typeattr_1214;
+typeattribute sysfs_mali_power_policy base_typeattr_1219;
+typeattribute sysfs_mali_power_policy base_typeattr_1225;
+typeattribute sysfs_mali_power_policy base_typeattr_1231;
+typeattribute sysfs_mali_power_policy base_typeattr_1237;
+typeattribute sysfs_mali_power_policy base_typeattr_1242;
+typeattribute sysfs_mali_power_policy base_typeattr_1250;
+typeattribute sysfs_mali_power_policy base_typeattr_1255;
+typeattribute sysfs_mali_power_policy base_typeattr_1262;
+typeattribute sysfs_mali_power_policy base_typeattr_1269;
+
+# --- sysfs_mali_poweroff ---
+typeattribute sysfs_mali_poweroff base_typeattr_1181;
+typeattribute sysfs_mali_poweroff base_typeattr_1186;
+typeattribute sysfs_mali_poweroff base_typeattr_1191;
+typeattribute sysfs_mali_poweroff base_typeattr_1199;
+typeattribute sysfs_mali_poweroff base_typeattr_1208;
+typeattribute sysfs_mali_poweroff base_typeattr_1214;
+typeattribute sysfs_mali_poweroff base_typeattr_1219;
+typeattribute sysfs_mali_poweroff base_typeattr_1225;
+typeattribute sysfs_mali_poweroff base_typeattr_1231;
+typeattribute sysfs_mali_poweroff base_typeattr_1237;
+typeattribute sysfs_mali_poweroff base_typeattr_1242;
+typeattribute sysfs_mali_poweroff base_typeattr_1250;
+typeattribute sysfs_mali_poweroff base_typeattr_1255;
+typeattribute sysfs_mali_poweroff base_typeattr_1262;
+typeattribute sysfs_mali_poweroff base_typeattr_1269;
+
+# --- sysfs_mbraink_gpu ---
+typeattribute sysfs_mbraink_gpu base_typeattr_1181;
+typeattribute sysfs_mbraink_gpu base_typeattr_1186;
+typeattribute sysfs_mbraink_gpu base_typeattr_1191;
+typeattribute sysfs_mbraink_gpu base_typeattr_1199;
+typeattribute sysfs_mbraink_gpu base_typeattr_1208;
+typeattribute sysfs_mbraink_gpu base_typeattr_1214;
+typeattribute sysfs_mbraink_gpu base_typeattr_1219;
+typeattribute sysfs_mbraink_gpu base_typeattr_1225;
+typeattribute sysfs_mbraink_gpu base_typeattr_1231;
+typeattribute sysfs_mbraink_gpu base_typeattr_1237;
+typeattribute sysfs_mbraink_gpu base_typeattr_1242;
+typeattribute sysfs_mbraink_gpu base_typeattr_1250;
+typeattribute sysfs_mbraink_gpu base_typeattr_1255;
+typeattribute sysfs_mbraink_gpu base_typeattr_1262;
+typeattribute sysfs_mbraink_gpu base_typeattr_1269;
+
+# --- sysfs_mcupm ---
+typeattribute sysfs_mcupm base_typeattr_1181;
+typeattribute sysfs_mcupm base_typeattr_1186;
+typeattribute sysfs_mcupm base_typeattr_1191;
+typeattribute sysfs_mcupm base_typeattr_1199;
+typeattribute sysfs_mcupm base_typeattr_1208;
+typeattribute sysfs_mcupm base_typeattr_1214;
+typeattribute sysfs_mcupm base_typeattr_1219;
+typeattribute sysfs_mcupm base_typeattr_1225;
+typeattribute sysfs_mcupm base_typeattr_1231;
+typeattribute sysfs_mcupm base_typeattr_1237;
+typeattribute sysfs_mcupm base_typeattr_1242;
+typeattribute sysfs_mcupm base_typeattr_1250;
+typeattribute sysfs_mcupm base_typeattr_1255;
+typeattribute sysfs_mcupm base_typeattr_1262;
+typeattribute sysfs_mcupm base_typeattr_1269;
+
+# --- sysfs_md32 ---
+typeattribute sysfs_md32 base_typeattr_1181;
+typeattribute sysfs_md32 base_typeattr_1186;
+typeattribute sysfs_md32 base_typeattr_1191;
+typeattribute sysfs_md32 base_typeattr_1199;
+typeattribute sysfs_md32 base_typeattr_1208;
+typeattribute sysfs_md32 base_typeattr_1214;
+typeattribute sysfs_md32 base_typeattr_1219;
+typeattribute sysfs_md32 base_typeattr_1225;
+typeattribute sysfs_md32 base_typeattr_1231;
+typeattribute sysfs_md32 base_typeattr_1237;
+typeattribute sysfs_md32 base_typeattr_1242;
+typeattribute sysfs_md32 base_typeattr_1250;
+typeattribute sysfs_md32 base_typeattr_1255;
+typeattribute sysfs_md32 base_typeattr_1262;
+typeattribute sysfs_md32 base_typeattr_1269;
+
+# --- sysfs_mdinfo ---
+typeattribute sysfs_mdinfo base_typeattr_1181;
+typeattribute sysfs_mdinfo base_typeattr_1186;
+typeattribute sysfs_mdinfo base_typeattr_1191;
+typeattribute sysfs_mdinfo base_typeattr_1199;
+typeattribute sysfs_mdinfo base_typeattr_1208;
+typeattribute sysfs_mdinfo base_typeattr_1214;
+typeattribute sysfs_mdinfo base_typeattr_1219;
+typeattribute sysfs_mdinfo base_typeattr_1225;
+typeattribute sysfs_mdinfo base_typeattr_1231;
+typeattribute sysfs_mdinfo base_typeattr_1237;
+typeattribute sysfs_mdinfo base_typeattr_1242;
+typeattribute sysfs_mdinfo base_typeattr_1250;
+typeattribute sysfs_mdinfo base_typeattr_1255;
+typeattribute sysfs_mdinfo base_typeattr_1262;
+typeattribute sysfs_mdinfo base_typeattr_1269;
+
+# --- sysfs_mem_fault ---
+type sysfs_mem_fault, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
 # --- sysfs_mem_sleep ---
 typeattribute sysfs_mem_sleep fs_type;
 typeattribute sysfs_mem_sleep sysfs_type;
 
 # --- sysfs_memory ---
-type sysfs_memory, fs_type, sysfs_type;
+type sysfs_memory, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_meta_info ---
+typeattribute sysfs_meta_info base_typeattr_1181;
+typeattribute sysfs_meta_info base_typeattr_1186;
+typeattribute sysfs_meta_info base_typeattr_1191;
+typeattribute sysfs_meta_info base_typeattr_1199;
+typeattribute sysfs_meta_info base_typeattr_1208;
+typeattribute sysfs_meta_info base_typeattr_1214;
+typeattribute sysfs_meta_info base_typeattr_1219;
+typeattribute sysfs_meta_info base_typeattr_1225;
+typeattribute sysfs_meta_info base_typeattr_1231;
+typeattribute sysfs_meta_info base_typeattr_1237;
+typeattribute sysfs_meta_info base_typeattr_1242;
+typeattribute sysfs_meta_info base_typeattr_1250;
+typeattribute sysfs_meta_info base_typeattr_1255;
+typeattribute sysfs_meta_info base_typeattr_1262;
+typeattribute sysfs_meta_info base_typeattr_1269;
+
+# --- sysfs_mi_gps_pwr ---
+typeattribute sysfs_mi_gps_pwr base_typeattr_1181;
+typeattribute sysfs_mi_gps_pwr base_typeattr_1186;
+typeattribute sysfs_mi_gps_pwr base_typeattr_1191;
+typeattribute sysfs_mi_gps_pwr base_typeattr_1199;
+typeattribute sysfs_mi_gps_pwr base_typeattr_1208;
+typeattribute sysfs_mi_gps_pwr base_typeattr_1214;
+typeattribute sysfs_mi_gps_pwr base_typeattr_1219;
+typeattribute sysfs_mi_gps_pwr base_typeattr_1225;
+typeattribute sysfs_mi_gps_pwr base_typeattr_1231;
+typeattribute sysfs_mi_gps_pwr base_typeattr_1237;
+typeattribute sysfs_mi_gps_pwr base_typeattr_1242;
+typeattribute sysfs_mi_gps_pwr base_typeattr_1250;
+typeattribute sysfs_mi_gps_pwr base_typeattr_1255;
+typeattribute sysfs_mi_gps_pwr base_typeattr_1262;
+typeattribute sysfs_mi_gps_pwr base_typeattr_1269;
+
+# --- sysfs_mi_memory_monitor ---
+type sysfs_mi_memory_monitor, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_mi_mempool ---
+type sysfs_mi_mempool, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_mi_mtmr ---
+type sysfs_mi_mtmr, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
 
 # --- sysfs_migt ---
-type sysfs_migt, fs_type, sysfs_type;
+type sysfs_migt, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
 
 # --- sysfs_mimdtrigger ---
-type sysfs_mimdtrigger, fs_type, sysfs_type;
+type sysfs_mimdtrigger, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_mimon ---
+type sysfs_mimon, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_mm ---
+typeattribute sysfs_mm base_typeattr_1181;
+typeattribute sysfs_mm base_typeattr_1186;
+typeattribute sysfs_mm base_typeattr_1191;
+typeattribute sysfs_mm base_typeattr_1199;
+typeattribute sysfs_mm base_typeattr_1208;
+typeattribute sysfs_mm base_typeattr_1214;
+typeattribute sysfs_mm base_typeattr_1219;
+typeattribute sysfs_mm base_typeattr_1225;
+typeattribute sysfs_mm base_typeattr_1231;
+typeattribute sysfs_mm base_typeattr_1237;
+typeattribute sysfs_mm base_typeattr_1242;
+typeattribute sysfs_mm base_typeattr_1250;
+typeattribute sysfs_mm base_typeattr_1255;
+typeattribute sysfs_mm base_typeattr_1262;
+typeattribute sysfs_mm base_typeattr_1269;
+
+# --- sysfs_mmcblk ---
+typeattribute sysfs_mmcblk base_typeattr_1181;
+typeattribute sysfs_mmcblk base_typeattr_1186;
+typeattribute sysfs_mmcblk base_typeattr_1191;
+typeattribute sysfs_mmcblk base_typeattr_1199;
+typeattribute sysfs_mmcblk base_typeattr_1208;
+typeattribute sysfs_mmcblk base_typeattr_1214;
+typeattribute sysfs_mmcblk base_typeattr_1219;
+typeattribute sysfs_mmcblk base_typeattr_1225;
+typeattribute sysfs_mmcblk base_typeattr_1231;
+typeattribute sysfs_mmcblk base_typeattr_1237;
+typeattribute sysfs_mmcblk base_typeattr_1242;
+typeattribute sysfs_mmcblk base_typeattr_1250;
+typeattribute sysfs_mmcblk base_typeattr_1255;
+typeattribute sysfs_mmcblk base_typeattr_1262;
+typeattribute sysfs_mmcblk base_typeattr_1269;
+
+# --- sysfs_mmcblk1 ---
+typeattribute sysfs_mmcblk1 base_typeattr_1181;
+typeattribute sysfs_mmcblk1 base_typeattr_1186;
+typeattribute sysfs_mmcblk1 base_typeattr_1191;
+typeattribute sysfs_mmcblk1 base_typeattr_1199;
+typeattribute sysfs_mmcblk1 base_typeattr_1208;
+typeattribute sysfs_mmcblk1 base_typeattr_1214;
+typeattribute sysfs_mmcblk1 base_typeattr_1219;
+typeattribute sysfs_mmcblk1 base_typeattr_1225;
+typeattribute sysfs_mmcblk1 base_typeattr_1231;
+typeattribute sysfs_mmcblk1 base_typeattr_1237;
+typeattribute sysfs_mmcblk1 base_typeattr_1242;
+typeattribute sysfs_mmcblk1 base_typeattr_1250;
+typeattribute sysfs_mmcblk1 base_typeattr_1255;
+typeattribute sysfs_mmcblk1 base_typeattr_1262;
+typeattribute sysfs_mmcblk1 base_typeattr_1269;
+
+# --- sysfs_model_option ---
+typeattribute sysfs_model_option base_typeattr_1181;
+typeattribute sysfs_model_option base_typeattr_1186;
+typeattribute sysfs_model_option base_typeattr_1191;
+typeattribute sysfs_model_option base_typeattr_1199;
+typeattribute sysfs_model_option base_typeattr_1208;
+typeattribute sysfs_model_option base_typeattr_1214;
+typeattribute sysfs_model_option base_typeattr_1219;
+typeattribute sysfs_model_option base_typeattr_1225;
+typeattribute sysfs_model_option base_typeattr_1231;
+typeattribute sysfs_model_option base_typeattr_1237;
+typeattribute sysfs_model_option base_typeattr_1242;
+typeattribute sysfs_model_option base_typeattr_1250;
+typeattribute sysfs_model_option base_typeattr_1255;
+typeattribute sysfs_model_option base_typeattr_1262;
+typeattribute sysfs_model_option base_typeattr_1269;
+
+# --- sysfs_mrdump ---
+typeattribute sysfs_mrdump base_typeattr_1181;
+typeattribute sysfs_mrdump base_typeattr_1186;
+typeattribute sysfs_mrdump base_typeattr_1191;
+typeattribute sysfs_mrdump base_typeattr_1199;
+typeattribute sysfs_mrdump base_typeattr_1208;
+typeattribute sysfs_mrdump base_typeattr_1214;
+typeattribute sysfs_mrdump base_typeattr_1219;
+typeattribute sysfs_mrdump base_typeattr_1225;
+typeattribute sysfs_mrdump base_typeattr_1231;
+typeattribute sysfs_mrdump base_typeattr_1237;
+typeattribute sysfs_mrdump base_typeattr_1242;
+typeattribute sysfs_mrdump base_typeattr_1250;
+typeattribute sysfs_mrdump base_typeattr_1255;
+typeattribute sysfs_mrdump base_typeattr_1262;
+typeattribute sysfs_mrdump base_typeattr_1269;
 
 # --- sysfs_mthp_control ---
-type sysfs_mthp_control, fs_type, sysfs_type;
+type sysfs_mthp_control, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_mtk_c2ps ---
+typeattribute sysfs_mtk_c2ps base_typeattr_1181;
+typeattribute sysfs_mtk_c2ps base_typeattr_1186;
+typeattribute sysfs_mtk_c2ps base_typeattr_1191;
+typeattribute sysfs_mtk_c2ps base_typeattr_1199;
+typeattribute sysfs_mtk_c2ps base_typeattr_1208;
+typeattribute sysfs_mtk_c2ps base_typeattr_1214;
+typeattribute sysfs_mtk_c2ps base_typeattr_1219;
+typeattribute sysfs_mtk_c2ps base_typeattr_1225;
+typeattribute sysfs_mtk_c2ps base_typeattr_1231;
+typeattribute sysfs_mtk_c2ps base_typeattr_1237;
+typeattribute sysfs_mtk_c2ps base_typeattr_1242;
+typeattribute sysfs_mtk_c2ps base_typeattr_1250;
+typeattribute sysfs_mtk_c2ps base_typeattr_1255;
+typeattribute sysfs_mtk_c2ps base_typeattr_1262;
+typeattribute sysfs_mtk_c2ps base_typeattr_1269;
+
+# --- sysfs_mtk_core_ctl ---
+typeattribute sysfs_mtk_core_ctl base_typeattr_1181;
+typeattribute sysfs_mtk_core_ctl base_typeattr_1186;
+typeattribute sysfs_mtk_core_ctl base_typeattr_1191;
+typeattribute sysfs_mtk_core_ctl base_typeattr_1199;
+typeattribute sysfs_mtk_core_ctl base_typeattr_1208;
+typeattribute sysfs_mtk_core_ctl base_typeattr_1214;
+typeattribute sysfs_mtk_core_ctl base_typeattr_1219;
+typeattribute sysfs_mtk_core_ctl base_typeattr_1225;
+typeattribute sysfs_mtk_core_ctl base_typeattr_1231;
+typeattribute sysfs_mtk_core_ctl base_typeattr_1237;
+typeattribute sysfs_mtk_core_ctl base_typeattr_1242;
+typeattribute sysfs_mtk_core_ctl base_typeattr_1250;
+typeattribute sysfs_mtk_core_ctl base_typeattr_1255;
+typeattribute sysfs_mtk_core_ctl base_typeattr_1262;
+typeattribute sysfs_mtk_core_ctl base_typeattr_1269;
 
 # --- sysfs_mtk_fpsgo ---
-type sysfs_mtk_fpsgo, fs_type, sysfs_type;
+type sysfs_mtk_fpsgo, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_mtk_mmqos_scen ---
+typeattribute sysfs_mtk_mmqos_scen base_typeattr_1181;
+typeattribute sysfs_mtk_mmqos_scen base_typeattr_1186;
+typeattribute sysfs_mtk_mmqos_scen base_typeattr_1191;
+typeattribute sysfs_mtk_mmqos_scen base_typeattr_1199;
+typeattribute sysfs_mtk_mmqos_scen base_typeattr_1208;
+typeattribute sysfs_mtk_mmqos_scen base_typeattr_1214;
+typeattribute sysfs_mtk_mmqos_scen base_typeattr_1219;
+typeattribute sysfs_mtk_mmqos_scen base_typeattr_1225;
+typeattribute sysfs_mtk_mmqos_scen base_typeattr_1231;
+typeattribute sysfs_mtk_mmqos_scen base_typeattr_1237;
+typeattribute sysfs_mtk_mmqos_scen base_typeattr_1242;
+typeattribute sysfs_mtk_mmqos_scen base_typeattr_1250;
+typeattribute sysfs_mtk_mmqos_scen base_typeattr_1255;
+typeattribute sysfs_mtk_mmqos_scen base_typeattr_1262;
+typeattribute sysfs_mtk_mmqos_scen base_typeattr_1269;
+
+# --- sysfs_mtk_mmqos_scen_v2 ---
+typeattribute sysfs_mtk_mmqos_scen_v2 base_typeattr_1181;
+typeattribute sysfs_mtk_mmqos_scen_v2 base_typeattr_1186;
+typeattribute sysfs_mtk_mmqos_scen_v2 base_typeattr_1191;
+typeattribute sysfs_mtk_mmqos_scen_v2 base_typeattr_1199;
+typeattribute sysfs_mtk_mmqos_scen_v2 base_typeattr_1208;
+typeattribute sysfs_mtk_mmqos_scen_v2 base_typeattr_1214;
+typeattribute sysfs_mtk_mmqos_scen_v2 base_typeattr_1219;
+typeattribute sysfs_mtk_mmqos_scen_v2 base_typeattr_1225;
+typeattribute sysfs_mtk_mmqos_scen_v2 base_typeattr_1231;
+typeattribute sysfs_mtk_mmqos_scen_v2 base_typeattr_1237;
+typeattribute sysfs_mtk_mmqos_scen_v2 base_typeattr_1242;
+typeattribute sysfs_mtk_mmqos_scen_v2 base_typeattr_1250;
+typeattribute sysfs_mtk_mmqos_scen_v2 base_typeattr_1255;
+typeattribute sysfs_mtk_mmqos_scen_v2 base_typeattr_1262;
+typeattribute sysfs_mtk_mmqos_scen_v2 base_typeattr_1269;
+
+# --- sysfs_mtk_nanohub_state ---
+typeattribute sysfs_mtk_nanohub_state base_typeattr_1181;
+typeattribute sysfs_mtk_nanohub_state base_typeattr_1186;
+typeattribute sysfs_mtk_nanohub_state base_typeattr_1191;
+typeattribute sysfs_mtk_nanohub_state base_typeattr_1199;
+typeattribute sysfs_mtk_nanohub_state base_typeattr_1208;
+typeattribute sysfs_mtk_nanohub_state base_typeattr_1214;
+typeattribute sysfs_mtk_nanohub_state base_typeattr_1219;
+typeattribute sysfs_mtk_nanohub_state base_typeattr_1225;
+typeattribute sysfs_mtk_nanohub_state base_typeattr_1231;
+typeattribute sysfs_mtk_nanohub_state base_typeattr_1237;
+typeattribute sysfs_mtk_nanohub_state base_typeattr_1242;
+typeattribute sysfs_mtk_nanohub_state base_typeattr_1250;
+typeattribute sysfs_mtk_nanohub_state base_typeattr_1255;
+typeattribute sysfs_mtk_nanohub_state base_typeattr_1262;
+typeattribute sysfs_mtk_nanohub_state base_typeattr_1269;
 
 # --- sysfs_net ---
 typeattribute sysfs_net fs_type;
@@ -226,47 +1585,483 @@ typeattribute sysfs_nfc_power_writable fs_type;
 typeattribute sysfs_nfc_power_writable mlstrustedobject;
 typeattribute sysfs_nfc_power_writable sysfs_type;
 
+# --- sysfs_pa_num ---
+typeattribute sysfs_pa_num base_typeattr_1181;
+typeattribute sysfs_pa_num base_typeattr_1186;
+typeattribute sysfs_pa_num base_typeattr_1191;
+typeattribute sysfs_pa_num base_typeattr_1199;
+typeattribute sysfs_pa_num base_typeattr_1208;
+typeattribute sysfs_pa_num base_typeattr_1214;
+typeattribute sysfs_pa_num base_typeattr_1219;
+typeattribute sysfs_pa_num base_typeattr_1225;
+typeattribute sysfs_pa_num base_typeattr_1231;
+typeattribute sysfs_pa_num base_typeattr_1237;
+typeattribute sysfs_pa_num base_typeattr_1242;
+typeattribute sysfs_pa_num base_typeattr_1250;
+typeattribute sysfs_pa_num base_typeattr_1255;
+typeattribute sysfs_pa_num base_typeattr_1262;
+typeattribute sysfs_pa_num base_typeattr_1269;
+
+# --- sysfs_pages_shared ---
+typeattribute sysfs_pages_shared base_typeattr_1181;
+typeattribute sysfs_pages_shared base_typeattr_1186;
+typeattribute sysfs_pages_shared base_typeattr_1191;
+typeattribute sysfs_pages_shared base_typeattr_1199;
+typeattribute sysfs_pages_shared base_typeattr_1208;
+typeattribute sysfs_pages_shared base_typeattr_1214;
+typeattribute sysfs_pages_shared base_typeattr_1219;
+typeattribute sysfs_pages_shared base_typeattr_1225;
+typeattribute sysfs_pages_shared base_typeattr_1231;
+typeattribute sysfs_pages_shared base_typeattr_1237;
+typeattribute sysfs_pages_shared base_typeattr_1242;
+typeattribute sysfs_pages_shared base_typeattr_1250;
+typeattribute sysfs_pages_shared base_typeattr_1255;
+typeattribute sysfs_pages_shared base_typeattr_1262;
+typeattribute sysfs_pages_shared base_typeattr_1269;
+
+# --- sysfs_pages_sharing ---
+typeattribute sysfs_pages_sharing base_typeattr_1181;
+typeattribute sysfs_pages_sharing base_typeattr_1186;
+typeattribute sysfs_pages_sharing base_typeattr_1191;
+typeattribute sysfs_pages_sharing base_typeattr_1199;
+typeattribute sysfs_pages_sharing base_typeattr_1208;
+typeattribute sysfs_pages_sharing base_typeattr_1214;
+typeattribute sysfs_pages_sharing base_typeattr_1219;
+typeattribute sysfs_pages_sharing base_typeattr_1225;
+typeattribute sysfs_pages_sharing base_typeattr_1231;
+typeattribute sysfs_pages_sharing base_typeattr_1237;
+typeattribute sysfs_pages_sharing base_typeattr_1242;
+typeattribute sysfs_pages_sharing base_typeattr_1250;
+typeattribute sysfs_pages_sharing base_typeattr_1255;
+typeattribute sysfs_pages_sharing base_typeattr_1262;
+typeattribute sysfs_pages_sharing base_typeattr_1269;
+
+# --- sysfs_pages_unshared ---
+typeattribute sysfs_pages_unshared base_typeattr_1181;
+typeattribute sysfs_pages_unshared base_typeattr_1186;
+typeattribute sysfs_pages_unshared base_typeattr_1191;
+typeattribute sysfs_pages_unshared base_typeattr_1199;
+typeattribute sysfs_pages_unshared base_typeattr_1208;
+typeattribute sysfs_pages_unshared base_typeattr_1214;
+typeattribute sysfs_pages_unshared base_typeattr_1219;
+typeattribute sysfs_pages_unshared base_typeattr_1225;
+typeattribute sysfs_pages_unshared base_typeattr_1231;
+typeattribute sysfs_pages_unshared base_typeattr_1237;
+typeattribute sysfs_pages_unshared base_typeattr_1242;
+typeattribute sysfs_pages_unshared base_typeattr_1250;
+typeattribute sysfs_pages_unshared base_typeattr_1255;
+typeattribute sysfs_pages_unshared base_typeattr_1262;
+typeattribute sysfs_pages_unshared base_typeattr_1269;
+
+# --- sysfs_pages_volatile ---
+typeattribute sysfs_pages_volatile base_typeattr_1181;
+typeattribute sysfs_pages_volatile base_typeattr_1186;
+typeattribute sysfs_pages_volatile base_typeattr_1191;
+typeattribute sysfs_pages_volatile base_typeattr_1199;
+typeattribute sysfs_pages_volatile base_typeattr_1208;
+typeattribute sysfs_pages_volatile base_typeattr_1214;
+typeattribute sysfs_pages_volatile base_typeattr_1219;
+typeattribute sysfs_pages_volatile base_typeattr_1225;
+typeattribute sysfs_pages_volatile base_typeattr_1231;
+typeattribute sysfs_pages_volatile base_typeattr_1237;
+typeattribute sysfs_pages_volatile base_typeattr_1242;
+typeattribute sysfs_pages_volatile base_typeattr_1250;
+typeattribute sysfs_pages_volatile base_typeattr_1255;
+typeattribute sysfs_pages_volatile base_typeattr_1262;
+typeattribute sysfs_pages_volatile base_typeattr_1269;
+
+# --- sysfs_pen_connect_strategy_node ---
+typeattribute sysfs_pen_connect_strategy_node base_typeattr_1181;
+typeattribute sysfs_pen_connect_strategy_node base_typeattr_1186;
+typeattribute sysfs_pen_connect_strategy_node base_typeattr_1191;
+typeattribute sysfs_pen_connect_strategy_node base_typeattr_1199;
+typeattribute sysfs_pen_connect_strategy_node base_typeattr_1208;
+typeattribute sysfs_pen_connect_strategy_node base_typeattr_1214;
+typeattribute sysfs_pen_connect_strategy_node base_typeattr_1219;
+typeattribute sysfs_pen_connect_strategy_node base_typeattr_1225;
+typeattribute sysfs_pen_connect_strategy_node base_typeattr_1231;
+typeattribute sysfs_pen_connect_strategy_node base_typeattr_1237;
+typeattribute sysfs_pen_connect_strategy_node base_typeattr_1242;
+typeattribute sysfs_pen_connect_strategy_node base_typeattr_1250;
+typeattribute sysfs_pen_connect_strategy_node base_typeattr_1255;
+typeattribute sysfs_pen_connect_strategy_node base_typeattr_1262;
+typeattribute sysfs_pen_connect_strategy_node base_typeattr_1269;
+
 # --- sysfs_perf ---
-type sysfs_perf, fs_type, sysfs_type;
+type sysfs_perf, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_perfmgr ---
+typeattribute sysfs_perfmgr base_typeattr_1181;
+typeattribute sysfs_perfmgr base_typeattr_1186;
+typeattribute sysfs_perfmgr base_typeattr_1191;
+typeattribute sysfs_perfmgr base_typeattr_1199;
+typeattribute sysfs_perfmgr base_typeattr_1208;
+typeattribute sysfs_perfmgr base_typeattr_1214;
+typeattribute sysfs_perfmgr base_typeattr_1219;
+typeattribute sysfs_perfmgr base_typeattr_1225;
+typeattribute sysfs_perfmgr base_typeattr_1231;
+typeattribute sysfs_perfmgr base_typeattr_1237;
+typeattribute sysfs_perfmgr base_typeattr_1242;
+typeattribute sysfs_perfmgr base_typeattr_1250;
+typeattribute sysfs_perfmgr base_typeattr_1255;
+typeattribute sysfs_perfmgr base_typeattr_1262;
+typeattribute sysfs_perfmgr base_typeattr_1269;
+
+# --- sysfs_pftch_qos ---
+typeattribute sysfs_pftch_qos base_typeattr_1181;
+typeattribute sysfs_pftch_qos base_typeattr_1186;
+typeattribute sysfs_pftch_qos base_typeattr_1191;
+typeattribute sysfs_pftch_qos base_typeattr_1199;
+typeattribute sysfs_pftch_qos base_typeattr_1208;
+typeattribute sysfs_pftch_qos base_typeattr_1214;
+typeattribute sysfs_pftch_qos base_typeattr_1219;
+typeattribute sysfs_pftch_qos base_typeattr_1225;
+typeattribute sysfs_pftch_qos base_typeattr_1231;
+typeattribute sysfs_pftch_qos base_typeattr_1237;
+typeattribute sysfs_pftch_qos base_typeattr_1242;
+typeattribute sysfs_pftch_qos base_typeattr_1250;
+typeattribute sysfs_pftch_qos base_typeattr_1255;
+typeattribute sysfs_pftch_qos base_typeattr_1262;
+typeattribute sysfs_pftch_qos base_typeattr_1269;
+
+# --- sysfs_pgboost ---
+typeattribute sysfs_pgboost base_typeattr_1181;
+typeattribute sysfs_pgboost base_typeattr_1186;
+typeattribute sysfs_pgboost base_typeattr_1191;
+typeattribute sysfs_pgboost base_typeattr_1199;
+typeattribute sysfs_pgboost base_typeattr_1208;
+typeattribute sysfs_pgboost base_typeattr_1214;
+typeattribute sysfs_pgboost base_typeattr_1219;
+typeattribute sysfs_pgboost base_typeattr_1225;
+typeattribute sysfs_pgboost base_typeattr_1231;
+typeattribute sysfs_pgboost base_typeattr_1237;
+typeattribute sysfs_pgboost base_typeattr_1242;
+typeattribute sysfs_pgboost base_typeattr_1250;
+typeattribute sysfs_pgboost base_typeattr_1255;
+typeattribute sysfs_pgboost base_typeattr_1262;
+typeattribute sysfs_pgboost base_typeattr_1269;
 
 # --- sysfs_pgsize_migration ---
 typeattribute sysfs_pgsize_migration fs_type;
 typeattribute sysfs_pgsize_migration sysfs_type;
 
+# --- sysfs_pmic_pon_log ---
+typeattribute sysfs_pmic_pon_log base_typeattr_1181;
+typeattribute sysfs_pmic_pon_log base_typeattr_1186;
+typeattribute sysfs_pmic_pon_log base_typeattr_1191;
+typeattribute sysfs_pmic_pon_log base_typeattr_1199;
+typeattribute sysfs_pmic_pon_log base_typeattr_1208;
+typeattribute sysfs_pmic_pon_log base_typeattr_1214;
+typeattribute sysfs_pmic_pon_log base_typeattr_1219;
+typeattribute sysfs_pmic_pon_log base_typeattr_1225;
+typeattribute sysfs_pmic_pon_log base_typeattr_1231;
+typeattribute sysfs_pmic_pon_log base_typeattr_1237;
+typeattribute sysfs_pmic_pon_log base_typeattr_1242;
+typeattribute sysfs_pmic_pon_log base_typeattr_1250;
+typeattribute sysfs_pmic_pon_log base_typeattr_1255;
+typeattribute sysfs_pmic_pon_log base_typeattr_1262;
+typeattribute sysfs_pmic_pon_log base_typeattr_1269;
+
 # --- sysfs_pmu ---
-type sysfs_pmu, fs_type, sysfs_type;
+type sysfs_pmu, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
 
 # --- sysfs_power ---
 typeattribute sysfs_power fs_type;
 typeattribute sysfs_power sysfs_type;
 
 # --- sysfs_power_off_vol ---
-type sysfs_power_off_vol, fs_type, sysfs_type;
+type sysfs_power_off_vol, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
 
 # --- sysfs_power_on_vol ---
-type sysfs_power_on_vol, fs_type, sysfs_type;
+type sysfs_power_on_vol, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
 
 # --- sysfs_power_save ---
-type sysfs_power_save, fs_type, sysfs_type;
+type sysfs_power_save, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_power_supply ---
+typeattribute sysfs_power_supply base_typeattr_1181;
+typeattribute sysfs_power_supply base_typeattr_1186;
+typeattribute sysfs_power_supply base_typeattr_1191;
+typeattribute sysfs_power_supply base_typeattr_1199;
+typeattribute sysfs_power_supply base_typeattr_1208;
+typeattribute sysfs_power_supply base_typeattr_1214;
+typeattribute sysfs_power_supply base_typeattr_1219;
+typeattribute sysfs_power_supply base_typeattr_1225;
+typeattribute sysfs_power_supply base_typeattr_1231;
+typeattribute sysfs_power_supply base_typeattr_1237;
+typeattribute sysfs_power_supply base_typeattr_1242;
+typeattribute sysfs_power_supply base_typeattr_1250;
+typeattribute sysfs_power_supply base_typeattr_1255;
+typeattribute sysfs_power_supply base_typeattr_1262;
+typeattribute sysfs_power_supply base_typeattr_1269;
+
+# --- sysfs_poweraware ---
+typeattribute sysfs_poweraware base_typeattr_1181;
+typeattribute sysfs_poweraware base_typeattr_1186;
+typeattribute sysfs_poweraware base_typeattr_1191;
+typeattribute sysfs_poweraware base_typeattr_1199;
+typeattribute sysfs_poweraware base_typeattr_1208;
+typeattribute sysfs_poweraware base_typeattr_1214;
+typeattribute sysfs_poweraware base_typeattr_1219;
+typeattribute sysfs_poweraware base_typeattr_1225;
+typeattribute sysfs_poweraware base_typeattr_1231;
+typeattribute sysfs_poweraware base_typeattr_1237;
+typeattribute sysfs_poweraware base_typeattr_1242;
+typeattribute sysfs_poweraware base_typeattr_1250;
+typeattribute sysfs_poweraware base_typeattr_1255;
+typeattribute sysfs_poweraware base_typeattr_1262;
+typeattribute sysfs_poweraware base_typeattr_1269;
+
+# --- sysfs_powercap ---
+typeattribute sysfs_powercap fs_type;
+typeattribute sysfs_powercap sysfs_type;
+
+# --- sysfs_pump_express ---
+typeattribute sysfs_pump_express base_typeattr_1181;
+typeattribute sysfs_pump_express base_typeattr_1186;
+typeattribute sysfs_pump_express base_typeattr_1191;
+typeattribute sysfs_pump_express base_typeattr_1199;
+typeattribute sysfs_pump_express base_typeattr_1208;
+typeattribute sysfs_pump_express base_typeattr_1214;
+typeattribute sysfs_pump_express base_typeattr_1219;
+typeattribute sysfs_pump_express base_typeattr_1225;
+typeattribute sysfs_pump_express base_typeattr_1231;
+typeattribute sysfs_pump_express base_typeattr_1237;
+typeattribute sysfs_pump_express base_typeattr_1242;
+typeattribute sysfs_pump_express base_typeattr_1250;
+typeattribute sysfs_pump_express base_typeattr_1255;
+typeattribute sysfs_pump_express base_typeattr_1262;
+typeattribute sysfs_pump_express base_typeattr_1269;
+
+# --- sysfs_re25_calib ---
+typeattribute sysfs_re25_calib base_typeattr_1181;
+typeattribute sysfs_re25_calib base_typeattr_1186;
+typeattribute sysfs_re25_calib base_typeattr_1191;
+typeattribute sysfs_re25_calib base_typeattr_1199;
+typeattribute sysfs_re25_calib base_typeattr_1208;
+typeattribute sysfs_re25_calib base_typeattr_1214;
+typeattribute sysfs_re25_calib base_typeattr_1219;
+typeattribute sysfs_re25_calib base_typeattr_1225;
+typeattribute sysfs_re25_calib base_typeattr_1231;
+typeattribute sysfs_re25_calib base_typeattr_1237;
+typeattribute sysfs_re25_calib base_typeattr_1242;
+typeattribute sysfs_re25_calib base_typeattr_1250;
+typeattribute sysfs_re25_calib base_typeattr_1255;
+typeattribute sysfs_re25_calib base_typeattr_1262;
+typeattribute sysfs_re25_calib base_typeattr_1269;
 
 # --- sysfs_reclaim ---
-type sysfs_reclaim, fs_type, sysfs_type;
+type sysfs_reclaim, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_reset_dsp ---
+typeattribute sysfs_reset_dsp base_typeattr_1181;
+typeattribute sysfs_reset_dsp base_typeattr_1186;
+typeattribute sysfs_reset_dsp base_typeattr_1191;
+typeattribute sysfs_reset_dsp base_typeattr_1199;
+typeattribute sysfs_reset_dsp base_typeattr_1208;
+typeattribute sysfs_reset_dsp base_typeattr_1214;
+typeattribute sysfs_reset_dsp base_typeattr_1219;
+typeattribute sysfs_reset_dsp base_typeattr_1225;
+typeattribute sysfs_reset_dsp base_typeattr_1231;
+typeattribute sysfs_reset_dsp base_typeattr_1237;
+typeattribute sysfs_reset_dsp base_typeattr_1242;
+typeattribute sysfs_reset_dsp base_typeattr_1250;
+typeattribute sysfs_reset_dsp base_typeattr_1255;
+typeattribute sysfs_reset_dsp base_typeattr_1262;
+typeattribute sysfs_reset_dsp base_typeattr_1269;
 
 # --- sysfs_ro ---
-type sysfs_ro, fs_type, sysfs_type;
+type sysfs_ro, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_rt_calib ---
+typeattribute sysfs_rt_calib base_typeattr_1181;
+typeattribute sysfs_rt_calib base_typeattr_1186;
+typeattribute sysfs_rt_calib base_typeattr_1191;
+typeattribute sysfs_rt_calib base_typeattr_1199;
+typeattribute sysfs_rt_calib base_typeattr_1208;
+typeattribute sysfs_rt_calib base_typeattr_1214;
+typeattribute sysfs_rt_calib base_typeattr_1219;
+typeattribute sysfs_rt_calib base_typeattr_1225;
+typeattribute sysfs_rt_calib base_typeattr_1231;
+typeattribute sysfs_rt_calib base_typeattr_1237;
+typeattribute sysfs_rt_calib base_typeattr_1242;
+typeattribute sysfs_rt_calib base_typeattr_1250;
+typeattribute sysfs_rt_calib base_typeattr_1255;
+typeattribute sysfs_rt_calib base_typeattr_1262;
+typeattribute sysfs_rt_calib base_typeattr_1269;
+
+# --- sysfs_rt_param ---
+typeattribute sysfs_rt_param base_typeattr_1181;
+typeattribute sysfs_rt_param base_typeattr_1186;
+typeattribute sysfs_rt_param base_typeattr_1191;
+typeattribute sysfs_rt_param base_typeattr_1199;
+typeattribute sysfs_rt_param base_typeattr_1208;
+typeattribute sysfs_rt_param base_typeattr_1214;
+typeattribute sysfs_rt_param base_typeattr_1219;
+typeattribute sysfs_rt_param base_typeattr_1225;
+typeattribute sysfs_rt_param base_typeattr_1231;
+typeattribute sysfs_rt_param base_typeattr_1237;
+typeattribute sysfs_rt_param base_typeattr_1242;
+typeattribute sysfs_rt_param base_typeattr_1250;
+typeattribute sysfs_rt_param base_typeattr_1255;
+typeattribute sysfs_rt_param base_typeattr_1262;
+typeattribute sysfs_rt_param base_typeattr_1269;
 
 # --- sysfs_rtc ---
 typeattribute sysfs_rtc fs_type;
 typeattribute sysfs_rtc sysfs_type;
 
 # --- sysfs_rtmm ---
-type sysfs_rtmm, fs_type, sysfs_type;
+type sysfs_rtmm, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_sched_ext ---
+type sysfs_sched_ext, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_scp ---
+typeattribute sysfs_scp base_typeattr_1181;
+typeattribute sysfs_scp base_typeattr_1186;
+typeattribute sysfs_scp base_typeattr_1191;
+typeattribute sysfs_scp base_typeattr_1199;
+typeattribute sysfs_scp base_typeattr_1208;
+typeattribute sysfs_scp base_typeattr_1214;
+typeattribute sysfs_scp base_typeattr_1219;
+typeattribute sysfs_scp base_typeattr_1225;
+typeattribute sysfs_scp base_typeattr_1231;
+typeattribute sysfs_scp base_typeattr_1237;
+typeattribute sysfs_scp base_typeattr_1242;
+typeattribute sysfs_scp base_typeattr_1250;
+typeattribute sysfs_scp base_typeattr_1255;
+typeattribute sysfs_scp base_typeattr_1262;
+typeattribute sysfs_scp base_typeattr_1269;
+
+# --- sysfs_sensor ---
+typeattribute sysfs_sensor base_typeattr_1181;
+typeattribute sysfs_sensor base_typeattr_1186;
+typeattribute sysfs_sensor base_typeattr_1191;
+typeattribute sysfs_sensor base_typeattr_1199;
+typeattribute sysfs_sensor base_typeattr_1208;
+typeattribute sysfs_sensor base_typeattr_1214;
+typeattribute sysfs_sensor base_typeattr_1219;
+typeattribute sysfs_sensor base_typeattr_1225;
+typeattribute sysfs_sensor base_typeattr_1231;
+typeattribute sysfs_sensor base_typeattr_1237;
+typeattribute sysfs_sensor base_typeattr_1242;
+typeattribute sysfs_sensor base_typeattr_1250;
+typeattribute sysfs_sensor base_typeattr_1255;
+typeattribute sysfs_sensor base_typeattr_1262;
+typeattribute sysfs_sensor base_typeattr_1269;
+
+# --- sysfs_simtray_status ---
+typeattribute sysfs_simtray_status base_typeattr_1181;
+typeattribute sysfs_simtray_status base_typeattr_1186;
+typeattribute sysfs_simtray_status base_typeattr_1191;
+typeattribute sysfs_simtray_status base_typeattr_1199;
+typeattribute sysfs_simtray_status base_typeattr_1208;
+typeattribute sysfs_simtray_status base_typeattr_1214;
+typeattribute sysfs_simtray_status base_typeattr_1219;
+typeattribute sysfs_simtray_status base_typeattr_1225;
+typeattribute sysfs_simtray_status base_typeattr_1231;
+typeattribute sysfs_simtray_status base_typeattr_1237;
+typeattribute sysfs_simtray_status base_typeattr_1242;
+typeattribute sysfs_simtray_status base_typeattr_1250;
+typeattribute sysfs_simtray_status base_typeattr_1255;
+typeattribute sysfs_simtray_status base_typeattr_1262;
+typeattribute sysfs_simtray_status base_typeattr_1269;
 
 # --- sysfs_smartcache ---
-type sysfs_smartcache, fs_type, sysfs_type;
+type sysfs_smartcache, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_soc ---
+typeattribute sysfs_soc base_typeattr_1181;
+typeattribute sysfs_soc base_typeattr_1186;
+typeattribute sysfs_soc base_typeattr_1191;
+typeattribute sysfs_soc base_typeattr_1199;
+typeattribute sysfs_soc base_typeattr_1208;
+typeattribute sysfs_soc base_typeattr_1214;
+typeattribute sysfs_soc base_typeattr_1219;
+typeattribute sysfs_soc base_typeattr_1225;
+typeattribute sysfs_soc base_typeattr_1231;
+typeattribute sysfs_soc base_typeattr_1237;
+typeattribute sysfs_soc base_typeattr_1242;
+typeattribute sysfs_soc base_typeattr_1250;
+typeattribute sysfs_soc base_typeattr_1255;
+typeattribute sysfs_soc base_typeattr_1262;
+typeattribute sysfs_soc base_typeattr_1269;
+
+# --- sysfs_soc_ccb_gear ---
+typeattribute sysfs_soc_ccb_gear base_typeattr_1181;
+typeattribute sysfs_soc_ccb_gear base_typeattr_1186;
+typeattribute sysfs_soc_ccb_gear base_typeattr_1191;
+typeattribute sysfs_soc_ccb_gear base_typeattr_1199;
+typeattribute sysfs_soc_ccb_gear base_typeattr_1208;
+typeattribute sysfs_soc_ccb_gear base_typeattr_1214;
+typeattribute sysfs_soc_ccb_gear base_typeattr_1219;
+typeattribute sysfs_soc_ccb_gear base_typeattr_1225;
+typeattribute sysfs_soc_ccb_gear base_typeattr_1231;
+typeattribute sysfs_soc_ccb_gear base_typeattr_1237;
+typeattribute sysfs_soc_ccb_gear base_typeattr_1242;
+typeattribute sysfs_soc_ccb_gear base_typeattr_1250;
+typeattribute sysfs_soc_ccb_gear base_typeattr_1255;
+typeattribute sysfs_soc_ccb_gear base_typeattr_1262;
+typeattribute sysfs_soc_ccb_gear base_typeattr_1269;
 
 # --- sysfs_speedui ---
-type sysfs_speedui, fs_type, sysfs_type;
+type sysfs_speedui, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_spm ---
+typeattribute sysfs_spm base_typeattr_1181;
+typeattribute sysfs_spm base_typeattr_1186;
+typeattribute sysfs_spm base_typeattr_1191;
+typeattribute sysfs_spm base_typeattr_1199;
+typeattribute sysfs_spm base_typeattr_1208;
+typeattribute sysfs_spm base_typeattr_1214;
+typeattribute sysfs_spm base_typeattr_1219;
+typeattribute sysfs_spm base_typeattr_1225;
+typeattribute sysfs_spm base_typeattr_1231;
+typeattribute sysfs_spm base_typeattr_1237;
+typeattribute sysfs_spm base_typeattr_1242;
+typeattribute sysfs_spm base_typeattr_1250;
+typeattribute sysfs_spm base_typeattr_1255;
+typeattribute sysfs_spm base_typeattr_1262;
+typeattribute sysfs_spm base_typeattr_1269;
+
+# --- sysfs_sspm ---
+typeattribute sysfs_sspm base_typeattr_1181;
+typeattribute sysfs_sspm base_typeattr_1186;
+typeattribute sysfs_sspm base_typeattr_1191;
+typeattribute sysfs_sspm base_typeattr_1199;
+typeattribute sysfs_sspm base_typeattr_1208;
+typeattribute sysfs_sspm base_typeattr_1214;
+typeattribute sysfs_sspm base_typeattr_1219;
+typeattribute sysfs_sspm base_typeattr_1225;
+typeattribute sysfs_sspm base_typeattr_1231;
+typeattribute sysfs_sspm base_typeattr_1237;
+typeattribute sysfs_sspm base_typeattr_1242;
+typeattribute sysfs_sspm base_typeattr_1250;
+typeattribute sysfs_sspm base_typeattr_1255;
+typeattribute sysfs_sspm base_typeattr_1262;
+typeattribute sysfs_sspm base_typeattr_1269;
+
+# --- sysfs_ssw ---
+typeattribute sysfs_ssw base_typeattr_1181;
+typeattribute sysfs_ssw base_typeattr_1186;
+typeattribute sysfs_ssw base_typeattr_1191;
+typeattribute sysfs_ssw base_typeattr_1199;
+typeattribute sysfs_ssw base_typeattr_1208;
+typeattribute sysfs_ssw base_typeattr_1214;
+typeattribute sysfs_ssw base_typeattr_1219;
+typeattribute sysfs_ssw base_typeattr_1225;
+typeattribute sysfs_ssw base_typeattr_1231;
+typeattribute sysfs_ssw base_typeattr_1237;
+typeattribute sysfs_ssw base_typeattr_1242;
+typeattribute sysfs_ssw base_typeattr_1250;
+typeattribute sysfs_ssw base_typeattr_1255;
+typeattribute sysfs_ssw base_typeattr_1262;
+typeattribute sysfs_ssw base_typeattr_1269;
+
+# --- sysfs_suspend_params ---
+typeattribute sysfs_suspend_params fs_type;
+typeattribute sysfs_suspend_params sysfs_type;
 
 # --- sysfs_suspend_stats ---
 typeattribute sysfs_suspend_stats fs_type;
@@ -280,7 +2075,56 @@ typeattribute sysfs_switch sysfs_type;
 typeattribute sysfs_sync_on_suspend fs_type;
 typeattribute sysfs_sync_on_suspend sysfs_type;
 
+# --- sysfs_systracker ---
+typeattribute sysfs_systracker base_typeattr_1181;
+typeattribute sysfs_systracker base_typeattr_1186;
+typeattribute sysfs_systracker base_typeattr_1191;
+typeattribute sysfs_systracker base_typeattr_1199;
+typeattribute sysfs_systracker base_typeattr_1208;
+typeattribute sysfs_systracker base_typeattr_1214;
+typeattribute sysfs_systracker base_typeattr_1219;
+typeattribute sysfs_systracker base_typeattr_1225;
+typeattribute sysfs_systracker base_typeattr_1231;
+typeattribute sysfs_systracker base_typeattr_1237;
+typeattribute sysfs_systracker base_typeattr_1242;
+typeattribute sysfs_systracker base_typeattr_1250;
+typeattribute sysfs_systracker base_typeattr_1255;
+typeattribute sysfs_systracker base_typeattr_1262;
+typeattribute sysfs_systracker base_typeattr_1269;
+
+# --- sysfs_task_turbo ---
+typeattribute sysfs_task_turbo base_typeattr_1181;
+typeattribute sysfs_task_turbo base_typeattr_1186;
+typeattribute sysfs_task_turbo base_typeattr_1191;
+typeattribute sysfs_task_turbo base_typeattr_1199;
+typeattribute sysfs_task_turbo base_typeattr_1208;
+typeattribute sysfs_task_turbo base_typeattr_1214;
+typeattribute sysfs_task_turbo base_typeattr_1219;
+typeattribute sysfs_task_turbo base_typeattr_1225;
+typeattribute sysfs_task_turbo base_typeattr_1231;
+typeattribute sysfs_task_turbo base_typeattr_1237;
+typeattribute sysfs_task_turbo base_typeattr_1242;
+typeattribute sysfs_task_turbo base_typeattr_1250;
+typeattribute sysfs_task_turbo base_typeattr_1255;
+typeattribute sysfs_task_turbo base_typeattr_1262;
+typeattribute sysfs_task_turbo base_typeattr_1269;
+
 # --- sysfs_therm ---
+typeattribute sysfs_therm base_typeattr_1181;
+typeattribute sysfs_therm base_typeattr_1186;
+typeattribute sysfs_therm base_typeattr_1191;
+typeattribute sysfs_therm base_typeattr_1199;
+typeattribute sysfs_therm base_typeattr_1208;
+typeattribute sysfs_therm base_typeattr_1214;
+typeattribute sysfs_therm base_typeattr_1219;
+typeattribute sysfs_therm base_typeattr_1225;
+typeattribute sysfs_therm base_typeattr_1231;
+typeattribute sysfs_therm base_typeattr_1237;
+typeattribute sysfs_therm base_typeattr_1242;
+typeattribute sysfs_therm base_typeattr_1250;
+typeattribute sysfs_therm base_typeattr_1255;
+typeattribute sysfs_therm base_typeattr_1262;
+typeattribute sysfs_therm base_typeattr_1269;
 typeattribute sysfs_therm fs_type;
 typeattribute sysfs_therm sysfs_type;
 
@@ -288,16 +2132,198 @@ typeattribute sysfs_therm sysfs_type;
 typeattribute sysfs_thermal fs_type;
 typeattribute sysfs_thermal sysfs_type;
 
+# --- sysfs_thermal_sram ---
+typeattribute sysfs_thermal_sram base_typeattr_1181;
+typeattribute sysfs_thermal_sram base_typeattr_1186;
+typeattribute sysfs_thermal_sram base_typeattr_1191;
+typeattribute sysfs_thermal_sram base_typeattr_1199;
+typeattribute sysfs_thermal_sram base_typeattr_1208;
+typeattribute sysfs_thermal_sram base_typeattr_1214;
+typeattribute sysfs_thermal_sram base_typeattr_1219;
+typeattribute sysfs_thermal_sram base_typeattr_1225;
+typeattribute sysfs_thermal_sram base_typeattr_1231;
+typeattribute sysfs_thermal_sram base_typeattr_1237;
+typeattribute sysfs_thermal_sram base_typeattr_1242;
+typeattribute sysfs_thermal_sram base_typeattr_1250;
+typeattribute sysfs_thermal_sram base_typeattr_1255;
+typeattribute sysfs_thermal_sram base_typeattr_1262;
+typeattribute sysfs_thermal_sram base_typeattr_1269;
+
 # --- sysfs_thermald ---
-type sysfs_thermald, fs_type, sysfs_type;
+type sysfs_thermald, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_thunderbolt ---
+typeattribute sysfs_thunderbolt fs_type;
+typeattribute sysfs_thunderbolt sysfs_type;
+
+# --- sysfs_ti_battery ---
+typeattribute sysfs_ti_battery base_typeattr_1181;
+typeattribute sysfs_ti_battery base_typeattr_1186;
+typeattribute sysfs_ti_battery base_typeattr_1191;
+typeattribute sysfs_ti_battery base_typeattr_1199;
+typeattribute sysfs_ti_battery base_typeattr_1208;
+typeattribute sysfs_ti_battery base_typeattr_1214;
+typeattribute sysfs_ti_battery base_typeattr_1219;
+typeattribute sysfs_ti_battery base_typeattr_1225;
+typeattribute sysfs_ti_battery base_typeattr_1231;
+typeattribute sysfs_ti_battery base_typeattr_1237;
+typeattribute sysfs_ti_battery base_typeattr_1242;
+typeattribute sysfs_ti_battery base_typeattr_1250;
+typeattribute sysfs_ti_battery base_typeattr_1255;
+typeattribute sysfs_ti_battery base_typeattr_1262;
+typeattribute sysfs_ti_battery base_typeattr_1269;
+
+# --- sysfs_touch_hostprocess ---
+typeattribute sysfs_touch_hostprocess base_typeattr_1181;
+typeattribute sysfs_touch_hostprocess base_typeattr_1186;
+typeattribute sysfs_touch_hostprocess base_typeattr_1191;
+typeattribute sysfs_touch_hostprocess base_typeattr_1199;
+typeattribute sysfs_touch_hostprocess base_typeattr_1208;
+typeattribute sysfs_touch_hostprocess base_typeattr_1214;
+typeattribute sysfs_touch_hostprocess base_typeattr_1219;
+typeattribute sysfs_touch_hostprocess base_typeattr_1225;
+typeattribute sysfs_touch_hostprocess base_typeattr_1231;
+typeattribute sysfs_touch_hostprocess base_typeattr_1237;
+typeattribute sysfs_touch_hostprocess base_typeattr_1242;
+typeattribute sysfs_touch_hostprocess base_typeattr_1250;
+typeattribute sysfs_touch_hostprocess base_typeattr_1255;
+typeattribute sysfs_touch_hostprocess base_typeattr_1262;
+typeattribute sysfs_touch_hostprocess base_typeattr_1269;
+
+# --- sysfs_touch_suspend ---
+typeattribute sysfs_touch_suspend base_typeattr_1181;
+typeattribute sysfs_touch_suspend base_typeattr_1186;
+typeattribute sysfs_touch_suspend base_typeattr_1191;
+typeattribute sysfs_touch_suspend base_typeattr_1199;
+typeattribute sysfs_touch_suspend base_typeattr_1208;
+typeattribute sysfs_touch_suspend base_typeattr_1214;
+typeattribute sysfs_touch_suspend base_typeattr_1219;
+typeattribute sysfs_touch_suspend base_typeattr_1225;
+typeattribute sysfs_touch_suspend base_typeattr_1231;
+typeattribute sysfs_touch_suspend base_typeattr_1237;
+typeattribute sysfs_touch_suspend base_typeattr_1242;
+typeattribute sysfs_touch_suspend base_typeattr_1250;
+typeattribute sysfs_touch_suspend base_typeattr_1255;
+typeattribute sysfs_touch_suspend base_typeattr_1262;
+typeattribute sysfs_touch_suspend base_typeattr_1269;
+
+# --- sysfs_touchraw_update ---
+typeattribute sysfs_touchraw_update base_typeattr_1181;
+typeattribute sysfs_touchraw_update base_typeattr_1186;
+typeattribute sysfs_touchraw_update base_typeattr_1191;
+typeattribute sysfs_touchraw_update base_typeattr_1199;
+typeattribute sysfs_touchraw_update base_typeattr_1208;
+typeattribute sysfs_touchraw_update base_typeattr_1214;
+typeattribute sysfs_touchraw_update base_typeattr_1219;
+typeattribute sysfs_touchraw_update base_typeattr_1225;
+typeattribute sysfs_touchraw_update base_typeattr_1231;
+typeattribute sysfs_touchraw_update base_typeattr_1237;
+typeattribute sysfs_touchraw_update base_typeattr_1242;
+typeattribute sysfs_touchraw_update base_typeattr_1250;
+typeattribute sysfs_touchraw_update base_typeattr_1255;
+typeattribute sysfs_touchraw_update base_typeattr_1262;
+typeattribute sysfs_touchraw_update base_typeattr_1269;
+
+# --- sysfs_tp_fodstatus ---
+typeattribute sysfs_tp_fodstatus base_typeattr_1181;
+typeattribute sysfs_tp_fodstatus base_typeattr_1186;
+typeattribute sysfs_tp_fodstatus base_typeattr_1191;
+typeattribute sysfs_tp_fodstatus base_typeattr_1199;
+typeattribute sysfs_tp_fodstatus base_typeattr_1208;
+typeattribute sysfs_tp_fodstatus base_typeattr_1214;
+typeattribute sysfs_tp_fodstatus base_typeattr_1219;
+typeattribute sysfs_tp_fodstatus base_typeattr_1225;
+typeattribute sysfs_tp_fodstatus base_typeattr_1231;
+typeattribute sysfs_tp_fodstatus base_typeattr_1237;
+typeattribute sysfs_tp_fodstatus base_typeattr_1242;
+typeattribute sysfs_tp_fodstatus base_typeattr_1250;
+typeattribute sysfs_tp_fodstatus base_typeattr_1255;
+typeattribute sysfs_tp_fodstatus base_typeattr_1262;
+typeattribute sysfs_tp_fodstatus base_typeattr_1269;
+
+# --- sysfs_tp_virtual_prox ---
+typeattribute sysfs_tp_virtual_prox base_typeattr_1181;
+typeattribute sysfs_tp_virtual_prox base_typeattr_1186;
+typeattribute sysfs_tp_virtual_prox base_typeattr_1191;
+typeattribute sysfs_tp_virtual_prox base_typeattr_1199;
+typeattribute sysfs_tp_virtual_prox base_typeattr_1208;
+typeattribute sysfs_tp_virtual_prox base_typeattr_1214;
+typeattribute sysfs_tp_virtual_prox base_typeattr_1219;
+typeattribute sysfs_tp_virtual_prox base_typeattr_1225;
+typeattribute sysfs_tp_virtual_prox base_typeattr_1231;
+typeattribute sysfs_tp_virtual_prox base_typeattr_1237;
+typeattribute sysfs_tp_virtual_prox base_typeattr_1242;
+typeattribute sysfs_tp_virtual_prox base_typeattr_1250;
+typeattribute sysfs_tp_virtual_prox base_typeattr_1255;
+typeattribute sysfs_tp_virtual_prox base_typeattr_1262;
+typeattribute sysfs_tp_virtual_prox base_typeattr_1269;
+
+# --- sysfs_tpd_setting ---
+typeattribute sysfs_tpd_setting base_typeattr_1181;
+typeattribute sysfs_tpd_setting base_typeattr_1186;
+typeattribute sysfs_tpd_setting base_typeattr_1191;
+typeattribute sysfs_tpd_setting base_typeattr_1199;
+typeattribute sysfs_tpd_setting base_typeattr_1208;
+typeattribute sysfs_tpd_setting base_typeattr_1214;
+typeattribute sysfs_tpd_setting base_typeattr_1219;
+typeattribute sysfs_tpd_setting base_typeattr_1225;
+typeattribute sysfs_tpd_setting base_typeattr_1231;
+typeattribute sysfs_tpd_setting base_typeattr_1237;
+typeattribute sysfs_tpd_setting base_typeattr_1242;
+typeattribute sysfs_tpd_setting base_typeattr_1250;
+typeattribute sysfs_tpd_setting base_typeattr_1255;
+typeattribute sysfs_tpd_setting base_typeattr_1262;
+typeattribute sysfs_tpd_setting base_typeattr_1269;
 
 # --- sysfs_transparent_hugepage ---
 typeattribute sysfs_transparent_hugepage fs_type;
 typeattribute sysfs_transparent_hugepage sysfs_type;
 
+# --- sysfs_typec ---
+typeattribute sysfs_typec fs_type;
+typeattribute sysfs_typec sysfs_type;
+
+# --- sysfs_uart_info ---
+typeattribute sysfs_uart_info base_typeattr_1181;
+typeattribute sysfs_uart_info base_typeattr_1186;
+typeattribute sysfs_uart_info base_typeattr_1191;
+typeattribute sysfs_uart_info base_typeattr_1199;
+typeattribute sysfs_uart_info base_typeattr_1208;
+typeattribute sysfs_uart_info base_typeattr_1214;
+typeattribute sysfs_uart_info base_typeattr_1219;
+typeattribute sysfs_uart_info base_typeattr_1225;
+typeattribute sysfs_uart_info base_typeattr_1231;
+typeattribute sysfs_uart_info base_typeattr_1237;
+typeattribute sysfs_uart_info base_typeattr_1242;
+typeattribute sysfs_uart_info base_typeattr_1250;
+typeattribute sysfs_uart_info base_typeattr_1255;
+typeattribute sysfs_uart_info base_typeattr_1262;
+typeattribute sysfs_uart_info base_typeattr_1269;
+
+# --- sysfs_ublk ---
+typeattribute sysfs_ublk fs_type;
+typeattribute sysfs_ublk sysfs_type;
+
 # --- sysfs_udc ---
 typeattribute sysfs_udc fs_type;
 typeattribute sysfs_udc sysfs_type;
+
+# --- sysfs_ufs ---
+typeattribute sysfs_ufs base_typeattr_1181;
+typeattribute sysfs_ufs base_typeattr_1186;
+typeattribute sysfs_ufs base_typeattr_1191;
+typeattribute sysfs_ufs base_typeattr_1199;
+typeattribute sysfs_ufs base_typeattr_1208;
+typeattribute sysfs_ufs base_typeattr_1214;
+typeattribute sysfs_ufs base_typeattr_1219;
+typeattribute sysfs_ufs base_typeattr_1225;
+typeattribute sysfs_ufs base_typeattr_1231;
+typeattribute sysfs_ufs base_typeattr_1237;
+typeattribute sysfs_ufs base_typeattr_1242;
+typeattribute sysfs_ufs base_typeattr_1250;
+typeattribute sysfs_ufs base_typeattr_1255;
+typeattribute sysfs_ufs base_typeattr_1262;
+typeattribute sysfs_ufs base_typeattr_1269;
 
 # --- sysfs_uhid ---
 typeattribute sysfs_uhid fs_type;
@@ -308,7 +2334,7 @@ typeattribute sysfs_uio fs_type;
 typeattribute sysfs_uio sysfs_type;
 
 # --- sysfs_union_power ---
-type sysfs_union_power, fs_type, sysfs_type;
+type sysfs_union_power, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
 
 # --- sysfs_uprobe ---
 typeattribute sysfs_uprobe fs_type;
@@ -318,15 +2344,125 @@ typeattribute sysfs_uprobe sysfs_type;
 typeattribute sysfs_usb fs_type;
 typeattribute sysfs_usb sysfs_type;
 
+# --- sysfs_usb_nonplat ---
+typeattribute sysfs_usb_nonplat base_typeattr_1181;
+typeattribute sysfs_usb_nonplat base_typeattr_1186;
+typeattribute sysfs_usb_nonplat base_typeattr_1191;
+typeattribute sysfs_usb_nonplat base_typeattr_1199;
+typeattribute sysfs_usb_nonplat base_typeattr_1208;
+typeattribute sysfs_usb_nonplat base_typeattr_1214;
+typeattribute sysfs_usb_nonplat base_typeattr_1219;
+typeattribute sysfs_usb_nonplat base_typeattr_1225;
+typeattribute sysfs_usb_nonplat base_typeattr_1231;
+typeattribute sysfs_usb_nonplat base_typeattr_1237;
+typeattribute sysfs_usb_nonplat base_typeattr_1242;
+typeattribute sysfs_usb_nonplat base_typeattr_1250;
+typeattribute sysfs_usb_nonplat base_typeattr_1255;
+typeattribute sysfs_usb_nonplat base_typeattr_1262;
+typeattribute sysfs_usb_nonplat base_typeattr_1269;
+
+# --- sysfs_usb_pd ---
+typeattribute sysfs_usb_pd fs_type;
+typeattribute sysfs_usb_pd sysfs_type;
+
 # --- sysfs_usb_plat ---
-type sysfs_usb_plat, fs_type, sysfs_type;
+type sysfs_usb_plat, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_usb_supply ---
+typeattribute sysfs_usb_supply base_typeattr_1181;
+typeattribute sysfs_usb_supply base_typeattr_1186;
+typeattribute sysfs_usb_supply base_typeattr_1191;
+typeattribute sysfs_usb_supply base_typeattr_1199;
+typeattribute sysfs_usb_supply base_typeattr_1208;
+typeattribute sysfs_usb_supply base_typeattr_1214;
+typeattribute sysfs_usb_supply base_typeattr_1219;
+typeattribute sysfs_usb_supply base_typeattr_1225;
+typeattribute sysfs_usb_supply base_typeattr_1231;
+typeattribute sysfs_usb_supply base_typeattr_1237;
+typeattribute sysfs_usb_supply base_typeattr_1242;
+typeattribute sysfs_usb_supply base_typeattr_1250;
+typeattribute sysfs_usb_supply base_typeattr_1255;
+typeattribute sysfs_usb_supply base_typeattr_1262;
+typeattribute sysfs_usb_supply base_typeattr_1269;
+
+# --- sysfs_usbcore ---
+typeattribute sysfs_usbcore fs_type;
+typeattribute sysfs_usbcore sysfs_type;
+
+# --- sysfs_usbpd_device ---
+typeattribute sysfs_usbpd_device base_typeattr_1181;
+typeattribute sysfs_usbpd_device base_typeattr_1186;
+typeattribute sysfs_usbpd_device base_typeattr_1191;
+typeattribute sysfs_usbpd_device base_typeattr_1199;
+typeattribute sysfs_usbpd_device base_typeattr_1208;
+typeattribute sysfs_usbpd_device base_typeattr_1214;
+typeattribute sysfs_usbpd_device base_typeattr_1219;
+typeattribute sysfs_usbpd_device base_typeattr_1225;
+typeattribute sysfs_usbpd_device base_typeattr_1231;
+typeattribute sysfs_usbpd_device base_typeattr_1237;
+typeattribute sysfs_usbpd_device base_typeattr_1242;
+typeattribute sysfs_usbpd_device base_typeattr_1250;
+typeattribute sysfs_usbpd_device base_typeattr_1255;
+typeattribute sysfs_usbpd_device base_typeattr_1262;
+typeattribute sysfs_usbpd_device base_typeattr_1269;
 
 # --- sysfs_usermodehelper ---
 typeattribute sysfs_usermodehelper fs_type;
 typeattribute sysfs_usermodehelper sysfs_type;
 
 # --- sysfs_vbus ---
-type sysfs_vbus, fs_type, sysfs_type;
+type sysfs_vbus, base_typeattr_1181, base_typeattr_1186, base_typeattr_1191, base_typeattr_1199, base_typeattr_1208, base_typeattr_1214, base_typeattr_1219, base_typeattr_1225, base_typeattr_1231, base_typeattr_1237, base_typeattr_1242, base_typeattr_1250, base_typeattr_1255, base_typeattr_1262, base_typeattr_1269, fs_type, sysfs_type;
+
+# --- sysfs_vcore_debug ---
+typeattribute sysfs_vcore_debug base_typeattr_1181;
+typeattribute sysfs_vcore_debug base_typeattr_1186;
+typeattribute sysfs_vcore_debug base_typeattr_1191;
+typeattribute sysfs_vcore_debug base_typeattr_1199;
+typeattribute sysfs_vcore_debug base_typeattr_1208;
+typeattribute sysfs_vcore_debug base_typeattr_1214;
+typeattribute sysfs_vcore_debug base_typeattr_1219;
+typeattribute sysfs_vcore_debug base_typeattr_1225;
+typeattribute sysfs_vcore_debug base_typeattr_1231;
+typeattribute sysfs_vcore_debug base_typeattr_1237;
+typeattribute sysfs_vcore_debug base_typeattr_1242;
+typeattribute sysfs_vcore_debug base_typeattr_1250;
+typeattribute sysfs_vcore_debug base_typeattr_1255;
+typeattribute sysfs_vcore_debug base_typeattr_1262;
+typeattribute sysfs_vcore_debug base_typeattr_1269;
+
+# --- sysfs_vcorefs_pwrctrl ---
+typeattribute sysfs_vcorefs_pwrctrl base_typeattr_1181;
+typeattribute sysfs_vcorefs_pwrctrl base_typeattr_1186;
+typeattribute sysfs_vcorefs_pwrctrl base_typeattr_1191;
+typeattribute sysfs_vcorefs_pwrctrl base_typeattr_1199;
+typeattribute sysfs_vcorefs_pwrctrl base_typeattr_1208;
+typeattribute sysfs_vcorefs_pwrctrl base_typeattr_1214;
+typeattribute sysfs_vcorefs_pwrctrl base_typeattr_1219;
+typeattribute sysfs_vcorefs_pwrctrl base_typeattr_1225;
+typeattribute sysfs_vcorefs_pwrctrl base_typeattr_1231;
+typeattribute sysfs_vcorefs_pwrctrl base_typeattr_1237;
+typeattribute sysfs_vcorefs_pwrctrl base_typeattr_1242;
+typeattribute sysfs_vcorefs_pwrctrl base_typeattr_1250;
+typeattribute sysfs_vcorefs_pwrctrl base_typeattr_1255;
+typeattribute sysfs_vcorefs_pwrctrl base_typeattr_1262;
+typeattribute sysfs_vcorefs_pwrctrl base_typeattr_1269;
+
+# --- sysfs_vcp ---
+typeattribute sysfs_vcp base_typeattr_1181;
+typeattribute sysfs_vcp base_typeattr_1186;
+typeattribute sysfs_vcp base_typeattr_1191;
+typeattribute sysfs_vcp base_typeattr_1199;
+typeattribute sysfs_vcp base_typeattr_1208;
+typeattribute sysfs_vcp base_typeattr_1214;
+typeattribute sysfs_vcp base_typeattr_1219;
+typeattribute sysfs_vcp base_typeattr_1225;
+typeattribute sysfs_vcp base_typeattr_1231;
+typeattribute sysfs_vcp base_typeattr_1237;
+typeattribute sysfs_vcp base_typeattr_1242;
+typeattribute sysfs_vcp base_typeattr_1250;
+typeattribute sysfs_vcp base_typeattr_1255;
+typeattribute sysfs_vcp base_typeattr_1262;
+typeattribute sysfs_vcp base_typeattr_1269;
 
 # --- sysfs_vendor_sched ---
 typeattribute sysfs_vendor_sched fs_type;
@@ -335,6 +2471,40 @@ typeattribute sysfs_vendor_sched sysfs_type;
 # --- sysfs_vibrator ---
 typeattribute sysfs_vibrator fs_type;
 typeattribute sysfs_vibrator sysfs_type;
+
+# --- sysfs_vibrator_setting ---
+typeattribute sysfs_vibrator_setting base_typeattr_1181;
+typeattribute sysfs_vibrator_setting base_typeattr_1186;
+typeattribute sysfs_vibrator_setting base_typeattr_1191;
+typeattribute sysfs_vibrator_setting base_typeattr_1199;
+typeattribute sysfs_vibrator_setting base_typeattr_1208;
+typeattribute sysfs_vibrator_setting base_typeattr_1214;
+typeattribute sysfs_vibrator_setting base_typeattr_1219;
+typeattribute sysfs_vibrator_setting base_typeattr_1225;
+typeattribute sysfs_vibrator_setting base_typeattr_1231;
+typeattribute sysfs_vibrator_setting base_typeattr_1237;
+typeattribute sysfs_vibrator_setting base_typeattr_1242;
+typeattribute sysfs_vibrator_setting base_typeattr_1250;
+typeattribute sysfs_vibrator_setting base_typeattr_1255;
+typeattribute sysfs_vibrator_setting base_typeattr_1262;
+typeattribute sysfs_vibrator_setting base_typeattr_1269;
+
+# --- sysfs_vpd ---
+typeattribute sysfs_vpd base_typeattr_1181;
+typeattribute sysfs_vpd base_typeattr_1186;
+typeattribute sysfs_vpd base_typeattr_1191;
+typeattribute sysfs_vpd base_typeattr_1199;
+typeattribute sysfs_vpd base_typeattr_1208;
+typeattribute sysfs_vpd base_typeattr_1214;
+typeattribute sysfs_vpd base_typeattr_1219;
+typeattribute sysfs_vpd base_typeattr_1225;
+typeattribute sysfs_vpd base_typeattr_1231;
+typeattribute sysfs_vpd base_typeattr_1237;
+typeattribute sysfs_vpd base_typeattr_1242;
+typeattribute sysfs_vpd base_typeattr_1250;
+typeattribute sysfs_vpd base_typeattr_1255;
+typeattribute sysfs_vpd base_typeattr_1262;
+typeattribute sysfs_vpd base_typeattr_1269;
 
 # --- sysfs_wake_lock ---
 typeattribute sysfs_wake_lock fs_type;
@@ -348,9 +2518,77 @@ typeattribute sysfs_wakeup sysfs_type;
 typeattribute sysfs_wakeup_reasons fs_type;
 typeattribute sysfs_wakeup_reasons sysfs_type;
 
+# --- sysfs_wireless_supply ---
+typeattribute sysfs_wireless_supply base_typeattr_1181;
+typeattribute sysfs_wireless_supply base_typeattr_1186;
+typeattribute sysfs_wireless_supply base_typeattr_1191;
+typeattribute sysfs_wireless_supply base_typeattr_1199;
+typeattribute sysfs_wireless_supply base_typeattr_1208;
+typeattribute sysfs_wireless_supply base_typeattr_1214;
+typeattribute sysfs_wireless_supply base_typeattr_1219;
+typeattribute sysfs_wireless_supply base_typeattr_1225;
+typeattribute sysfs_wireless_supply base_typeattr_1231;
+typeattribute sysfs_wireless_supply base_typeattr_1237;
+typeattribute sysfs_wireless_supply base_typeattr_1242;
+typeattribute sysfs_wireless_supply base_typeattr_1250;
+typeattribute sysfs_wireless_supply base_typeattr_1255;
+typeattribute sysfs_wireless_supply base_typeattr_1262;
+typeattribute sysfs_wireless_supply base_typeattr_1269;
+
 # --- sysfs_wlan_fwpath ---
 typeattribute sysfs_wlan_fwpath fs_type;
 typeattribute sysfs_wlan_fwpath sysfs_type;
+
+# --- sysfs_wwan_fsm_state ---
+typeattribute sysfs_wwan_fsm_state base_typeattr_1181;
+typeattribute sysfs_wwan_fsm_state base_typeattr_1186;
+typeattribute sysfs_wwan_fsm_state base_typeattr_1191;
+typeattribute sysfs_wwan_fsm_state base_typeattr_1199;
+typeattribute sysfs_wwan_fsm_state base_typeattr_1208;
+typeattribute sysfs_wwan_fsm_state base_typeattr_1214;
+typeattribute sysfs_wwan_fsm_state base_typeattr_1219;
+typeattribute sysfs_wwan_fsm_state base_typeattr_1225;
+typeattribute sysfs_wwan_fsm_state base_typeattr_1231;
+typeattribute sysfs_wwan_fsm_state base_typeattr_1237;
+typeattribute sysfs_wwan_fsm_state base_typeattr_1242;
+typeattribute sysfs_wwan_fsm_state base_typeattr_1250;
+typeattribute sysfs_wwan_fsm_state base_typeattr_1255;
+typeattribute sysfs_wwan_fsm_state base_typeattr_1262;
+typeattribute sysfs_wwan_fsm_state base_typeattr_1269;
+
+# --- sysfs_wwan_mtk_device_ctrl ---
+typeattribute sysfs_wwan_mtk_device_ctrl base_typeattr_1181;
+typeattribute sysfs_wwan_mtk_device_ctrl base_typeattr_1186;
+typeattribute sysfs_wwan_mtk_device_ctrl base_typeattr_1191;
+typeattribute sysfs_wwan_mtk_device_ctrl base_typeattr_1199;
+typeattribute sysfs_wwan_mtk_device_ctrl base_typeattr_1208;
+typeattribute sysfs_wwan_mtk_device_ctrl base_typeattr_1214;
+typeattribute sysfs_wwan_mtk_device_ctrl base_typeattr_1219;
+typeattribute sysfs_wwan_mtk_device_ctrl base_typeattr_1225;
+typeattribute sysfs_wwan_mtk_device_ctrl base_typeattr_1231;
+typeattribute sysfs_wwan_mtk_device_ctrl base_typeattr_1237;
+typeattribute sysfs_wwan_mtk_device_ctrl base_typeattr_1242;
+typeattribute sysfs_wwan_mtk_device_ctrl base_typeattr_1250;
+typeattribute sysfs_wwan_mtk_device_ctrl base_typeattr_1255;
+typeattribute sysfs_wwan_mtk_device_ctrl base_typeattr_1262;
+typeattribute sysfs_wwan_mtk_device_ctrl base_typeattr_1269;
+
+# --- sysfs_xgf ---
+typeattribute sysfs_xgf base_typeattr_1181;
+typeattribute sysfs_xgf base_typeattr_1186;
+typeattribute sysfs_xgf base_typeattr_1191;
+typeattribute sysfs_xgf base_typeattr_1199;
+typeattribute sysfs_xgf base_typeattr_1208;
+typeattribute sysfs_xgf base_typeattr_1214;
+typeattribute sysfs_xgf base_typeattr_1219;
+typeattribute sysfs_xgf base_typeattr_1225;
+typeattribute sysfs_xgf base_typeattr_1231;
+typeattribute sysfs_xgf base_typeattr_1237;
+typeattribute sysfs_xgf base_typeattr_1242;
+typeattribute sysfs_xgf base_typeattr_1250;
+typeattribute sysfs_xgf base_typeattr_1255;
+typeattribute sysfs_xgf base_typeattr_1262;
+typeattribute sysfs_xgf base_typeattr_1269;
 
 # --- sysfs_zram ---
 typeattribute sysfs_zram fs_type;
@@ -359,4 +2597,174 @@ typeattribute sysfs_zram sysfs_type;
 # --- sysfs_zram_uevent ---
 typeattribute sysfs_zram_uevent fs_type;
 typeattribute sysfs_zram_uevent sysfs_type;
+
+# --- vendor_sysfs_battery ---
+typeattribute vendor_sysfs_battery base_typeattr_1181;
+typeattribute vendor_sysfs_battery base_typeattr_1186;
+typeattribute vendor_sysfs_battery base_typeattr_1191;
+typeattribute vendor_sysfs_battery base_typeattr_1199;
+typeattribute vendor_sysfs_battery base_typeattr_1208;
+typeattribute vendor_sysfs_battery base_typeattr_1214;
+typeattribute vendor_sysfs_battery base_typeattr_1219;
+typeattribute vendor_sysfs_battery base_typeattr_1225;
+typeattribute vendor_sysfs_battery base_typeattr_1231;
+typeattribute vendor_sysfs_battery base_typeattr_1237;
+typeattribute vendor_sysfs_battery base_typeattr_1242;
+typeattribute vendor_sysfs_battery base_typeattr_1250;
+typeattribute vendor_sysfs_battery base_typeattr_1255;
+typeattribute vendor_sysfs_battery base_typeattr_1262;
+typeattribute vendor_sysfs_battery base_typeattr_1269;
+
+# --- vendor_sysfs_battery_supply ---
+typeattribute vendor_sysfs_battery_supply base_typeattr_1181;
+typeattribute vendor_sysfs_battery_supply base_typeattr_1186;
+typeattribute vendor_sysfs_battery_supply base_typeattr_1191;
+typeattribute vendor_sysfs_battery_supply base_typeattr_1199;
+typeattribute vendor_sysfs_battery_supply base_typeattr_1208;
+typeattribute vendor_sysfs_battery_supply base_typeattr_1214;
+typeattribute vendor_sysfs_battery_supply base_typeattr_1219;
+typeattribute vendor_sysfs_battery_supply base_typeattr_1225;
+typeattribute vendor_sysfs_battery_supply base_typeattr_1231;
+typeattribute vendor_sysfs_battery_supply base_typeattr_1237;
+typeattribute vendor_sysfs_battery_supply base_typeattr_1242;
+typeattribute vendor_sysfs_battery_supply base_typeattr_1250;
+typeattribute vendor_sysfs_battery_supply base_typeattr_1255;
+typeattribute vendor_sysfs_battery_supply base_typeattr_1262;
+typeattribute vendor_sysfs_battery_supply base_typeattr_1269;
+
+# --- vendor_sysfs_displayfeature ---
+typeattribute vendor_sysfs_displayfeature base_typeattr_1181;
+typeattribute vendor_sysfs_displayfeature base_typeattr_1186;
+typeattribute vendor_sysfs_displayfeature base_typeattr_1191;
+typeattribute vendor_sysfs_displayfeature base_typeattr_1199;
+typeattribute vendor_sysfs_displayfeature base_typeattr_1208;
+typeattribute vendor_sysfs_displayfeature base_typeattr_1214;
+typeattribute vendor_sysfs_displayfeature base_typeattr_1219;
+typeattribute vendor_sysfs_displayfeature base_typeattr_1225;
+typeattribute vendor_sysfs_displayfeature base_typeattr_1231;
+typeattribute vendor_sysfs_displayfeature base_typeattr_1237;
+typeattribute vendor_sysfs_displayfeature base_typeattr_1242;
+typeattribute vendor_sysfs_displayfeature base_typeattr_1250;
+typeattribute vendor_sysfs_displayfeature base_typeattr_1255;
+typeattribute vendor_sysfs_displayfeature base_typeattr_1262;
+typeattribute vendor_sysfs_displayfeature base_typeattr_1269;
+
+# --- vendor_sysfs_fp ---
+typeattribute vendor_sysfs_fp base_typeattr_1181;
+typeattribute vendor_sysfs_fp base_typeattr_1186;
+typeattribute vendor_sysfs_fp base_typeattr_1191;
+typeattribute vendor_sysfs_fp base_typeattr_1199;
+typeattribute vendor_sysfs_fp base_typeattr_1208;
+typeattribute vendor_sysfs_fp base_typeattr_1214;
+typeattribute vendor_sysfs_fp base_typeattr_1219;
+typeattribute vendor_sysfs_fp base_typeattr_1225;
+typeattribute vendor_sysfs_fp base_typeattr_1231;
+typeattribute vendor_sysfs_fp base_typeattr_1237;
+typeattribute vendor_sysfs_fp base_typeattr_1242;
+typeattribute vendor_sysfs_fp base_typeattr_1250;
+typeattribute vendor_sysfs_fp base_typeattr_1255;
+typeattribute vendor_sysfs_fp base_typeattr_1262;
+typeattribute vendor_sysfs_fp base_typeattr_1269;
+
+# --- vendor_sysfs_graphics ---
+typeattribute vendor_sysfs_graphics base_typeattr_1181;
+typeattribute vendor_sysfs_graphics base_typeattr_1186;
+typeattribute vendor_sysfs_graphics base_typeattr_1191;
+typeattribute vendor_sysfs_graphics base_typeattr_1199;
+typeattribute vendor_sysfs_graphics base_typeattr_1208;
+typeattribute vendor_sysfs_graphics base_typeattr_1214;
+typeattribute vendor_sysfs_graphics base_typeattr_1219;
+typeattribute vendor_sysfs_graphics base_typeattr_1225;
+typeattribute vendor_sysfs_graphics base_typeattr_1231;
+typeattribute vendor_sysfs_graphics base_typeattr_1237;
+typeattribute vendor_sysfs_graphics base_typeattr_1242;
+typeattribute vendor_sysfs_graphics base_typeattr_1250;
+typeattribute vendor_sysfs_graphics base_typeattr_1255;
+typeattribute vendor_sysfs_graphics base_typeattr_1262;
+typeattribute vendor_sysfs_graphics base_typeattr_1269;
+
+# --- vendor_sysfs_hardwareinfo ---
+typeattribute vendor_sysfs_hardwareinfo base_typeattr_1181;
+typeattribute vendor_sysfs_hardwareinfo base_typeattr_1186;
+typeattribute vendor_sysfs_hardwareinfo base_typeattr_1191;
+typeattribute vendor_sysfs_hardwareinfo base_typeattr_1199;
+typeattribute vendor_sysfs_hardwareinfo base_typeattr_1208;
+typeattribute vendor_sysfs_hardwareinfo base_typeattr_1214;
+typeattribute vendor_sysfs_hardwareinfo base_typeattr_1219;
+typeattribute vendor_sysfs_hardwareinfo base_typeattr_1225;
+typeattribute vendor_sysfs_hardwareinfo base_typeattr_1231;
+typeattribute vendor_sysfs_hardwareinfo base_typeattr_1237;
+typeattribute vendor_sysfs_hardwareinfo base_typeattr_1242;
+typeattribute vendor_sysfs_hardwareinfo base_typeattr_1250;
+typeattribute vendor_sysfs_hardwareinfo base_typeattr_1255;
+typeattribute vendor_sysfs_hardwareinfo base_typeattr_1262;
+typeattribute vendor_sysfs_hardwareinfo base_typeattr_1269;
+
+# --- vendor_sysfs_led_file ---
+typeattribute vendor_sysfs_led_file base_typeattr_1181;
+typeattribute vendor_sysfs_led_file base_typeattr_1186;
+typeattribute vendor_sysfs_led_file base_typeattr_1191;
+typeattribute vendor_sysfs_led_file base_typeattr_1199;
+typeattribute vendor_sysfs_led_file base_typeattr_1208;
+typeattribute vendor_sysfs_led_file base_typeattr_1214;
+typeattribute vendor_sysfs_led_file base_typeattr_1219;
+typeattribute vendor_sysfs_led_file base_typeattr_1225;
+typeattribute vendor_sysfs_led_file base_typeattr_1231;
+typeattribute vendor_sysfs_led_file base_typeattr_1237;
+typeattribute vendor_sysfs_led_file base_typeattr_1242;
+typeattribute vendor_sysfs_led_file base_typeattr_1250;
+typeattribute vendor_sysfs_led_file base_typeattr_1255;
+typeattribute vendor_sysfs_led_file base_typeattr_1262;
+typeattribute vendor_sysfs_led_file base_typeattr_1269;
+
+# --- vendor_sysfs_soc ---
+typeattribute vendor_sysfs_soc base_typeattr_1181;
+typeattribute vendor_sysfs_soc base_typeattr_1186;
+typeattribute vendor_sysfs_soc base_typeattr_1191;
+typeattribute vendor_sysfs_soc base_typeattr_1199;
+typeattribute vendor_sysfs_soc base_typeattr_1208;
+typeattribute vendor_sysfs_soc base_typeattr_1214;
+typeattribute vendor_sysfs_soc base_typeattr_1219;
+typeattribute vendor_sysfs_soc base_typeattr_1225;
+typeattribute vendor_sysfs_soc base_typeattr_1231;
+typeattribute vendor_sysfs_soc base_typeattr_1237;
+typeattribute vendor_sysfs_soc base_typeattr_1242;
+typeattribute vendor_sysfs_soc base_typeattr_1250;
+typeattribute vendor_sysfs_soc base_typeattr_1255;
+typeattribute vendor_sysfs_soc base_typeattr_1262;
+typeattribute vendor_sysfs_soc base_typeattr_1269;
+
+# --- vendor_sysfs_usb_supply ---
+typeattribute vendor_sysfs_usb_supply base_typeattr_1181;
+typeattribute vendor_sysfs_usb_supply base_typeattr_1186;
+typeattribute vendor_sysfs_usb_supply base_typeattr_1191;
+typeattribute vendor_sysfs_usb_supply base_typeattr_1199;
+typeattribute vendor_sysfs_usb_supply base_typeattr_1208;
+typeattribute vendor_sysfs_usb_supply base_typeattr_1214;
+typeattribute vendor_sysfs_usb_supply base_typeattr_1219;
+typeattribute vendor_sysfs_usb_supply base_typeattr_1225;
+typeattribute vendor_sysfs_usb_supply base_typeattr_1231;
+typeattribute vendor_sysfs_usb_supply base_typeattr_1237;
+typeattribute vendor_sysfs_usb_supply base_typeattr_1242;
+typeattribute vendor_sysfs_usb_supply base_typeattr_1250;
+typeattribute vendor_sysfs_usb_supply base_typeattr_1255;
+typeattribute vendor_sysfs_usb_supply base_typeattr_1262;
+typeattribute vendor_sysfs_usb_supply base_typeattr_1269;
+
+# --- vendor_sysfs_xm_power ---
+typeattribute vendor_sysfs_xm_power base_typeattr_1181;
+typeattribute vendor_sysfs_xm_power base_typeattr_1186;
+typeattribute vendor_sysfs_xm_power base_typeattr_1191;
+typeattribute vendor_sysfs_xm_power base_typeattr_1199;
+typeattribute vendor_sysfs_xm_power base_typeattr_1208;
+typeattribute vendor_sysfs_xm_power base_typeattr_1214;
+typeattribute vendor_sysfs_xm_power base_typeattr_1219;
+typeattribute vendor_sysfs_xm_power base_typeattr_1225;
+typeattribute vendor_sysfs_xm_power base_typeattr_1231;
+typeattribute vendor_sysfs_xm_power base_typeattr_1237;
+typeattribute vendor_sysfs_xm_power base_typeattr_1242;
+typeattribute vendor_sysfs_xm_power base_typeattr_1250;
+typeattribute vendor_sysfs_xm_power base_typeattr_1255;
+typeattribute vendor_sysfs_xm_power base_typeattr_1262;
+typeattribute vendor_sysfs_xm_power base_typeattr_1269;
 

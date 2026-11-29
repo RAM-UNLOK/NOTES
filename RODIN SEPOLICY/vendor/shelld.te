@@ -193,6 +193,8 @@ typeattribute shelld base_typeattr_414;
 typeattribute shelld base_typeattr_415;
 typeattribute shelld base_typeattr_416;
 typeattribute shelld base_typeattr_417;
+typeattribute shelld base_typeattr_418;
+typeattribute shelld base_typeattr_419;
 
 # --- shelld_exec ---
 typeattribute shelld_exec base_typeattr_242;

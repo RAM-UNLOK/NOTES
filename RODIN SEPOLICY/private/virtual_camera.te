@@ -12,6 +12,7 @@
 # --- virtual_camera ---
 typeattribute virtual_camera coredomain;
 typeattribute virtual_camera domain;
+typeattribute virtual_camera gpu_sphal_domain;
 
 hal_client_domain(virtual_camera, hal_codec2)
 hal_client_domain(virtual_camera, hal_graphics_allocator)

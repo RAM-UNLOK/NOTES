@@ -13,9 +13,12 @@
 typeattribute cameraserver domain;
 
 binder_call(cameraserver, hal_graphics_allocator)
+binder_call(cameraserver, hal_misys_vendor_server)
 binder_call(cameraserver, mtk_hal_camera)
 binder_call(cameraserver, vtservice)
+binder_use(cameraserver)
 hal_client_domain(cameraserver, hal_allocator)
+hal_client_domain(cameraserver, hal_misys_vendor)
 hal_client_domain(cameraserver, hal_mtk_atms)
 allow cameraserver camera_pda_device:chr_file rw_file_perms;
 allow cameraserver debugfs_ion:dir search;
@@ -27,6 +30,7 @@ allow cameraserver gpu_device:dir search;
 allow cameraserver graphics_device:chr_file rw_file_perms;
 allow cameraserver hal_miface_default:dir search;
 allow cameraserver hal_miface_default:file { getattr map open read };
+allow cameraserver hal_misys_vendor_service:service_manager find;
 allow cameraserver hypsys_ssi_default:fifo_file write;
 allow cameraserver media_rw_data_file:dir create_dir_perms;
 allow cameraserver media_rw_data_file:file create_file_perms;

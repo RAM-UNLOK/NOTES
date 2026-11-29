@@ -193,6 +193,8 @@ typeattribute stabilitysetup base_typeattr_414;
 typeattribute stabilitysetup base_typeattr_415;
 typeattribute stabilitysetup base_typeattr_416;
 typeattribute stabilitysetup base_typeattr_417;
+typeattribute stabilitysetup base_typeattr_418;
+typeattribute stabilitysetup base_typeattr_419;
 
 # --- stabilitysetup_exec ---
 typeattribute stabilitysetup_exec base_typeattr_242;

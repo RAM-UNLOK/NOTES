@@ -193,6 +193,8 @@ typeattribute audio_vendor_parameter_parser base_typeattr_414;
 typeattribute audio_vendor_parameter_parser base_typeattr_415;
 typeattribute audio_vendor_parameter_parser base_typeattr_416;
 typeattribute audio_vendor_parameter_parser base_typeattr_417;
+typeattribute audio_vendor_parameter_parser base_typeattr_418;
+typeattribute audio_vendor_parameter_parser base_typeattr_419;
 
 # --- audio_vendor_parameter_parser_exec ---
 typeattribute audio_vendor_parameter_parser_exec base_typeattr_242;

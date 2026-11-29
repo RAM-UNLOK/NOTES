@@ -193,6 +193,8 @@ typeattribute mdlogger base_typeattr_414;
 typeattribute mdlogger base_typeattr_415;
 typeattribute mdlogger base_typeattr_416;
 typeattribute mdlogger base_typeattr_417;
+typeattribute mdlogger base_typeattr_418;
+typeattribute mdlogger base_typeattr_419;
 typeattribute mdlogger domain;
 
 allow mdlogger ccci_device:chr_file rw_file_perms;

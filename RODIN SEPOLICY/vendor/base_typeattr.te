@@ -879,3 +879,9 @@ neverallow base_typeattr_416 hal_videoservice_service:service_manager add;
 # --- base_typeattr_417 ---
 neverallow base_typeattr_417 hal_videoservice_service:service_manager find;
 
+# --- base_typeattr_418 ---
+neverallow base_typeattr_418 hal_uniperf_service:service_manager add;
+
+# --- base_typeattr_419 ---
+neverallow base_typeattr_419 hal_uniperf_service:service_manager find;
+

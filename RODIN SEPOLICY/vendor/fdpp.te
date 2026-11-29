@@ -193,6 +193,8 @@ typeattribute fdpp base_typeattr_414;
 typeattribute fdpp base_typeattr_415;
 typeattribute fdpp base_typeattr_416;
 typeattribute fdpp base_typeattr_417;
+typeattribute fdpp base_typeattr_418;
+typeattribute fdpp base_typeattr_419;
 
 # --- fdpp_exec ---
 typeattribute fdpp_exec base_typeattr_242;

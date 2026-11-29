@@ -13,7 +13,9 @@
 typeattribute cameraserver binderservicedomain;
 typeattribute cameraserver coredomain;
 typeattribute cameraserver domain;
+typeattribute cameraserver gpu_sphal_domain;
 
+get_prop(cameraserver, camerax_extensions_prop)
 get_prop(cameraserver, exported_system_prop)
 get_prop(cameraserver, system_mtk_logmuch_prop)
 get_prop(cameraserver, system_prop)
@@ -31,6 +33,8 @@ allow cameraserver cammsger_device:chr_file { getattr ioctl open read watch watc
 allow cameraserver data_log_stability_file:dir create_dir_perms;
 allow cameraserver data_log_stability_file:file create_file_perms;
 allow cameraserver exported_system_prop:property_service set;
+allow cameraserver hal_wifi_supplicant:memfd_file { getattr map read write };
+allow cameraserver misight:fifo_file write;
 allow cameraserver miui_coredump_file:dir { add_name search write };
 allow cameraserver miui_coredump_file:file { create open read write };
 allow cameraserver miui_native_file:dir search;

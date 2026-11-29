@@ -13,9 +13,11 @@
 typeattribute mediaserver binderservicedomain;
 typeattribute mediaserver coredomain;
 typeattribute mediaserver domain;
+typeattribute mediaserver gpu_sphal_domain;
 typeattribute mediaserver mlstrustedsubject;
 
 get_prop(mediaserver, debug_prop)
+get_prop(mediaserver, system_mtk_media_wfd_ll_prop)
 get_prop(mediaserver, system_mtk_media_wfd_prop)
 get_prop(mediaserver, system_prop)
 get_prop(mediaserver, system_video_framework_prop)

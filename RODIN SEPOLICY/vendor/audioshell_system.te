@@ -193,6 +193,8 @@ typeattribute audioshell_system base_typeattr_414;
 typeattribute audioshell_system base_typeattr_415;
 typeattribute audioshell_system base_typeattr_416;
 typeattribute audioshell_system base_typeattr_417;
+typeattribute audioshell_system base_typeattr_418;
+typeattribute audioshell_system base_typeattr_419;
 
 # --- audioshell_system_exec ---
 typeattribute audioshell_system_exec base_typeattr_242;

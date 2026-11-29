@@ -193,6 +193,8 @@ typeattribute otad base_typeattr_414;
 typeattribute otad base_typeattr_415;
 typeattribute otad base_typeattr_416;
 typeattribute otad base_typeattr_417;
+typeattribute otad base_typeattr_418;
+typeattribute otad base_typeattr_419;
 
 # --- otad_socket ---
 typeattribute otad_socket base_typeattr_242;

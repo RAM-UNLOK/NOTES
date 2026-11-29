@@ -193,6 +193,8 @@ typeattribute miuserfsd base_typeattr_414;
 typeattribute miuserfsd base_typeattr_415;
 typeattribute miuserfsd base_typeattr_416;
 typeattribute miuserfsd base_typeattr_417;
+typeattribute miuserfsd base_typeattr_418;
+typeattribute miuserfsd base_typeattr_419;
 
 # --- miuserfsd_exec ---
 typeattribute miuserfsd_exec base_typeattr_242;

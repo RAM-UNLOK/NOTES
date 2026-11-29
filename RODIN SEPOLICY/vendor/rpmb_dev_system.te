@@ -193,6 +193,8 @@ typeattribute rpmb_dev_system base_typeattr_414;
 typeattribute rpmb_dev_system base_typeattr_415;
 typeattribute rpmb_dev_system base_typeattr_416;
 typeattribute rpmb_dev_system base_typeattr_417;
+typeattribute rpmb_dev_system base_typeattr_418;
+typeattribute rpmb_dev_system base_typeattr_419;
 
 # --- rpmb_dev_system_exec ---
 typeattribute rpmb_dev_system_exec base_typeattr_242;

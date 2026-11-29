@@ -193,6 +193,9 @@ typeattribute bootchart_data_file core_data_file_type;
 typeattribute bootchart_data_file data_file_type;
 typeattribute bootchart_data_file file_type;
 
+# --- bootlog_data_file ---
+typeattribute bootlog_data_file base_typeattr_242;
+
 # --- bootstat_data_file ---
 typeattribute bootstat_data_file core_data_file_type;
 typeattribute bootstat_data_file data_file_type;
@@ -454,6 +457,9 @@ type gnss_fw_log_data_vendor_file, base_typeattr_242, data_file_type, file_type;
 # --- gps_data_file ---
 type gps_data_file, base_typeattr_242, data_file_type, file_type;
 
+# --- gptresize_metadata_file ---
+typeattribute gptresize_metadata_file base_typeattr_242;
+
 # --- gpu_dump_vendor_file ---
 type gpu_dump_vendor_file, base_typeattr_242, data_file_type, file_type;
 
@@ -623,6 +629,9 @@ type mediacodec_data_file, base_typeattr_242, data_file_type, file_type;
 # --- mediadrm_vendor_data_file ---
 type mediadrm_vendor_data_file, base_typeattr_242, data_file_type, file_type;
 
+# --- mediametrics_data_file ---
+typeattribute mediametrics_data_file base_typeattr_242;
+
 # --- mediaserver_data_file ---
 type mediaserver_data_file, base_typeattr_242, data_file_type, file_type;
 
@@ -644,11 +653,17 @@ typeattribute method_trace_data_file data_file_type;
 typeattribute method_trace_data_file file_type;
 typeattribute method_trace_data_file mlstrustedobject;
 
+# --- mi_bt_dump_data_file ---
+typeattribute mi_bt_dump_data_file base_typeattr_242;
+
 # --- mi_ic_data_file ---
 type mi_ic_data_file, base_typeattr_242, data_file_type, file_type;
 
 # --- mibbr_config_file ---
 typeattribute mibbr_config_file base_typeattr_242;
+
+# --- miee_app_data_file ---
+typeattribute miee_app_data_file base_typeattr_242;
 
 # --- migard_data_file ---
 typeattribute migard_data_file base_typeattr_242;
@@ -658,6 +673,12 @@ typeattribute migt_file base_typeattr_242;
 
 # --- minidump_data_file ---
 type minidump_data_file, base_typeattr_242, data_file_type, file_type;
+
+# --- mipatch_file ---
+typeattribute mipatch_file base_typeattr_242;
+
+# --- mipatch_result_file ---
+typeattribute mipatch_result_file base_typeattr_242;
 
 # --- miperf_data_file ---
 type miperf_data_file, base_typeattr_242, data_file_type, file_type;
@@ -703,6 +724,9 @@ typeattribute miuibooster_file base_typeattr_242;
 
 # --- miuilog_data_file ---
 typeattribute miuilog_data_file base_typeattr_242;
+
+# --- mmperf_file ---
+typeattribute mmperf_file base_typeattr_242;
 
 # --- mnld_data_file ---
 type mnld_data_file, base_typeattr_242, data_file_type, file_type;
@@ -839,6 +863,9 @@ typeattribute ota_data_file core_data_file_type;
 typeattribute ota_data_file data_file_type;
 typeattribute ota_data_file file_type;
 
+# --- ota_exception_data_file ---
+typeattribute ota_exception_data_file base_typeattr_242;
+
 # --- ota_metadata_file ---
 typeattribute ota_metadata_file file_type;
 
@@ -864,6 +891,12 @@ typeattribute packages_list_file file_type;
 # --- password_slot_metadata_file ---
 typeattribute password_slot_metadata_file file_type;
 
+# --- perfetto_config_file ---
+typeattribute perfetto_config_file base_typeattr_242;
+
+# --- perfobserve_traceout_data_file ---
+typeattribute perfobserve_traceout_data_file base_typeattr_242;
+
 # --- persist_data_file ---
 type persist_data_file, base_typeattr_242, data_file_type, file_type;
 
@@ -872,6 +905,9 @@ type persist_file, base_typeattr_242, file_type;
 
 # --- pipelinecache_data_file ---
 typeattribute pipelinecache_data_file base_typeattr_242;
+
+# --- pipelineinfos_data_file ---
+typeattribute pipelineinfos_data_file base_typeattr_242;
 
 # --- pipelineinfos_etc_data_file ---
 typeattribute pipelineinfos_etc_data_file base_typeattr_242;
@@ -1042,6 +1078,9 @@ typeattribute snapshotctl_log_data_file file_type;
 typeattribute snapuserd_log_data_file core_data_file_type;
 typeattribute snapuserd_log_data_file data_file_type;
 typeattribute snapuserd_log_data_file file_type;
+
+# --- ssru_cpuloadrecord_data_file ---
+typeattribute ssru_cpuloadrecord_data_file base_typeattr_242;
 
 # --- staged_install_file ---
 typeattribute staged_install_file file_type;
@@ -1450,9 +1489,6 @@ typeattribute vold_metadata_file file_type;
 typeattribute vpn_data_file core_data_file_type;
 typeattribute vpn_data_file data_file_type;
 typeattribute vpn_data_file file_type;
-
-# --- wae_data_file ---
-typeattribute wae_data_file base_typeattr_242;
 
 # --- wallpaper_file ---
 typeattribute wallpaper_file core_data_file_type;

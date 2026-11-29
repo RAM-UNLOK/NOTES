@@ -16,8 +16,10 @@ typeattribute app_zygote domain;
 get_prop(app_zygote, system_mtk_hbt_prop)
 allow app_zygote app_zygote_tmpfs:file { getattr map open read write };
 allow app_zygote hbt_device:chr_file rw_file_perms;
+allow app_zygote self:memfd_file { getattr map open read write };
 allowxperm app_zygote hbt_device:chr_file ioctl 0x74a3-0x74a7;
 
 # --- app_zygote_tmpfs ---
 typeattribute app_zygote_tmpfs file_type;
+typeattribute app_zygote_tmpfs mlstrustedobject;
 

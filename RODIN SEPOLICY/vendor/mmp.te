@@ -193,6 +193,8 @@ typeattribute mmp base_typeattr_414;
 typeattribute mmp base_typeattr_415;
 typeattribute mmp base_typeattr_416;
 typeattribute mmp base_typeattr_417;
+typeattribute mmp base_typeattr_418;
+typeattribute mmp base_typeattr_419;
 
 # --- mmp_exec ---
 typeattribute mmp_exec base_typeattr_242;

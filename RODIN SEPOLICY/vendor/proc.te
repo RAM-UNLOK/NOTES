@@ -154,6 +154,9 @@ typeattribute proc_deviceinfo base_typeattr_242;
 # --- proc_devinfo ---
 type proc_devinfo, base_typeattr_242, fs_type, proc_type;
 
+# --- proc_dfx_switch ---
+typeattribute proc_dfx_switch base_typeattr_242;
+
 # --- proc_dirty ---
 typeattribute proc_dirty fs_type;
 typeattribute proc_dirty proc_type;
@@ -193,6 +196,9 @@ typeattribute proc_extra_free_kbytes proc_type;
 # --- proc_f2fs_status ---
 typeattribute proc_f2fs_status base_typeattr_242;
 
+# --- proc_fault_report ---
+typeattribute proc_fault_report base_typeattr_242;
+
 # --- proc_filesystems ---
 typeattribute proc_filesystems fs_type;
 typeattribute proc_filesystems proc_type;
@@ -205,6 +211,9 @@ type proc_fliperfs, base_typeattr_242, fs_type, proc_type;
 
 # --- proc_freqhopping ---
 type proc_freqhopping, base_typeattr_242, fs_type, proc_type;
+
+# --- proc_fs_f2fs ---
+typeattribute proc_fs_f2fs base_typeattr_242;
 
 # --- proc_fs_verity ---
 typeattribute proc_fs_verity fs_type;
@@ -276,6 +285,12 @@ type proc_iommu_debug, base_typeattr_242, fs_type, proc_type;
 
 # --- proc_ion ---
 type proc_ion, base_typeattr_242, fs_type, proc_type;
+
+# --- proc_iorap_node ---
+typeattribute proc_iorap_node base_typeattr_242;
+
+# --- proc_iostat_enhance ---
+typeattribute proc_iostat_enhance base_typeattr_242;
 
 # --- proc_ioturbo ---
 typeattribute proc_ioturbo base_typeattr_242;
@@ -376,14 +391,14 @@ type proc_mgq, base_typeattr_242, fs_type, proc_type;
 # --- proc_mi_kernel ---
 typeattribute proc_mi_kernel base_typeattr_242;
 
+# --- proc_mi_kernel_trace ---
+typeattribute proc_mi_kernel_trace base_typeattr_242;
+
 # --- proc_mi_log ---
 typeattribute proc_mi_log base_typeattr_242;
 
 # --- proc_mi_mem ---
 typeattribute proc_mi_mem base_typeattr_242;
-
-# --- proc_mi_mem_swappiness_pids ---
-typeattribute proc_mi_mem_swappiness_pids base_typeattr_242;
 
 # --- proc_mi_sched_ext ---
 typeattribute proc_mi_sched_ext base_typeattr_242;
@@ -566,6 +581,9 @@ typeattribute proc_qtaguid_stat proc_type;
 typeattribute proc_random fs_type;
 typeattribute proc_random proc_type;
 
+# --- proc_rss_monitor ---
+typeattribute proc_rss_monitor base_typeattr_242;
+
 # --- proc_sched ---
 typeattribute proc_sched fs_type;
 typeattribute proc_sched proc_type;
@@ -579,6 +597,9 @@ type proc_sched_migration_cost_ns, base_typeattr_242, fs_type, proc_type;
 # --- proc_security ---
 typeattribute proc_security fs_type;
 typeattribute proc_security proc_type;
+
+# --- proc_sfp ---
+typeattribute proc_sfp base_typeattr_242;
 
 # --- proc_slabinfo ---
 typeattribute proc_slabinfo fs_type;

@@ -193,6 +193,8 @@ typeattribute mcd base_typeattr_414;
 typeattribute mcd base_typeattr_415;
 typeattribute mcd base_typeattr_416;
 typeattribute mcd base_typeattr_417;
+typeattribute mcd base_typeattr_418;
+typeattribute mcd base_typeattr_419;
 
 # --- mcd_exec ---
 typeattribute mcd_exec base_typeattr_242;

@@ -192,6 +192,8 @@ typeattribute magt base_typeattr_414;
 typeattribute magt base_typeattr_415;
 typeattribute magt base_typeattr_416;
 typeattribute magt base_typeattr_417;
+typeattribute magt base_typeattr_418;
+typeattribute magt base_typeattr_419;
 typeattribute magt domain;
 
 get_prop(magt, vendor_mtk_magt_prop)

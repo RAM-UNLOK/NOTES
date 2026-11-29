@@ -191,6 +191,8 @@ typeattribute vtservice base_typeattr_414;
 typeattribute vtservice base_typeattr_415;
 typeattribute vtservice base_typeattr_416;
 typeattribute vtservice base_typeattr_417;
+typeattribute vtservice base_typeattr_418;
+typeattribute vtservice base_typeattr_419;
 typeattribute vtservice domain;
 
 binder_call(vtservice, platform_app)

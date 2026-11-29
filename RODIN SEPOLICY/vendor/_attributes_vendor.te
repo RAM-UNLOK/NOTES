@@ -40,6 +40,9 @@ attribute hal_micharge_server;
 attribute hal_miperf;
 attribute hal_miperf_client;
 attribute hal_miperf_server;
+attribute hal_uniperf;
+attribute hal_uniperf_client;
+attribute hal_uniperf_server;
 
 # [ HAL Attributes - Sensors & Location ]
 attribute vendor_hal_citsensorservice_xiaomi;
@@ -314,4 +317,6 @@ attribute base_typeattr_414;
 attribute base_typeattr_415;
 attribute base_typeattr_416;
 attribute base_typeattr_417;
+attribute base_typeattr_418;
+attribute base_typeattr_419;
 

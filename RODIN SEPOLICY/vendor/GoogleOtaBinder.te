@@ -193,6 +193,8 @@ typeattribute GoogleOtaBinder base_typeattr_414;
 typeattribute GoogleOtaBinder base_typeattr_415;
 typeattribute GoogleOtaBinder base_typeattr_416;
 typeattribute GoogleOtaBinder base_typeattr_417;
+typeattribute GoogleOtaBinder base_typeattr_418;
+typeattribute GoogleOtaBinder base_typeattr_419;
 typeattribute GoogleOtaBinder domain;
 
 allow GoogleOtaBinder misc_device:chr_file rw_file_perms;

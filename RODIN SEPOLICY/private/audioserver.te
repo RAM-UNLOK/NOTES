@@ -20,13 +20,16 @@ binder_call(audioserver, bootanim)
 binder_call(audioserver, dumpstate)
 binder_call(audioserver, mslgd)
 binder_call(audioserver, mtkbootanimation)
-binder_call(audioserver, wae_daemon)
+binder_call(audioserver, perfetto)
 get_prop(audioserver, debug_prop)
+get_prop(audioserver, perfobserve_prop)
 get_prop(audioserver, system_mtk_audio_prop)
+get_prop(audioserver, vendor_audio_powersave_prop)
 get_prop(audioserver, vendor_audio_wanos_prop)
 get_prop(audioserver, vendor_audio_wps_prop)
 hal_client_domain(audioserver, hal_allocator)
 hal_client_domain(audioserver, hal_audio)
+hal_client_domain(audioserver, hal_health)
 hal_client_domain(audioserver, hal_mtk_mbrain)
 allow audioserver appdomain:process { getsched setsched };
 allow audioserver audio_vendor_parameter_parser_service:service_manager find;
@@ -42,6 +45,7 @@ allow audioserver debuglog_data_file:file create_file_perms;
 allow audioserver hal_audio:process { getsched setsched };
 allow audioserver hal_bluetooth:process { getsched setsched };
 allow audioserver hal_codec2_server:process { getsched setsched };
+allow audioserver hal_mtk_mbrain:memfd_file { getattr map read write };
 allow audioserver hal_omx_server:process { getsched setsched };
 allow audioserver kmsg_device:chr_file w_file_perms;
 allow audioserver media_rw_data_file:dir create_dir_perms;
@@ -57,6 +61,7 @@ allow audioserver mnt_user_file:lnk_file rw_file_perms;
 allow audioserver mqs_service:service_manager find;
 allow audioserver mtk_perf_service:service_manager find;
 allow audioserver nativehang_native_service:service_manager find;
+allow audioserver perfobserve_service:service_manager find;
 allow audioserver radio:dir r_dir_perms;
 allow audioserver radio:file r_file_perms;
 allow audioserver radio_data_file:dir search;
@@ -69,6 +74,7 @@ allow audioserver system_data_file:dir { append getattr ioctl lock map open read
 allow audioserver system_data_file:file r_file_perms;
 allow audioserver system_mtk_audio_prop:property_service set;
 allow audioserver system_server:process { getsched setsched };
+allow audioserver vendor_audio_powersave_prop:property_service set;
 allow audioserver vendor_audio_wanos_prop:property_service set;
 allow audioserver vendor_audio_wps_prop:property_service set;
 

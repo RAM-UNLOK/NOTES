@@ -195,6 +195,8 @@ typeattribute mslg_app base_typeattr_414;
 typeattribute mslg_app base_typeattr_415;
 typeattribute mslg_app base_typeattr_416;
 typeattribute mslg_app base_typeattr_417;
+typeattribute mslg_app base_typeattr_418;
+typeattribute mslg_app base_typeattr_419;
 
 # --- mslg_app_devpts ---
 typeattribute mslg_app_devpts base_typeattr_242;

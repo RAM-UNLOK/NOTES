@@ -35,6 +35,20 @@ typeattribute compos_verify_exec exec_type;
 typeattribute compos_verify_exec file_type;
 typeattribute compos_verify_exec system_file_type;
 
+# --- compos_verify_virtmgr_crosvm ---
+typeattribute compos_verify_virtmgr_crosvm coredomain;
+typeattribute compos_verify_virtmgr_crosvm crosvm_domain;
+typeattribute compos_verify_virtmgr_crosvm domain;
+typeattribute compos_verify_virtmgr_crosvm gpu_sphal_domain;
+
+hal_client_domain(compos_verify_virtmgr_crosvm, hal_graphics_allocator)
+
+# --- compos_verify_virtualizationmanager ---
+typeattribute compos_verify_virtualizationmanager coredomain;
+typeattribute compos_verify_virtualizationmanager domain;
+
+hal_client_domain(compos_verify_virtualizationmanager, hal_secretkeeper)
+
 # --- composd ---
 typeattribute composd coredomain;
 typeattribute composd domain;
@@ -43,4 +57,18 @@ typeattribute composd domain;
 typeattribute composd_exec exec_type;
 typeattribute composd_exec file_type;
 typeattribute composd_exec system_file_type;
+
+# --- composd_virtmgr_crosvm ---
+typeattribute composd_virtmgr_crosvm coredomain;
+typeattribute composd_virtmgr_crosvm crosvm_domain;
+typeattribute composd_virtmgr_crosvm domain;
+typeattribute composd_virtmgr_crosvm gpu_sphal_domain;
+
+hal_client_domain(composd_virtmgr_crosvm, hal_graphics_allocator)
+
+# --- composd_virtualizationmanager ---
+typeattribute composd_virtualizationmanager coredomain;
+typeattribute composd_virtualizationmanager domain;
+
+hal_client_domain(composd_virtualizationmanager, hal_secretkeeper)
 

@@ -8,6 +8,7 @@
 # --- System Services ---
 HyperPackageManager                                                         u:object_r:hyper_package_service:s0
 magicwindow                                                                 u:object_r:magicwindow_service:s0
+powerinsight.activity                                                       u:object_r:powerinsight_service:s0
 whetstone.activity                                                          u:object_r:whetstone_service:s0
 
 # --- Xiaomi Init & Core Daemons ---
@@ -22,15 +23,23 @@ xiaomi.NetworkBoostServiceManager                                           u:ob
 # --- Biometric Core ---
 FpsPolicyService                                                            u:object_r:fpspolicy-server_service:s0
 
+# --- Xiaomi Biometric Core ---
+miui_fps_limit                                                              u:object_r:fpslimit_service:s0
+
 # [ Camera ]
 # --- Camera HAL ---
 camera_covered_service                                                      u:object_r:camera_covered_service:s0
 cameraopt                                                                   u:object_r:cameraopt_service:s0
 
+# --- Xiaomi Camera HAL ---
+com.xiaomi.pms.deferredcameraservice.IDeferredCameraService/default         u:object_r:deferredcameraservice_service:s0
+
 # [ Audio & Video ]
 # --- Media Framework ---
 android.media.audio.IHalAdapterVendorExtension/default                      u:object_r:audio_vendor_parameter_parser_service:s0
 media.VTS                                                                   u:object_r:vtservice_service:s0
+mediaasset                                                                  u:object_r:media_asset_service:s0
+mediaassetproc                                                              u:object_r:media_asset_proc_service:s0
 
 # [ Display & Graphics ]
 # --- Display Pipeline ---
@@ -62,6 +71,10 @@ vendor.mediatek.hardware.mtkradioex.data.IMtkRadioExData/slot1              u:ob
 vendor.mediatek.hardware.mtkradioex.data.IMtkRadioExData/slot2              u:object_r:hal_radio_service:s0
 vendor.mediatek.hardware.mtkradioex.data.IMtkRadioExData/slot3              u:object_r:hal_radio_service:s0
 vendor.mediatek.hardware.mtkradioex.data.IMtkRadioExData/slot4              u:object_r:hal_radio_service:s0
+vendor.mediatek.hardware.mtkradioex.dch.IMtkRadioExDc/slot1                 u:object_r:hal_radio_service:s0
+vendor.mediatek.hardware.mtkradioex.dch.IMtkRadioExDc/slot2                 u:object_r:hal_radio_service:s0
+vendor.mediatek.hardware.mtkradioex.dch.IMtkRadioExDc/slot3                 u:object_r:hal_radio_service:s0
+vendor.mediatek.hardware.mtkradioex.dch.IMtkRadioExDc/slot4                 u:object_r:hal_radio_service:s0
 vendor.mediatek.hardware.mtkradioex.messaging.IMtkRadioExMessaging/slot1    u:object_r:hal_radio_service:s0
 vendor.mediatek.hardware.mtkradioex.messaging.IMtkRadioExMessaging/slot2    u:object_r:hal_radio_service:s0
 vendor.mediatek.hardware.mtkradioex.messaging.IMtkRadioExMessaging/slot3    u:object_r:hal_radio_service:s0
@@ -74,6 +87,10 @@ vendor.mediatek.hardware.mtkradioex.network.IMtkRadioExNetwork/slot1        u:ob
 vendor.mediatek.hardware.mtkradioex.network.IMtkRadioExNetwork/slot2        u:object_r:hal_radio_service:s0
 vendor.mediatek.hardware.mtkradioex.network.IMtkRadioExNetwork/slot3        u:object_r:hal_radio_service:s0
 vendor.mediatek.hardware.mtkradioex.network.IMtkRadioExNetwork/slot4        u:object_r:hal_radio_service:s0
+vendor.mediatek.hardware.mtkradioex.ntn.IMtkRadioExNtn/slot1                u:object_r:hal_radio_service:s0
+vendor.mediatek.hardware.mtkradioex.ntn.IMtkRadioExNtn/slot2                u:object_r:hal_radio_service:s0
+vendor.mediatek.hardware.mtkradioex.ntn.IMtkRadioExNtn/slot3                u:object_r:hal_radio_service:s0
+vendor.mediatek.hardware.mtkradioex.ntn.IMtkRadioExNtn/slot4                u:object_r:hal_radio_service:s0
 vendor.mediatek.hardware.mtkradioex.sim.IMtkRadioExSim/slot1                u:object_r:hal_radio_service:s0
 vendor.mediatek.hardware.mtkradioex.sim.IMtkRadioExSim/slot2                u:object_r:hal_radio_service:s0
 vendor.mediatek.hardware.mtkradioex.sim.IMtkRadioExSim/slot3                u:object_r:hal_radio_service:s0
@@ -111,8 +128,12 @@ android.hardware.radio.voice.IRadioVoice/imsSlot3                           u:ob
 android.hardware.radio.voice.IRadioVoice/imsSlot4                           u:object_r:hal_radio_service:s0
 fm_radio_service                                                            u:object_r:mtk_fm_radio_service:s0
 mi.radio.extphone                                                           u:object_r:radio_service:s0
+radio.extphone.auto                                                         u:object_r:radio_service:s0
 xm.radio.cdc                                                                u:object_r:radio_service:s0
 xm.radio.extphone                                                           u:object_r:radio_service:s0
+
+# --- Xiaomi IMS & VoLTE ---
+miui.stability.ims                                                          u:object_r:miui_stability_ims:s0
 
 # --- Xiaomi Modem & RIL ---
 miui.radio.extphone                                                         u:object_r:radio_service:s0
@@ -141,6 +162,7 @@ MiuiWifiService                                                             u:ob
 mtk-perfservice                                                             u:object_r:mtk_perf_service:s0
 
 # --- Power Management ---
+perfobserve                                                                 u:object_r:perfobserve_service:s0
 perfshielder                                                                u:object_r:perfshielder:s0
 power_hal_mgr_service                                                       u:object_r:mtk_power_hal_mgr_service:s0
 powerconsumption                                                            u:object_r:powerconsumption_service:s0
@@ -174,6 +196,10 @@ MiuiInputManager                                                            u:ob
 # --- NVRAM & Calibration ---
 NvRAMAgent                                                                  u:object_r:nvram_agent_service:s0
 
+# [ Apps & UX ]
+# --- Samsung System Apps ---
+sec_lock_settings                                                           u:object_r:sec_lock_settings_service:s0
+
 # [ Debug, Logging & Diagnostics ]
 # --- Xiaomi Debug tools ---
 miui.shell                                                                  u:object_r:shelld_service:s0
@@ -194,7 +220,6 @@ AppDebug                                                                    u:ob
 DfcNativeService                                                            u:object_r:fbo_native_service:s0
 EnterpriseManager                                                           u:object_r:miui_enterprise_service:s0
 FboNativeService                                                            u:object_r:fbo_native_service:s0
-FramerateFineControlService                                                 u:object_r:miui_frameratefinecontrol_service:s0
 GbaService                                                                  u:object_r:radio_service:s0
 GoogleOtaBinder                                                             u:object_r:ota_agent_service:s0
 HyperOSCustFeatureResolve                                                   u:object_r:hyperos_cust_feature_resolve_service:s0
@@ -202,9 +227,12 @@ JXNetworkPolicyService                                                      u:ob
 MiFluencyService                                                            u:object_r:mi_fluency_service:s0
 MimotionModeService                                                         u:object_r:mimotion_mode_service:s0
 NativeHangService                                                           u:object_r:nativehang_native_service:s0
+PipelineInfosUploaderService                                                u:object_r:pipelineinfosuploader_service:s0
 ProcessManager                                                              u:object_r:miui_process_service:s0
 SchedBoostService                                                           u:object_r:sched_boost_service:s0
 SwapNativeService                                                           u:object_r:swap_native_service:s0
+UMMS                                                                        u:object_r:miui_umms_service:s0
+aipolicy                                                                    u:object_r:aipolicy_service:s0
 android.app.fod.ICallback                                                   u:object_r:system_app_service:s0
 anrmanager                                                                  u:object_r:mtk_anrmanager_service:s0
 anrrescue                                                                   u:object_r:anrrescue_service:s0
@@ -212,10 +240,12 @@ appdetection                                                                u:ob
 autoboot                                                                    u:object_r:mtk_autoboot_service:s0
 capctrl                                                                     u:object_r:mtk_radio_service:s0
 carrierexpress                                                              u:object_r:mtk_carrierexpress_service:s0
+com.google.android.moseyservice.IMoseyService/default                       u:object_r:mosey_service:s0
 continuity                                                                  u:object_r:continuity_service:s0
 cross_device_service                                                        u:object_r:cross_device_service:s0
 damoncontrol                                                                u:object_r:damoncontrol_service:s0
 data_shaping                                                                u:object_r:mtk_data_shaping_service:s0
+device_guard_service                                                        u:object_r:device_guard_service:s0
 duraspeed                                                                   u:object_r:mtk_duraspeed_service:s0
 dynamic_island                                                              u:object_r:dynamic_island_service:s0
 epdg_service                                                                u:object_r:mtk_epdg_service:s0
@@ -253,6 +283,7 @@ phoneEx                                                                     u:ob
 procprophet                                                                 u:object_r:procprophet_service:s0
 rns                                                                         u:object_r:mtk_rns_service:s0
 scenariorecognition                                                         u:object_r:scenariorecognition_service:s0
+scx_daemon                                                                  u:object_r:scx_daemon_service:s0
 search_engine_service                                                       u:object_r:mtk_search_engine_service:s0
 security                                                                    u:object_r:security_service:s0
 shoulderkey                                                                 u:object_r:shoulderkey_service:s0
@@ -267,6 +298,7 @@ userperception                                                              u:ob
 vodata                                                                      u:object_r:mtk_vodata_service:s0
 vow_bridge                                                                  u:object_r:mtk_vowbridge_service:s0
 wfo                                                                         u:object_r:radio_service:s0
+xm.hypercomm                                                                u:object_r:radio_service:s0
 
 # --- Xiaomi Misc ---
 MiuiBackup                                                                  u:object_r:miui_backup_service:s0
@@ -275,6 +307,7 @@ MiuiForceVkService                                                          u:ob
 MiuiFreeDragService                                                         u:object_r:miui_free_drag_service:s0
 MiuiNetPathOptimizerService                                                 u:object_r:miui_netpathoptimizer_service:s0
 MiuiSizeCompat                                                              u:object_r:miui_size_compat_service:s0
+com.xiaomi.pms.videoplayprocservice.IVideoPlayProcService/default           u:object_r:videoplayprocservice_service:s0
 miui.appadaptation                                                          u:object_r:miui_appadaptation_service:s0
 miui.cld.service                                                            u:object_r:miui_cld_service:s0
 miui.contentcatcher.ContentCatcherService                                   u:object_r:system_app_service:s0
@@ -299,18 +332,24 @@ miui.slide.SlideManagerService                                              u:ob
 miui.snapshot.service                                                       u:object_r:miui_snapshot_service:s0
 miui.stability.rms                                                          u:object_r:miui_stability_rms:s0
 miui.swap.service                                                           u:object_r:miui_swap_service:s0
+miui.unifiedmemory.service                                                  u:object_r:miui_unifiedmemory_service:s0
 miui.whetstone                                                              u:object_r:miui_whetstone_service:s0
 miui.whetstone.klo                                                          u:object_r:mcd_service:s0
 miui.whetstone.mcd                                                          u:object_r:mcd_service:s0
 miui.whetstone.net                                                          u:object_r:mcd_service:s0
+miui_device_lock                                                            u:object_r:miui_device_lock:s0
 miui_multi_sence                                                            u:object_r:multisence_service:s0
 miui_navigation_bar_immersive                                               u:object_r:miui_navigation_bar_immersive_service:s0
 miui_step_counter_service                                                   u:object_r:miui_step_counter_service:s0
+miui_visual_health_service                                                  u:object_r:miui_visual_health_service:s0
 miuiboosterservice                                                          u:object_r:miuibooster_service:s0
 miuifont                                                                    u:object_r:miui_font_service:s0
+xiaomi.CloudAccelerationService                                             u:object_r:CloudAccelerationService:s0
 xiaomi.InterconnectionService                                               u:object_r:interconnection_service:s0
+xiaomi.NetworkValidityService                                               u:object_r:NetworkValidityService:s0
 xiaomi.SLAService                                                           u:object_r:SLAService:s0
 xiaomi.joyose                                                               u:object_r:system_app_service:s0
 xiaomi.system.hypsys.common.IHypSysSsi/default                              u:object_r:hypsys_ssi_service:s0
 xiaomi.system.hypsys.common.IHypSysSsiIntl/default                          u:object_r:hypsys_ssi_service:s0
+xiaomi.system.mieed.IMieed/default                                          u:object_r:mieed_service:s0
 

@@ -193,6 +193,8 @@ typeattribute modemdbfilter_client base_typeattr_414;
 typeattribute modemdbfilter_client base_typeattr_415;
 typeattribute modemdbfilter_client base_typeattr_416;
 typeattribute modemdbfilter_client base_typeattr_417;
+typeattribute modemdbfilter_client base_typeattr_418;
+typeattribute modemdbfilter_client base_typeattr_419;
 typeattribute modemdbfilter_client domain;
 
 # --- modemdbfilter_client_exec ---

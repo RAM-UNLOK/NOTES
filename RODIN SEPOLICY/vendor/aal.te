@@ -193,6 +193,8 @@ typeattribute aal base_typeattr_414;
 typeattribute aal base_typeattr_415;
 typeattribute aal base_typeattr_416;
 typeattribute aal base_typeattr_417;
+typeattribute aal base_typeattr_418;
+typeattribute aal base_typeattr_419;
 
 # --- aal_exec ---
 typeattribute aal_exec base_typeattr_242;

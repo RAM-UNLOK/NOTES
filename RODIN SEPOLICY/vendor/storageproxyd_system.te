@@ -193,6 +193,8 @@ typeattribute storageproxyd_system base_typeattr_414;
 typeattribute storageproxyd_system base_typeattr_415;
 typeattribute storageproxyd_system base_typeattr_416;
 typeattribute storageproxyd_system base_typeattr_417;
+typeattribute storageproxyd_system base_typeattr_418;
+typeattribute storageproxyd_system base_typeattr_419;
 
 # --- storageproxyd_system_exec ---
 typeattribute storageproxyd_system_exec base_typeattr_242;

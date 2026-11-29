@@ -192,6 +192,8 @@ typeattribute loghidlsysservice base_typeattr_414;
 typeattribute loghidlsysservice base_typeattr_415;
 typeattribute loghidlsysservice base_typeattr_416;
 typeattribute loghidlsysservice base_typeattr_417;
+typeattribute loghidlsysservice base_typeattr_418;
+typeattribute loghidlsysservice base_typeattr_419;
 typeattribute loghidlsysservice domain;
 
 hal_client_domain(loghidlsysservice, hal_mtk_log)

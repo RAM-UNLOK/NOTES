@@ -193,6 +193,8 @@ typeattribute thermald base_typeattr_414;
 typeattribute thermald base_typeattr_415;
 typeattribute thermald base_typeattr_416;
 typeattribute thermald base_typeattr_417;
+typeattribute thermald base_typeattr_418;
+typeattribute thermald base_typeattr_419;
 typeattribute thermald domain;
 
 allow thermald proc_thermal:dir search;

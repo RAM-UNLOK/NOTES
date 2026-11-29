@@ -192,6 +192,8 @@ typeattribute miuibooster base_typeattr_414;
 typeattribute miuibooster base_typeattr_415;
 typeattribute miuibooster base_typeattr_416;
 typeattribute miuibooster base_typeattr_417;
+typeattribute miuibooster base_typeattr_418;
+typeattribute miuibooster base_typeattr_419;
 
 # --- miuibooster_exec ---
 typeattribute miuibooster_exec base_typeattr_242;

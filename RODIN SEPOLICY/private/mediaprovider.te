@@ -31,4 +31,6 @@ allow mediaprovider temp_apk_data_file:dir { add_name getattr remove_name search
 allow mediaprovider temp_apk_data_file:file { create getattr map open read setattr write };
 allow mediaprovider theme_data_file:dir { r_dir_perms relabelfrom relabelto };
 allow mediaprovider theme_data_file:{ file lnk_file } { r_file_perms relabelfrom relabelto };
+neverallow mediaprovider miee_app_data_file:dir { create_dir_perms append audit_access execmod execute link map mounton quotaon relabelfrom relabelto unlink watch_mount watch_sb watch_with_perm };
+neverallow mediaprovider miee_app_data_file:file { create_file_perms audit_access entrypoint execmod execute execute_no_trans link mounton quotaon relabelfrom relabelto watch_mount watch_sb watch_with_perm };
 

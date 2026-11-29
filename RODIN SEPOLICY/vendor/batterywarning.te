@@ -193,6 +193,8 @@ typeattribute batterywarning base_typeattr_414;
 typeattribute batterywarning base_typeattr_415;
 typeattribute batterywarning base_typeattr_416;
 typeattribute batterywarning base_typeattr_417;
+typeattribute batterywarning base_typeattr_418;
+typeattribute batterywarning base_typeattr_419;
 
 # --- batterywarning_exec ---
 typeattribute batterywarning_exec base_typeattr_242;

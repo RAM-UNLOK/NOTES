@@ -47,6 +47,7 @@ get_prop(system_app, vendor_mtk_wfc_prop)
 get_prop(system_app, vendor_nfc_mi_prop)
 get_prop(system_app, vendor_panel_info_prop)
 get_prop(system_app, vendor_payment_security_prop)
+get_prop(system_app, vendor_ril_oem_prop)
 get_prop(system_app, vendor_stability_s2_prop)
 get_prop(system_app, vendor_thermal_normal_prop)
 get_prop(system_app, vendor_touch_hostprocess_prop)
@@ -156,6 +157,7 @@ allow system_app mtk_hal_camera:fd use;
 allow system_app mtk_hal_neuralnetworks:binder { call transfer };
 allow system_app ota_package_file:dir create_dir_perms;
 allow system_app ota_package_file:file create_file_perms;
+allow system_app perf_actuator_device:chr_file { ioctl open read write };
 allow system_app proc:dir r_dir_perms;
 allow system_app proc_kernel_debug:dir r_dir_perms;
 allow system_app proc_kernel_debug:file rw_file_perms;
@@ -239,5 +241,8 @@ allow system_app vendor_wifi_vendor_data_file:dir { getattr open read search };
 allow system_app vendor_wifi_vendor_data_file:file { getattr open read };
 allow system_app vendor_wlan_eht_prop:property_service set;
 allow system_app vendor_wlan_logs_prop:property_service set;
+allow system_app xr_fbt_device:chr_file { ioctl open read write };
+allowxperm system_app perf_actuator_device:chr_file ioctl { 0x7807 0x780b 0x781b };
 allowxperm system_app proc_mtk_jpeg:file ioctl 0x7812-0x7814;
+allowxperm system_app xr_fbt_device:chr_file ioctl { 0x7807 0x780b 0x781b };
 

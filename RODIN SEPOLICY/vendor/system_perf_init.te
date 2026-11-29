@@ -193,6 +193,8 @@ typeattribute system_perf_init base_typeattr_414;
 typeattribute system_perf_init base_typeattr_415;
 typeattribute system_perf_init base_typeattr_416;
 typeattribute system_perf_init base_typeattr_417;
+typeattribute system_perf_init base_typeattr_418;
+typeattribute system_perf_init base_typeattr_419;
 
 # --- system_perf_init_exec ---
 typeattribute system_perf_init_exec base_typeattr_242;

@@ -13,8 +13,14 @@
 typeattribute e2fs coredomain;
 typeattribute e2fs domain;
 
+allow e2fs dm_device:blk_file ioctl;
+allow e2fs sysfs_devices_block:dir search;
+allow e2fs sysfs_devices_block:file r_file_perms;
+allow e2fs userdata_block_device:blk_file ioctl;
 allow e2fs vold:fifo_file { getattr open read write };
 allow e2fs vold_device:blk_file { getattr ioctl open read write };
+allowxperm e2fs dm_device:blk_file ioctl 0x301;
+allowxperm e2fs userdata_block_device:blk_file ioctl 0x301;
 
 # --- e2fs_exec ---
 typeattribute e2fs_exec exec_type;

@@ -234,6 +234,9 @@ typeattribute cache_block_device dev_type;
 # --- cache_device ---
 type cache_device, base_typeattr_242, dev_type;
 
+# --- cam_meminfo_device ---
+typeattribute cam_meminfo_device base_typeattr_242;
+
 # --- cam_vpu_block_device ---
 type cam_vpu_block_device, base_typeattr_242, dev_type;
 
@@ -771,6 +774,9 @@ typeattribute miev_device base_typeattr_242;
 # --- minidump_block_device ---
 type minidump_block_device, base_typeattr_242, dev_type;
 
+# --- mipatch_block_device ---
+typeattribute mipatch_block_device base_typeattr_242;
+
 # --- misc2_block_device ---
 type misc2_block_device, base_typeattr_242, dev_type;
 
@@ -990,6 +996,9 @@ type para_block_device, base_typeattr_242, dev_type;
 
 # --- pcie_smt_device ---
 type pcie_smt_device, base_typeattr_242, dev_type;
+
+# --- perf_actuator_device ---
+type perf_actuator_device, base_typeattr_242, dev_type, mlstrustedobject;
 
 # --- persist_block_device ---
 type persist_block_device, base_typeattr_242, dev_type;
@@ -1399,6 +1408,9 @@ type wmtWifi_device, base_typeattr_242, dev_type;
 
 # --- wmtdetect_device ---
 type wmtdetect_device, base_typeattr_242, dev_type;
+
+# --- xr_fbt_device ---
+type xr_fbt_device, base_typeattr_242, dev_type, mlstrustedobject;
 
 # --- xt_qtaguid_device ---
 type xt_qtaguid_device, base_typeattr_242, dev_type;

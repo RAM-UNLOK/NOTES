@@ -193,6 +193,8 @@ typeattribute logturbo base_typeattr_414;
 typeattribute logturbo base_typeattr_415;
 typeattribute logturbo base_typeattr_416;
 typeattribute logturbo base_typeattr_417;
+typeattribute logturbo base_typeattr_418;
+typeattribute logturbo base_typeattr_419;
 
 # --- logturbo_exec ---
 typeattribute logturbo_exec base_typeattr_242;

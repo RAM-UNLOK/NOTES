@@ -193,4 +193,6 @@ typeattribute miui_init_shell base_typeattr_414;
 typeattribute miui_init_shell base_typeattr_415;
 typeattribute miui_init_shell base_typeattr_416;
 typeattribute miui_init_shell base_typeattr_417;
+typeattribute miui_init_shell base_typeattr_418;
+typeattribute miui_init_shell base_typeattr_419;
 

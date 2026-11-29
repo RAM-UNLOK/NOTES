@@ -14,6 +14,7 @@ typeattribute priv_app appdomain;
 typeattribute priv_app coredomain;
 typeattribute priv_app domain;
 
+binder_call(priv_app, perfetto)
 bluetooth_domain(priv_app)
 get_prop(priv_app, drm_service_config_prop)
 get_prop(priv_app, system_mtk_cta_set_prop)
@@ -26,7 +27,12 @@ net_domain(priv_app)
 allow priv_app apusys_device:chr_file { ioctl open read write };
 allow priv_app data_log_stability_file:dir create_dir_perms;
 allow priv_app data_log_stability_file:file create_file_perms;
+allow priv_app hal_allocator:memfd_file { getattr map read write };
+allow priv_app hal_mtk_pq:memfd_file { getattr map read write };
+allow priv_app hal_telephony:memfd_file { getattr map read write };
 allow priv_app init_tmpfs:file { getattr map open read };
+allow priv_app miee_app_data_file:dir create_dir_perms;
+allow priv_app miee_app_data_file:file create_file_perms;
 allow priv_app miguardca_access_service:service_manager find;
 allow priv_app miui_coredump_file:dir { add_name search write };
 allow priv_app miui_coredump_file:file { create open read write };
@@ -40,8 +46,11 @@ allow priv_app miuilog_data_file:file { getattr open read write };
 allow priv_app mnt_media_rw_file:dir search;
 allow priv_app mtk_radio_service:service_manager find;
 allow priv_app payjoy_access_service:service_manager find;
+allow priv_app perfobserve_service:service_manager find;
 allow priv_app pipelinecache_data_file:dir { getattr map open read search };
 allow priv_app pipelinecache_data_file:file { getattr map open read };
+allow priv_app pipelineinfosuploader_service:service_manager find;
+allow priv_app powerinsight_service:service_manager find;
 allow priv_app proc_union_power:dir search;
 allow priv_app proc_union_power:file { getattr ioctl open read };
 allow priv_app radio_data_file:file map;
@@ -52,7 +61,7 @@ allow priv_app temp_apk_data_file:file create_file_perms;
 allow priv_app tmpfs:{ dir file } { getattr map open read };
 allow priv_app vfat:dir create_dir_perms;
 allow priv_app vfat:file create_file_perms;
-allow priv_app virtual_keyboard_service:service_manager find;
+allow priv_app whetstone_service:service_manager find;
 allowxperm priv_app proc_union_power:file ioctl { 0x6701 0x6705 };
 
 # --- priv_app_devpts ---

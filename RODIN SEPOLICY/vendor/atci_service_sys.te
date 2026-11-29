@@ -192,6 +192,8 @@ typeattribute atci_service_sys base_typeattr_414;
 typeattribute atci_service_sys base_typeattr_415;
 typeattribute atci_service_sys base_typeattr_416;
 typeattribute atci_service_sys base_typeattr_417;
+typeattribute atci_service_sys base_typeattr_418;
+typeattribute atci_service_sys base_typeattr_419;
 typeattribute atci_service_sys domain;
 
 hal_client_domain(atci_service_sys, hal_mtk_atci)

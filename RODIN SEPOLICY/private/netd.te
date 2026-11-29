@@ -43,6 +43,7 @@ allow netd mqsas_data_file:file append;
 allow netd mqsasd:fd use;
 allow netd mtk_perf_service:service_manager find;
 allow netd platform_app:{ rose_socket xdp_socket } { read write };
+allow netd proc_locks:file { getattr open read };
 allow netd security_service:service_manager find;
 allow netd self:capability net_bind_service;
 allow netd servicemanager:fd use;
@@ -51,6 +52,7 @@ allow netd system_prop:property_service set;
 allow netd system_server:binder { call transfer };
 allow netd teeregistryd_app:fd use;
 allow netd teeregistryd_app:tcp_socket rw_socket_perms_no_ioctl;
+allow netd toolbox_exec:file { x_file_perms open read };
 dontaudit netd surfaceflinger:fd use;
 allowxperm netd self:unix_stream_socket ioctl { 0x8941 0x89a0 0x89a2 0x89f0 };
 
@@ -58,4 +60,21 @@ allowxperm netd self:unix_stream_socket ioctl { 0x8941 0x89a0 0x89a2 0x89f0 };
 typeattribute netd_exec exec_type;
 typeattribute netd_exec file_type;
 typeattribute netd_exec system_file_type;
+
+# --- netd_socket ---
+typeattribute netd_socket base_typeattr_1181;
+typeattribute netd_socket base_typeattr_1186;
+typeattribute netd_socket base_typeattr_1191;
+typeattribute netd_socket base_typeattr_1199;
+typeattribute netd_socket base_typeattr_1208;
+typeattribute netd_socket base_typeattr_1214;
+typeattribute netd_socket base_typeattr_1219;
+typeattribute netd_socket base_typeattr_1225;
+typeattribute netd_socket base_typeattr_1231;
+typeattribute netd_socket base_typeattr_1237;
+typeattribute netd_socket base_typeattr_1242;
+typeattribute netd_socket base_typeattr_1250;
+typeattribute netd_socket base_typeattr_1255;
+typeattribute netd_socket base_typeattr_1262;
+typeattribute netd_socket base_typeattr_1269;
 

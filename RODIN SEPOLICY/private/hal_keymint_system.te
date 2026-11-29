@@ -13,6 +13,7 @@
 typeattribute hal_keymint_system coredomain;
 typeattribute hal_keymint_system domain;
 
+binder_call(hal_keymint_system, trusty_security_vm_launcher)
 get_prop(hal_keymint_system, serialno_prop)
 get_prop(hal_keymint_system, vendor_security_patch_level_prop)
 

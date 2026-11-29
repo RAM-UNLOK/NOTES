@@ -15,6 +15,7 @@ typeattribute toolbox domain;
 
 allow toolbox extm_data_file:dir { rw_dir_perms rmdir };
 allow toolbox extm_data_file:file { getattr unlink };
+allow toolbox kmsg_debug_device:chr_file rw_file_perms;
 
 # --- toolbox_exec ---
 typeattribute toolbox_exec exec_type;

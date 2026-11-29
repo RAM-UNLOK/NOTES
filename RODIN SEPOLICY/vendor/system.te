@@ -74,6 +74,7 @@ hal_client_domain(system_server, hal_soterservice)
 hal_client_domain(system_server, hal_swap)
 hal_client_domain(system_server, hal_tidaservice)
 hal_client_domain(system_server, hal_touchfeature_xiaomi)
+hal_client_domain(system_server, hal_uniperf)
 hal_client_domain(system_server, hal_videoservice)
 hal_client_domain(system_server, hal_vsimapp)
 set_prop(system_server, vendor_gps_l1only_prop)
@@ -125,6 +126,7 @@ allow system_server mtk_hal_sensors:fd use;
 allow system_server mtk_mbrainj_service:service_manager { add find };
 allow system_server netd:process signal;
 allow system_server netdiag:fifo_file w_file_perms;
+allow system_server perf_actuator_device:chr_file { ioctl open read write };
 allow system_server proc_aed:dir search;
 allow system_server proc_apusys_rv_debug:dir search;
 allow system_server proc_atf_log:dir search;
@@ -186,6 +188,7 @@ allow system_server surfaceflinger:fifo_file rw_file_perms;
 allow system_server sw_sync_device:chr_file rw_file_perms;
 allow system_server sysfs_boot_mode:file r_file_perms;
 allow system_server sysfs_dcm:file rw_file_perms;
+allow system_server sysfs_dynamic_fault_around:file { getattr open read write };
 allow system_server sysfs_extcon:file r_file_perms;
 allow system_server sysfs_memory:dir r_dir_perms;
 allow system_server sysfs_memory:{ file lnk_file } r_file_perms;
@@ -217,6 +220,7 @@ allow system_server vendor_hal_fingerprint_service_xiaomi:service_manager find;
 allow system_server vendor_miui_wifi_p2p_feature_prop:property_service set;
 allow system_server vendor_wlan_eht_prop:property_service set;
 allow system_server wmtWifi_device:chr_file w_file_perms;
+allow system_server xr_fbt_device:chr_file { ioctl open read write };
 allow system_server zygote:binder impersonate;
 allow system_server zygote:process setsched;
 allow system_server zygote:unix_stream_socket { getattr getopt };

@@ -12,8 +12,13 @@
 # --- dumpstate ---
 typeattribute dumpstate coredomain;
 typeattribute dumpstate domain;
+typeattribute dumpstate gpu_sphal_domain;
 typeattribute dumpstate mlstrustedsubject;
 
+binder_call(dumpstate, bpfloader)
+binder_call(dumpstate, mosey_server)
+binder_call(dumpstate, perfetto)
+get_prop(dumpstate, perfobserve_prop)
 get_prop(dumpstate, system_mtk_debug_bq_dump_prop)
 hal_client_domain(dumpstate, hal_audio)
 hal_client_domain(dumpstate, hal_codec2)
@@ -22,11 +27,13 @@ hal_client_domain(dumpstate, hal_graphics_composer)
 hal_client_domain(dumpstate, hal_health)
 hal_client_domain(dumpstate, hal_light)
 hal_client_domain(dumpstate, hal_power)
+hal_client_domain(dumpstate, hal_secretkeeper)
 hal_client_domain(dumpstate, hal_thermal)
 net_domain(dumpstate)
 allow dumpstate apk_data_file:dir search;
 allow dumpstate apk_data_file:file { getattr map open read };
 allow dumpstate audioserver:process signull;
+allow dumpstate bpfloader:bpf { map_read map_write };
 allow dumpstate bsp_data_log_file:dir { add_name create search write };
 allow dumpstate bsp_data_log_file:file { create getattr ioctl open write };
 allow dumpstate cache_file:dir create_dir_perms;
@@ -52,6 +59,8 @@ allow dumpstate data_log_window_file:file create_file_perms;
 allow dumpstate dumpstate:perf_event { cpu kernel open read tracepoint write };
 allow dumpstate dumpstate_exec:file { entrypoint execute getattr map read };
 allow dumpstate fdpp:binder call;
+allow dumpstate fs_bpf:dir { getattr search };
+allow dumpstate fs_bpf_conninfo:file { getattr read };
 allow dumpstate fuse:dir w_dir_perms;
 allow dumpstate fuse:file create_file_perms;
 allow dumpstate kmsg_device:chr_file r_file_perms;
@@ -66,12 +75,15 @@ allow dumpstate miui_coredump_file:file { create open read write };
 allow dumpstate miui_hprof_file:dir create_dir_perms;
 allow dumpstate miui_hprof_file:file create_file_perms;
 allow dumpstate miui_native_file:dir search;
+allow dumpstate mmperf_file:dir r_dir_perms;
+allow dumpstate mmperf_file:file r_file_perms;
 allow dumpstate mnt_user_file:dir search;
 allow dumpstate mnt_user_file:lnk_file r_file_perms;
 allow dumpstate mobile_log_d:fd use;
 allow dumpstate mobile_log_d:fifo_file w_file_perms;
 allow dumpstate mobile_log_d:process sigchld;
 allow dumpstate mobile_log_d:unix_stream_socket rw_socket_perms_no_ioctl;
+allow dumpstate mosey_service:service_manager find;
 allow dumpstate mqs_service:service_manager find;
 allow dumpstate mqsas_data_file:dir rw_dir_perms;
 allow dumpstate mqsas_data_file:file { rw_file_perms create setattr unlink };
@@ -83,7 +95,9 @@ allow dumpstate offlinedb_data_file:file rw_file_perms;
 allow dumpstate offlinelog_file:dir r_dir_perms;
 allow dumpstate offlinelog_file:file r_file_perms;
 allow dumpstate perfetto_traces_bugreport_data_file:file create_file_perms;
+allow dumpstate perfobserve_service:service_manager find;
 allow dumpstate proc_f2fs_status:file r_file_perms;
+allow dumpstate proc_fs_f2fs:dir search;
 allow dumpstate proc_perf:file write;
 allow dumpstate remount_exec:file r_file_perms;
 allow dumpstate self:capability { sys_admin sys_nice };

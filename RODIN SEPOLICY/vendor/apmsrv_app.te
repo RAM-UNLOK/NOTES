@@ -194,6 +194,8 @@ typeattribute apmsrv_app base_typeattr_414;
 typeattribute apmsrv_app base_typeattr_415;
 typeattribute apmsrv_app base_typeattr_416;
 typeattribute apmsrv_app base_typeattr_417;
+typeattribute apmsrv_app base_typeattr_418;
+typeattribute apmsrv_app base_typeattr_419;
 typeattribute apmsrv_app coredomain;
 typeattribute apmsrv_app domain;
 

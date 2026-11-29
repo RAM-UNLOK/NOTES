@@ -21,9 +21,11 @@ get_prop(radio, ctl_start_prop)
 get_prop(radio, ctl_stop_prop)
 get_prop(radio, debug_prop)
 get_prop(radio, deviceid_prop)
+get_prop(radio, logd_prop)
 get_prop(radio, miui_deviceid_prop)
 get_prop(radio, miui_sno_prop)
 get_prop(radio, sno_prop)
+get_prop(radio, system_euicc_prop)
 get_prop(radio, system_mtk_atci_sys_prop)
 get_prop(radio, system_mtk_bgdata_disabled_prop)
 get_prop(radio, system_mtk_capability_switch_prop)
@@ -76,6 +78,7 @@ allow radio data_log_stability_file:file create_file_perms;
 allow radio debug_prop:property_service set;
 allow radio debuglog_data_file:dir create_dir_perms;
 allow radio debuglog_data_file:file create_file_perms;
+allow radio logd_prop:property_service set;
 allow radio media_rw_data_file:dir create_dir_perms;
 allow radio media_rw_data_file:file create_file_perms;
 allow radio mediametrics_service:service_manager find;
@@ -97,6 +100,7 @@ allow radio mtk_registry_service:service_manager add;
 allow radio mtk_simphonebook_service:service_manager { add find };
 allow radio mtk_vodata_service:service_manager { add find };
 allow radio proc_ccci_lp_mem:file r_file_perms;
+allow radio proc_sfp:file rw_file_perms;
 allow radio proc_union_power:dir search;
 allow radio proc_union_power:file { getattr ioctl open read };
 allow radio sedc_service:service_manager find;
@@ -108,6 +112,7 @@ allow radio sysfs_therm:file { getattr open read watch watch_reads };
 allow radio sysfs_thermal:dir search;
 allow radio sysfs_thermal:file { getattr open read watch watch_reads };
 allow radio system_app_service:service_manager find;
+allow radio system_euicc_prop:property_service set;
 allow radio system_mtk_atci_sys_prop:property_service set;
 allow radio system_mtk_capability_switch_prop:property_service set;
 allow radio system_mtk_capctrl_sys_prop:property_service set;

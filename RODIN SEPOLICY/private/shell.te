@@ -16,8 +16,10 @@ typeattribute shell domain;
 typeattribute shell halclientdomain;
 typeattribute shell mlstrustedsubject;
 
+get_prop(shell, ctl_mipatch_engine_prop)
 get_prop(shell, deviceid_prop)
 get_prop(shell, miui_deviceid_prop)
+get_prop(shell, perfobserve_prop)
 get_prop(shell, sno_prop)
 get_prop(shell, system_mtk_debug_mtk_aee_prop)
 get_prop(shell, system_mtk_mobile_log_prop)
@@ -26,11 +28,13 @@ get_prop(shell, system_mtk_persist_mtk_aee_prop)
 get_prop(shell, vendor_btmac_prop)
 get_prop(shell, vendor_factoryid_prop)
 get_prop(shell, vendor_initprop_bin_prop)
+get_prop(shell, vendor_turbosched_prop)
 get_prop(shell, vendor_wifimac_prop)
 net_domain(shell)
 allow shell auto_test_file:dir { remove_name search write };
 allow shell auto_test_file:file { getattr open read unlink write };
 allow shell crash_dump_exec:file { entrypoint execute getattr map open read };
+allow shell ctl_mipatch_engine_prop:property_service set;
 allow shell data_log_stability_file:dir search;
 allow shell debuglog_data_file:dir r_dir_perms;
 allow shell debuglog_data_file:{ file lnk_file } r_file_perms;
@@ -45,10 +49,13 @@ allow shell miui_hprof_file:file { create getattr open read setattr write };
 allow shell miui_native_file:dir search;
 allow shell perfetto_traces_data_file:dir { add_name create read setattr };
 allow shell perfetto_traces_data_file:file { create_file_perms relabelfrom };
+allow shell perfobserve_prop:property_service set;
+allow shell po_helper_exec:file { entrypoint open read };
 allow shell shelld:fifo_file rw_file_perms;
 allow shell sysfs_rtmm:dir search;
 allow shell trace_data_file:dir add_name;
 allow shell trace_data_file:file { create relabelfrom relabelto setattr write };
+allow shell vendor_turbosched_prop:property_service set;
 dontaudit shell fs_sys_miui:dir r_dir_perms;
 dontaudit shell mcd:process noatsecure;
 type_transition shell mcd_exec:process mcd;

@@ -193,6 +193,8 @@ typeattribute inject_mgr base_typeattr_414;
 typeattribute inject_mgr base_typeattr_415;
 typeattribute inject_mgr base_typeattr_416;
 typeattribute inject_mgr base_typeattr_417;
+typeattribute inject_mgr base_typeattr_418;
+typeattribute inject_mgr base_typeattr_419;
 
 # --- inject_mgr_exec ---
 typeattribute inject_mgr_exec base_typeattr_242;

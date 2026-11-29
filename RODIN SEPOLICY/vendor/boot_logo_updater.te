@@ -193,6 +193,8 @@ typeattribute boot_logo_updater base_typeattr_414;
 typeattribute boot_logo_updater base_typeattr_415;
 typeattribute boot_logo_updater base_typeattr_416;
 typeattribute boot_logo_updater base_typeattr_417;
+typeattribute boot_logo_updater base_typeattr_418;
+typeattribute boot_logo_updater base_typeattr_419;
 typeattribute boot_logo_updater domain;
 
 allow boot_logo_updater bootdevice_block_device:blk_file r_file_perms;

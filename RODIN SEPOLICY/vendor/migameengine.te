@@ -193,6 +193,8 @@ typeattribute migameengine base_typeattr_414;
 typeattribute migameengine base_typeattr_415;
 typeattribute migameengine base_typeattr_416;
 typeattribute migameengine base_typeattr_417;
+typeattribute migameengine base_typeattr_418;
+typeattribute migameengine base_typeattr_419;
 
 # --- migameengine_exec ---
 typeattribute migameengine_exec base_typeattr_242;

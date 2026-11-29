@@ -193,6 +193,8 @@ typeattribute emdlogger base_typeattr_414;
 typeattribute emdlogger base_typeattr_415;
 typeattribute emdlogger base_typeattr_416;
 typeattribute emdlogger base_typeattr_417;
+typeattribute emdlogger base_typeattr_418;
+typeattribute emdlogger base_typeattr_419;
 typeattribute emdlogger domain;
 
 get_prop(emdlogger, vendor_mtk_atm_ipaddr_prop)

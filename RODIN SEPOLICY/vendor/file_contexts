@@ -287,7 +287,9 @@
 /(vendor|system/vendor)/bin/hw/android\.hardware\.tv\.tuner@1\.[01]-service                                                                     u:object_r:hal_tv_tuner_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.vr@1\.0-service                                                                               u:object_r:hal_vr_default_exec:s0
 /(vendor|system/vendor)/bin/hw/hostapd                                                                                                          u:object_r:hal_wifi_hostapd_default_exec:s0
+/(vendor|system/vendor)/bin/hw/memoryCloudCtrl                                                                                                  u:object_r:hal_fbo_default_exec:s0
 /(vendor|system/vendor)/bin/hw/merged_hal_service                                                                                               u:object_r:merged_hal_service_exec:s0
+/(vendor|system/vendor)/bin/hw/snapshot_clear                                                                                                   u:object_r:hal_fbo_default_exec:s0
 /(vendor|system/vendor)/bin/hw/tsa_hdcp_service-service                                                                                         u:object_r:tsa_hal_hdcp_exec:s0
 /(vendor|system/vendor)/bin/hw/vtservice_aidl                                                                                                   u:object_r:mtk_hal_videotelephony_exec:s0
 /(vendor|system/vendor)/bin/hw/vtservice_hidl                                                                                                   u:object_r:vtservice_hidl_exec:s0
@@ -763,6 +765,7 @@
 /dev/vpud                                                                                                                                       u:object_r:vpud_device:s0
 /dev/wwan.*                                                                                                                                     u:object_r:mtk_wwan_device:s0
 /dev/wwanD0NWK                                                                                                                                  u:object_r:nwkopt_device:s0
+/dev/xr_fbt                                                                                                                                     u:object_r:xr_fbt_device:s0
 /dev/xt_qtaguid(/.*)?                                                                                                                           u:object_r:xt_qtaguid_device:s0
 /enableswap.sh                                                                                                                                  u:object_r:rootfs:s0
 /fat(/.*)?                                                                                                                                      u:object_r:fon_image_data_file:s0
@@ -949,6 +952,7 @@
 /dev/socket/thermal_hal_socket(/.*)?                                                                                                            u:object_r:thermal_hal_socket:s0
 /dev/socket/thermal_socket(/.*)?                                                                                                                u:object_r:thermal_socket:s0
 /dev/teeperf                                                                                                                                    u:object_r:teeperf_device:s0
+/dev/xr_perf_actuator                                                                                                                           u:object_r:perf_actuator_device:s0
 /sys/class/thermal/thermal_message/flash_state                                                                                                  u:object_r:sys_thermal_flash_state:s0
 /sys/class/thermal/thermal_message/market_download_limit                                                                                        u:object_r:sys_thermal_market_download_limit:s0
 /sys/class/thermal/thermal_message/temp_aware                                                                                                   u:object_r:sysfs_poweraware:s0
@@ -1214,10 +1218,25 @@
 /sys/devices/platform/soc/11280000.i2c/i2c-10/10-006f/power_supply/cp_master(/.*)?                                                              u:object_r:sysfs_ti_battery:s0
 /sys/devices/platform/soc/11280000.i2c/i2c-10/10-006f/power_supply/cp_master/wakeup(.*)(/.*)?                                                   u:object_r:sysfs_wakeup:s0
 /sys/devices/platform/soc/11281000.i2c/i2c-11/11-0030/leds/aw21024_led(/.*)?                                                                    u:object_r:vendor_sysfs_led_file:s0
+/sys/devices/platform/soc/112b0000.ufshci/ufs_monitor(/.*)?                                                                                     u:object_r:sysfs_memory:s0
 /sys/devices/platform/soc/112b0000.ufshci/ufseua(/.*)?                                                                                          u:object_r:sysfs_memory:s0
 /sys/devices/platform/soc/112b0000.ufshci/ufssnapshot(/.*)?                                                                                     u:object_r:sysfs_memory:s0
+/sys/devices/platform/soc/16810000.ufshci/attributes/wb_avail_buf                                                                               u:object_r:sysfs_memory:s0
+/sys/devices/platform/soc/16810000.ufshci/attributes/wb_cur_buf                                                                                 u:object_r:sysfs_memory:s0
+/sys/devices/platform/soc/16810000.ufshci/geometry_descriptor/raw_device_capacity                                                               u:object_r:sysfs_memory:s0
+/sys/devices/platform/soc/16810000.ufshci/ufs_monitor(/.*)?                                                                                     u:object_r:sysfs_memory:s0
+/sys/devices/platform/soc/16810000.ufshci/ufscld/frag_level                                                                                     u:object_r:sysfs_memory:s0
+/sys/devices/platform/soc/16810000.ufshci/ufseua(/.*)?                                                                                          u:object_r:sysfs_memory:s0
+/sys/devices/platform/soc/16810000.ufshci/ufssnapshot(/.*)?                                                                                     u:object_r:sysfs_memory:s0
+/sys/devices/platform/soc/1d84000.ufshc/ufs_monitor(/.*)?                                                                                       u:object_r:sysfs_memory:s0
 /sys/devices/platform/soc/1d84000.ufshc/ufseua(/.*)?                                                                                            u:object_r:sysfs_memory:s0
 /sys/devices/platform/soc/1d84000.ufshc/ufssnapshot(/.*)?                                                                                       u:object_r:sysfs_memory:s0
+/sys/devices/platform/soc/cc340000.dwc_ufs/ufs_monitor(/.*)?                                                                                    u:object_r:sysfs_memory:s0
+/sys/devices/platform/soc/cc340000.dwc_ufs/ufseua(/.*)?                                                                                         u:object_r:sysfs_memory:s0
+/sys/devices/platform/soc/cc340000.dwc_ufs/ufssnapshot(/.*)?                                                                                    u:object_r:sysfs_memory:s0
+/sys/devices/platform/soc/e1a40000.dwc_ufs/ufs_monitor(/.*)?                                                                                    u:object_r:sysfs_memory:s0
+/sys/devices/platform/soc/e1a40000.dwc_ufs/ufseua(/.*)?                                                                                         u:object_r:sysfs_memory:s0
+/sys/devices/platform/soc/e1a40000.dwc_ufs/ufssnapshot(/.*)?                                                                                    u:object_r:sysfs_memory:s0
 /sys/devices/platform/soc/soc:odm/soc:odm:simtray/status                                                                                        u:object_r:sysfs_simtray_status:s0
 /sys/devices/platform/xagapro_charger/power_supply/usb(/.*)?                                                                                    u:object_r:sysfs_usb_supply:s0
 /sys/devices/system/cpu/bus_dcvs/DDR/cur_freq                                                                                                   u:object_r:sysfs_memory:s0
@@ -1250,6 +1269,7 @@
 /sys/devices/virtual/touch/touch_dev/update_rawdata                                                                                             u:object_r:sysfs_touch_hostprocess:s0
 /sys/devices/virtual/touch/tp_dev/fod_status                                                                                                    u:object_r:sysfs_tp_fodstatus:s0
 /sys/kernel/mi_reclaim(/.*)?                                                                                                                    u:object_r:sysfs_perf:s0
+/sys/module/dynamic_readahead/parameters/fault_around                                                                                           u:object_r:sysfs_dynamic_fault_around:s0
 /sys/module/perf_helper/mimd/mimdtrigger                                                                                                        u:object_r:sysfs_mimdtrigger:s0
 /vendor/bin/init\.insmod\.sh                                                                                                                    u:object_r:init_insmod_sh_exec:s0
 /vendor/bin/init\.pstore_blk\.sh                                                                                                                u:object_r:init_pstore_blk_sh_exec:s0
@@ -1620,6 +1640,7 @@
 /(vendor|system/vendor)/bin/hw/vendor.xiaomi.hardware.batteryantiaging-service                                                                  u:object_r:hal_batteryantiaging_default_exec:s0
 /(vendor|system/vendor)/bin/hw/vendor.xiaomi.hardware.micharge-service                                                                          u:object_r:hal_micharge_default_exec:s0
 /(vendor|system/vendor)/bin/hw/vendor.xiaomi.hardware.miperf2-service                                                                           u:object_r:hal_miperf_default_exec:s0
+/vendor/bin/hw/vendor.xiaomi.hardware.uniperf-service                                                                                           u:object_r:hal_uniperf_default_exec:s0
 
 # --- Sensors & Location ---
 /(odm|vendor/odm|vendor|system/vendor)/bin/hw/vendor.xiaomi.sensor.citsensorservice.aidl                                                        u:object_r:vendor_hal_citsensorservice_xiaomi_default_exec:s0

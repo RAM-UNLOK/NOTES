@@ -14,6 +14,10 @@ typeattribute mediametrics binderservicedomain;
 typeattribute mediametrics coredomain;
 typeattribute mediametrics domain;
 
+allow mediametrics mediametrics_data_file:dir create_dir_perms;
+allow mediametrics mediametrics_data_file:file create_file_perms;
+allow mediametrics perfshielder:service_manager find;
+
 # --- mediametrics_exec ---
 typeattribute mediametrics_exec exec_type;
 typeattribute mediametrics_exec file_type;

@@ -195,6 +195,8 @@ typeattribute cameramind_app base_typeattr_414;
 typeattribute cameramind_app base_typeattr_415;
 typeattribute cameramind_app base_typeattr_416;
 typeattribute cameramind_app base_typeattr_417;
+typeattribute cameramind_app base_typeattr_418;
+typeattribute cameramind_app base_typeattr_419;
 
 # --- cameramind_app_userfaultfd ---
 typeattribute cameramind_app_userfaultfd base_typeattr_242;
