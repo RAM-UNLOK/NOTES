@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Google সুৰক্ষা সম্পৰ্কীয় পৰীক্ষা, Google সুৰক্ষা , সুৰক্ষা সম্পৰ্কীয় পৰীক্ষা, একাউণ্টৰ সুৰক্ষা, Google একাউণ্টৰ সুৰক্ষা, Google একাউণ্ট</string>
+    <string name="safety_center_account_security_summary">Google একাউণ্টটো সুৰক্ষিত</string>
+    <string name="safety_center_app_security_footer">Play Protectএ ক্ষতিকাৰক আচৰণৰ বিষয়ে জানিবলৈ আপোনাৰ এপ্‌ আৰু ডিভাইচ নিয়মীয়াকৈ পৰীক্ষা কৰে। কোনো সুৰক্ষাজনিত বিপদাশংকা দেখা পালে আপোনাক জনোৱা হ’ব।</string>
+    <string name="safety_center_app_security_search_terms">এপৰ সুৰক্ষা, Play Protect, Google Play Protect, এপৰ সুৰক্ষা</string>
+    <string name="safety_center_app_security_summary">Play Protect স্কেনিঙৰ সুবিধাটো অন আছে</string>
+    <string name="safety_center_device_finder_search_terms">Find hub, ডিভাইচ বিচাৰি থকা হৈছে, Find my device, হেৰুওৱা ডিভাইচ</string>
+    <string name="safety_center_system_component_update_search_terms">আপডে’টসমূহ, আপডে’ট, ছিষ্টেম আপডে’ট, ছিষ্টেম আপডে’টসমূহ, Google Play ছিষ্টেম আপডে’ট, Play ছিষ্টেম আপডে’ট</string>
+</resources>

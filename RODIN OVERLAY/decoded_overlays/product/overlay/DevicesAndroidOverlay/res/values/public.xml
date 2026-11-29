@@ -23,4 +23,6 @@
     <public type="string" name="config_mainBuiltInDisplayCutout" id="0x7f070001" />
     <public type="string" name="config_mainDisplayShape" id="0x7f070002" />
     <public type="string" name="ext_media_ready_notification_message" id="0x7f070003" />
+    <public type="style" name="TextAppearance.DeviceDefault.Notification" id="0x7f080000" />
+    <public type="style" name="TextAppearance.DeviceDefault.Notification.Title" id="0x7f080001" />
 </resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Google Sikkerhetssjekk, Google-sikkerhet, Sikkerhetssjekk, kontosikkerhet, Google-kontosikkerhet, Google-konto</string>
+    <string name="safety_center_account_security_summary">Google-kontoen er beskyttet</string>
+    <string name="safety_center_app_security_footer">Play Protect ser jevnlig etter skadelig funksjonalitet i appene og på enhetene dine. Du blir varslet om eventuelle sikkerhetsrisikoer.</string>
+    <string name="safety_center_app_security_search_terms">Appsikkerhet, Play Protect, Google Play Protect, apptrygghet</string>
+    <string name="safety_center_app_security_summary">Play Protect-skanning er på</string>
+    <string name="safety_center_device_finder_search_terms">Finn-oversikt, Finn enheter, Finn enheten min, mistet enhet</string>
+    <string name="safety_center_system_component_update_search_terms">Oppdateringer, oppdater, systemoppdatering, systemoppdateringer, Google Play-systemoppdatering, Play-systemoppdatering</string>
+</resources>

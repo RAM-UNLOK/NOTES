@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="MIUIPermissionGrantButtonAllowAllExpressive" parent="@style/MIUIPermissionGrantButtonAllowAllMaterial3" />
+    <style name="MIUIPermissionGrantButtonAllowExpressive" parent="@style/MIUIPermissionGrantButtonAllowMaterial3" />
+    <style name="MIUIPermissionGrantButtonAllowForegroundExpressive" parent="@style/MIUIPermissionGrantButtonAllowForegroundMaterial3" />
+    <style name="MIUIPermissionGrantButtonAllowOneTimeExpressive" parent="@style/MIUIPermissionGrantButtonAllowOneTimeMaterial3" />
+    <style name="MIUIPermissionGrantButtonAllowSelectedExpressive" parent="@style/MIUIPermissionGrantButtonAllowSelectedMaterial3" />
+    <style name="MIUIPermissionGrantButtonDenyExpressive" parent="@style/MIUIPermissionGrantButtonDenyMaterial3" />
+    <style name="MIUIPermissionGrantButtonDontAllowMoreExpressive" parent="@style/MIUIPermissionGrantButtonDontAllowMoreMaterial3" />
+    <style name="MIUIPermissionGrantButtonListExpressive">
+        <item name="android:gravity">center</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:paddingBottom">22.0dp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="MIUIPermissionGrantButtonNoUpgradeExpressive" parent="@style/MIUIPermissionGrantButtonNoUpgradeMaterial3" />
+    <style name="MIUIPermissionGrantDetailMessageExpressive" parent="@android:style/TextAppearance.DeviceDefault">
+        <item name="android:textSize">16.0sp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">18.0dp</item>
+    </style>
+    <style name="MIUIPermissionGrantTitleMessageExpressive" parent="@style/MIUIPermissionGrantTitleMessage" />
+</resources>

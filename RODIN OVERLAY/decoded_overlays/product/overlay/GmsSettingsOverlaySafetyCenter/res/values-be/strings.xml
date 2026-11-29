@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Праверка бяспекі Google, бяспека Google, Праверка бяспекі, бяспека ўліковага запісу, бяспека Уліковага запісу Google, Уліковы запіс Google</string>
+    <string name="safety_center_account_security_summary">Уліковы запіс Google абаронены</string>
+    <string name="safety_center_app_security_footer">Play Абарона рэгулярна правярае вашы праграмы і прыладу на наяўнасць шкодных працэсаў. Вы будзеце атрымліваць апавяшчэнні пра знойдзеныя пагрозы для бяспекі.</string>
+    <string name="safety_center_app_security_search_terms">Абарона праграмы, Play Абарона, Google Play Абарона, бяспека праграмы</string>
+    <string name="safety_center_app_security_summary">Праверка Play Абаронай уключана</string>
+    <string name="safety_center_device_finder_search_terms">Цэнтр пошуку, пошук прылад, Знайсці прыладу, згубленая прылада</string>
+    <string name="safety_center_system_component_update_search_terms">Абнаўленні, абнаўленне, абнаўленне сістэмы, абнаўленні сістэмы, абнаўленне сістэмы Google Play, абнаўленне сістэмы Play</string>
+</resources>

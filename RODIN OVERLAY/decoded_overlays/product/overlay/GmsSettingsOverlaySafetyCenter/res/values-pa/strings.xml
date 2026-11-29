@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Google ਸੁਰੱਖਿਆ ਜਾਂਚ, Google ਸੁਰੱਖਿਆ , ਸੁਰੱਖਿਆ ਜਾਂਚ, ਖਾਤਾ ਸੁਰੱਖਿਆ, Google ਖਾਤਾ ਸੁਰੱਖਿਆ, Google ਖਾਤਾ</string>
+    <string name="safety_center_account_security_summary">Google ਖਾਤਾ ਸੁਰੱਖਿਅਤ ਹੈ</string>
+    <string name="safety_center_app_security_footer">"Play Protect ਤੁਹਾਡੀਆਂ ਐਪਾਂ ਅਤੇ ਡੀਵਾਈਸ ਦੀ ਨਿਯਮਿਤ ਤੌਰ 'ਤੇ ਹਾਨੀਕਾਰਕ ਵਿਹਾਰ ਲਈ ਜਾਂਚ ਕਰਦੀ ਹੈ। ਕਿਸੇ ਵੀ ਤਰ੍ਹਾਂ ਦਾ ਸੁਰੱਖਿਆ ਜੋਖਮ ਮਿਲਣ 'ਤੇ ਤੁਹਾਨੂੰ ਸੂਚਿਤ ਕੀਤਾ ਜਾਵੇਗਾ।"</string>
+    <string name="safety_center_app_security_search_terms">ਐਪ ਸੁਰੱਖਿਆ, Play Protect, Google Play Protect, ਐਪ ਸੁਰੱਖਿਆ</string>
+    <string name="safety_center_app_security_summary">Play Protect ਸਕੈਨਿੰਗ ਚਾਲੂ ਹੈ</string>
+    <string name="safety_center_device_finder_search_terms">Find Hub, ਡੀਵਾਈਸ ਲੱਭਣੇ, Find My Device, ਗੁੰਮ ਹੋਏ ਡੀਵਾਈਸ</string>
+    <string name="safety_center_system_component_update_search_terms">ਅੱਪਡੇਟ, ਅੱਪਡੇਟ, ਸਿਸਟਮ ਅੱਪਡੇਟ, ਸਿਸਟਮ ਅੱਪਡੇਟ, Google Play ਸਿਸਟਮ ਅੱਪਡੇਟ, Play ਸਿਸਟਮ ਅੱਪਡੇਟ</string>
+</resources>

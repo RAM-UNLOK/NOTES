@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <public type="string" name="config_safety_center_account_security_source_id" id="0x7f010000" />
+    <public type="string" name="config_safety_center_accounts_subpage_id" id="0x7f010001" />
+    <public type="string" name="config_safety_center_advanced_protection_source_id" id="0x7f010002" />
+    <public type="string" name="config_safety_center_app_protection_service_source_id" id="0x7f010003" />
+    <public type="string" name="config_safety_center_app_security_source_id" id="0x7f010004" />
+    <public type="string" name="config_safety_center_app_security_subpage_id" id="0x7f010005" />
+    <public type="string" name="config_safety_center_auto_lock_source_id" id="0x7f010006" />
+    <public type="string" name="config_safety_center_backup_source_id" id="0x7f010007" />
+    <public type="string" name="config_safety_center_device_finder_source_id" id="0x7f010008" />
+    <public type="string" name="config_safety_center_device_finders_subpage_id" id="0x7f010009" />
+    <public type="string" name="config_safety_center_password_security_source_id" id="0x7f01000a" />
+    <public type="string" name="config_safety_center_security_update_source_id" id="0x7f01000b" />
+    <public type="string" name="config_safety_center_system_component_update_source_id" id="0x7f01000c" />
+    <public type="string" name="config_safety_center_unwanted_tracker_alert_source_id" id="0x7f01000d" />
+    <public type="string" name="config_safety_center_updates_subpage_id" id="0x7f01000e" />
+    <public type="string" name="config_same_task_safety_source_ids" id="0x7f01000f" />
+    <public type="string" name="safety_center_account_security_search_terms" id="0x7f010010" />
+    <public type="string" name="safety_center_account_security_summary" id="0x7f010011" />
+    <public type="string" name="safety_center_app_security_footer" id="0x7f010012" />
+    <public type="string" name="safety_center_app_security_search_terms" id="0x7f010013" />
+    <public type="string" name="safety_center_app_security_summary" id="0x7f010014" />
+    <public type="string" name="safety_center_device_finder_search_terms" id="0x7f010015" />
+    <public type="string" name="safety_center_system_component_update_search_terms" id="0x7f010016" />
+</resources>

@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="config_allowlistProviderServicePackage">com.google.android.gms</string>
     <string name="config_appsAuthorizedForSharedAccounts">;com.android.vending;com.android.settings;</string>
     <string name="config_defaultAccessibilityService">com.google.android.marvin.talkback/.TalkBackService</string>
     <string name="config_defaultAutofillService">com.google.android.gms/.autofill.service.AutofillService</string>
     <string name="config_defaultCredentialManagerAutofillService">com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService</string>
     <string name="config_defaultCredentialManagerHybridService">com.google.android.gms/.auth.api.credentials.credman.service.RemoteService</string>
     <string name="config_defaultDndAccessPackages">com.google.android.gms:com.google.android.apps.wellbeing</string>
-    <string name="config_defaultListenerAccessPackages">com.android.launcher3:com.google.android.projection.gearhead</string>
+    <string name="config_defaultListenerAccessPackages">com.android.launcher3:com.google.android.projection.gearhead:com.google.ambient.streaming</string>
     <string name="config_defaultMusic">com.google.android.apps.youtube.music</string>
     <string name="config_defaultNearbyFastPairSettingsDevicesComponent">com.google.android.gms/com.google.android.gms.nearby.discovery.devices.SavedDevicesSettingsActivity</string>
     <string name="config_defaultNearbySharingComponent">com.google.android.gms/com.google.android.gms.nearby.sharing.ShareSheetActivity</string>
@@ -18,6 +19,7 @@
     <string name="config_devicePolicyManagementUpdater">com.google.android.gms</string>
     <string name="config_healthConnectMigratorPackageName">com.google.android.apps.healthdata</string>
     <string name="config_help_url_action_disabled_by_advanced_protection">intent:#Intent;action=com.google.android.gms.settings.ADVANCED_PROTECTION;package=com.google.android.gms;end</string>
+    <string name="config_intrusionDetectionEventTransport">com.google.android.gms/.intrusiondetection.service.IntrusionDetectionEventTransportService</string>
     <string name="config_oemCredentialManagerDialogComponent">com.google.android.gms/.identitycredentials.ui.CredentialChooserActivity</string>
     <string name="config_persistentDataPackageName">com.google.android.gms</string>
     <string name="config_systemActivityRecognizer">com.google.android.gms</string>

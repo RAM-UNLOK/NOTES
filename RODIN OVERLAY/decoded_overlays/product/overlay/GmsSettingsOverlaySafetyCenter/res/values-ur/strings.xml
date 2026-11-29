@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">‏‫Google سیکیورٹی چیک اپ، Google سیکیورٹی، سیکیورٹی چیک اپ، اکاؤنٹ سیکیورٹی، Google اکاؤنٹ سیکیورٹی، Google اکاؤنٹ</string>
+    <string name="safety_center_account_security_summary">‏‫Google اکاؤنٹ محفوظ ہے</string>
+    <string name="safety_center_app_security_footer">‏‫Play Protect آپ کی ایپس اور آلہ کو نقصان دہ برتاؤ کے لیے انہیں باقاعدگی سے چیک کرتا ہے۔ سیکیورٹی کے کسی بھی خطرے کے پائے جانے پر آپ کو مطلع کیا جائے گا۔</string>
+    <string name="safety_center_app_security_search_terms">‏ایپ سیکیورٹی، Play Protect، ‏Google Play Protect، ایپ کا تحفظ</string>
+    <string name="safety_center_app_security_summary">‏‫Play Protect اسکیننگ آن ہے</string>
+    <string name="safety_center_device_finder_search_terms">‏‫Find Hub، آلات تلاش کرنا، میرا آلہ ڈھونڈیں، گمشدہ آلہ</string>
+    <string name="safety_center_system_component_update_search_terms">‏اپ ڈیٹس، اپ ڈیٹ، سسٹم اپ ڈیٹ، سسٹم اپ ڈیٹس، Google Play سسٹم اپ ڈیٹ، Play سسٹم اپ ڈیٹ</string>
+</resources>

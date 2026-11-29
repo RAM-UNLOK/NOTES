@@ -91,6 +91,33 @@
         <item>d3d194b5-15c6-481d-b71c-ccc0247f5f0f</item>
         <item>915cb22a-8127-476b-938c-d1e233474249</item>
         <item>1495e960-5c5a-43db-bebe-eef9895d9b45</item>
+        <item>d0ed06bb-3702-4d4b-821f-69f7a782427b</item>
+        <item>e8c72a77-54f0-47fd-80ee-1ea0ef05b987</item>
+        <item>6d053ced-861b-476a-bd26-915bbdae540f</item>
+        <item>6cb6e519-f748-499b-a598-ae0d72787f70</item>
+        <item>35892788-a545-4cee-8ac3-01df47319773</item>
+        <item>4d77846f-fcad-47b5-a76c-d1e23353904e</item>
+        <item>5386b7d5-2e16-4efb-a1f4-11609288492b</item>
+        <item>95f99b70-6c5a-4d6f-91aa-e45647d49c27</item>
+        <item>a803055d-86e1-4ddd-9e23-4cec5a94b0e5</item>
+        <item>d3732325-6519-4b3d-a182-39a4300632bd</item>
+        <item>1ae5d966-b96e-48f8-8efe-9843f89aae19</item>
+        <item>3fa1a330-c062-4b3f-a559-b8079b989dcb</item>
+        <item>4150a420-3fbb-4bfa-be95-57d5d6374ce4</item>
+        <item>437322bc-bd80-477d-80e1-01d24bebe9f5</item>
+        <item>4501b362-8800-4fc4-9e76-b6e0f57d0a8d</item>
+        <item>596c1fb9-58c3-43f2-ab35-ab3b9bcd8cf0</item>
+        <item>90fe95d3-9465-474c-b875-963d2620f886</item>
+        <item>992c7cd7-9002-4553-9b66-37892f73dd42</item>
+        <item>9a5acb66-2ab9-44af-9d3a-5e6609e05679</item>
+        <item>9d4af2c7-bda4-4c97-af14-3a1899c94418</item>
+        <item>a3657324-7d6d-4719-9971-49644d7d2ce9</item>
+        <item>cc6dff22-2330-45f9-ac04-843f928a01be</item>
+        <item>cf644e8b-7d6d-4d73-8ed0-0b985c6de40d</item>
+        <item>e8c72a77-54f0-47fd-80ee-1ea0ef05b987</item>
+        <item>ec760366-d0c2-4ed8-b282-aa6d0e757635</item>
+        <item>ee56b295-85fb-4d99-8fe1-788906c60d37</item>
+        <item>f39df367-f3eb-46f4-b2e7-81aedd04c314</item>
     </string-array>
     <string-array name="PreCustomThemeConfig">
         <item>13.12.1</item>
@@ -123,6 +150,12 @@
         <item>c421f171-b6ba-4bd7-9cee-030ad4b6fa00</item>
         <item>2.19.3</item>
         <item>c421f171-b6ba-4bd7-9cee-030ad4b6fa00</item>
+        <item>2.11.3</item>
+        <item>8ce7646b-1c3d-4864-aa16-47ae6daaa9a7</item>
+        <item>2.12.3</item>
+        <item>8ce7646b-1c3d-4864-aa16-47ae6daaa9a7</item>
+        <item>2.19.3</item>
+        <item>8ce7646b-1c3d-4864-aa16-47ae6daaa9a7</item>
         <item>5.11.6</item>
         <item>da255843-2f44-421a-8003-097f02491e4a</item>
         <item>5.11.6</item>
@@ -279,6 +312,18 @@
         <item>d1fbd988-6e3a-463e-9f0c-5d73c24aa921</item>
         <item>5.19.9</item>
         <item>6fe154e4-1125-4614-965e-241c55d35349</item>
+        <item>5.11.6</item>
+        <item>59e81de8-1234-4f42-8433-10bcd6a66cab</item>
+        <item>5.11.6</item>
+        <item>95741465-acb9-450f-94ca-0d691083a1b9</item>
+        <item>5.12.6</item>
+        <item>59e81de8-1234-4f42-8433-10bcd6a66cab</item>
+        <item>5.12.6</item>
+        <item>95741465-acb9-450f-94ca-0d691083a1b9</item>
+        <item>5.19.9</item>
+        <item>59e81de8-1234-4f42-8433-10bcd6a66cab</item>
+        <item>5.19.9</item>
+        <item>95741465-acb9-450f-94ca-0d691083a1b9</item>
         <item>7.11.3</item>
         <item>fb65fcf5-b848-4bb1-87d3-35ddf2f55a5b</item>
         <item>7.21.3</item>
@@ -303,6 +348,48 @@
         <item>21cddc05-b8b5-4956-b096-8454a2ef0bd1</item>
         <item>7.29.3</item>
         <item>21cddc05-b8b5-4956-b096-8454a2ef0bd1</item>
+        <item>7.11.3</item>
+        <item>83c3639d-6c28-471f-b637-4f61e8b1ada5</item>
+        <item>7.21.3</item>
+        <item>83c3639d-6c28-471f-b637-4f61e8b1ada5</item>
+        <item>7.12.3</item>
+        <item>83c3639d-6c28-471f-b637-4f61e8b1ada5</item>
+        <item>7.22.3</item>
+        <item>83c3639d-6c28-471f-b637-4f61e8b1ada5</item>
+        <item>7.19.3</item>
+        <item>83c3639d-6c28-471f-b637-4f61e8b1ada5</item>
+        <item>7.29.3</item>
+        <item>83c3639d-6c28-471f-b637-4f61e8b1ada5</item>
+        <item>1.11.3</item>
+        <item>941677ce-bcae-4c39-8f0c-e40d11177421</item>
+        <item>1.11.3</item>
+        <item>ee33d653-d704-4593-9665-1860859d66e9</item>
+        <item>5.11.6</item>
+        <item>b74b92a5-c4fb-41c8-9ec8-813df0a04b3b</item>
+        <item>5.11.6</item>
+        <item>2719937d-595f-4885-977b-f68ef7f6e005</item>
+        <item>5.12.6</item>
+        <item>b74b92a5-c4fb-41c8-9ec8-813df0a04b3b</item>
+        <item>5.12.6</item>
+        <item>2719937d-595f-4885-977b-f68ef7f6e005</item>
+        <item>5.19.9</item>
+        <item>b74b92a5-c4fb-41c8-9ec8-813df0a04b3b</item>
+        <item>5.19.9</item>
+        <item>2719937d-595f-4885-977b-f68ef7f6e005</item>
+        <item>7.11.3</item>
+        <item>1eeefc68-827e-4d8a-8d78-e809ec91ce2b</item>
+        <item>7.21.3</item>
+        <item>1eeefc68-827e-4d8a-8d78-e809ec91ce2b</item>
+        <item>7.12.3</item>
+        <item>1eeefc68-827e-4d8a-8d78-e809ec91ce2b</item>
+        <item>7.22.3</item>
+        <item>1eeefc68-827e-4d8a-8d78-e809ec91ce2b</item>
+        <item>7.19.3</item>
+        <item>1eeefc68-827e-4d8a-8d78-e809ec91ce2b</item>
+        <item>7.29.3</item>
+        <item>1eeefc68-827e-4d8a-8d78-e809ec91ce2b</item>
+        <item>1.11.3</item>
+        <item>80a4dac6-4e7b-4481-8f04-2987b09a8e97</item>
     </string-array>
     <string-array name="RedmiPocoDevices">
         <item>beryl</item>

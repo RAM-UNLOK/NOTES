@@ -1,0 +1,22 @@
+{
+  "qigsawId": "1.5",
+  "appVersionName": "1.85",
+  "splits": [
+    {
+      "splitName": "java",
+      "builtIn": true,
+      "onDemand": true,
+      "version": "1.85@1",
+      "minSdkVersion": 24,
+      "dexNumber": 2,
+      "apkData": [
+        {
+          "abi": "master",
+          "url": "assets://qigsaw/java-master.zip",
+          "md5": "13db047de42dd663e79aba483ef07332",
+          "size": 15581741
+        }
+      ]
+    }
+  ]
+}

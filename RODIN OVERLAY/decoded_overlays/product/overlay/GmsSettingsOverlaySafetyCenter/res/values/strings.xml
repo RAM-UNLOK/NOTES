@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_safety_center_account_security_source_id">GoogleSecurityCheckup</string>
+    <string name="config_safety_center_accounts_subpage_id">GoogleAccountsSources</string>
+    <string name="config_safety_center_advanced_protection_source_id">AdvancedProtection</string>
+    <string name="config_safety_center_app_protection_service_source_id">GoogleAppProtectionService</string>
+    <string name="config_safety_center_app_security_source_id">GooglePlayProtect</string>
+    <string name="config_safety_center_app_security_subpage_id">GoogleAppSecuritySources</string>
+    <string name="config_safety_center_auto_lock_source_id">GoogleAutoLock</string>
+    <string name="config_safety_center_backup_source_id">GoogleBackupAndRestore</string>
+    <string name="config_safety_center_device_finder_source_id">GoogleFindMyDevice</string>
+    <string name="config_safety_center_device_finders_subpage_id">GoogleDeviceFinderSources</string>
+    <string name="config_safety_center_password_security_source_id">GooglePasswordCheckup</string>
+    <string name="config_safety_center_security_update_source_id">GoogleSecurityUpdates</string>
+    <string name="config_safety_center_system_component_update_source_id">GooglePlaySystemUpdate</string>
+    <string name="config_safety_center_unwanted_tracker_alert_source_id">GoogleRogueTag</string>
+    <string name="config_safety_center_updates_subpage_id">GoogleUpdateSources</string>
+    <string name="config_same_task_safety_source_ids">AdvancedProtection,AndroidAccessibility,AndroidAppFunctionAccess,AndroidBackgroundLocation,AndroidBiometrics,AndroidFaceUnlock,AndroidFingerprintUnlock,AndroidHealthConnect,AndroidLockScreen,AndroidPrivateSpace,AndroidNotificationListener,AndroidPermissionAutoRevoke,AndroidPrivacyAppDataSharingUpdates,AndroidWearUnlock,AndroidWorkPolicyInfo,GoogleActivityControls,GoogleAdsIdentity,GoogleAppProtectionService,GoogleAutoLock,GoogleBackupAndRestore,GoogleFindMyDevice,GoogleRogueTag</string>
+    <string name="safety_center_account_security_search_terms">Google security checkup, Google Security , Security checkup, Account security, Google account security, Google account</string>
+    <string name="safety_center_account_security_summary">Google Account is protected</string>
+    <string name="safety_center_app_security_footer">Play Protect regularly checks your apps and device for harmful behavior. You’ll be notified of any security risks found.</string>
+    <string name="safety_center_app_security_search_terms">App security, Play Protect, Google Play Protect, App safety</string>
+    <string name="safety_center_app_security_summary">Play Protect scanning is on</string>
+    <string name="safety_center_device_finder_search_terms">Find hub, Finding devices, Find my device, Lost device</string>
+    <string name="safety_center_system_component_update_search_terms">Updates, Update, System update, System updates, Google play system update, Play system update</string>
+</resources>

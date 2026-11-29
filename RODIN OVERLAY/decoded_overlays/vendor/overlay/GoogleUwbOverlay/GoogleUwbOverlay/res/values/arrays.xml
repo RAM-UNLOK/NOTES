@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="technology_preference_list">
+        <item>UWB</item>
+        <item>WIFI_PD</item>
+        <item>RTT</item>
+    </string-array>
+</resources>

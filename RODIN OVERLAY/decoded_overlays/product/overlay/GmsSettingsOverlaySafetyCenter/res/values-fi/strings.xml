@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Googlen tietoturvatarkistus, Googlen tietoturva, tietoturvatarkistus, tilin tietoturva, Google tilin tietoturva, Google tili</string>
+    <string name="safety_center_account_security_summary">Google-tili on suojattu</string>
+    <string name="safety_center_app_security_footer">Play Protect tarkistaa säännöllisesti, esiintyykö sovelluksissa tai laitteella haitallista toimintaa. Saat ilmoituksen, jos tietoturvariskejä löydetään.</string>
+    <string name="safety_center_app_security_search_terms">Sovellusten tietoturva, Play Protect, Google Play Protect, sovellusten turvallisuus</string>
+    <string name="safety_center_app_security_summary">Play Protect ‑tarkastus on päällä</string>
+    <string name="safety_center_device_finder_search_terms">Find Hub, Laitteiden etsiminen, Paikanna laite, Kadonnut laite</string>
+    <string name="safety_center_system_component_update_search_terms">Päivitykset, päivitys, järjestelmäpäivitys, järjestelmäpäivitykset, Google Play järjestelmäpäivitys, Play järjestelmäpäivitys</string>
+</resources>

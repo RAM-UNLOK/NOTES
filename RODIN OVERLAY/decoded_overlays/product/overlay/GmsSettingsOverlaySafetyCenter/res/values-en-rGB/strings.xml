@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Google security checkup, Google Security, Security checkup, Account security, Google account security, Google account</string>
+    <string name="safety_center_account_security_summary">Google Account is protected</string>
+    <string name="safety_center_app_security_footer">"Play Protect regularly checks your apps and device for harmful behaviour. You'll be notified of any security risks found."</string>
+    <string name="safety_center_app_security_search_terms">App security, Play Protect, Google Play Protect, app safety</string>
+    <string name="safety_center_app_security_summary">Play Protect scanning is on</string>
+    <string name="safety_center_device_finder_search_terms">Find Hub, Finding devices, Find My Device, Lost device</string>
+    <string name="safety_center_system_component_update_search_terms">Updates, Update, System update, System updates, Google play system update, Play system update</string>
+</resources>

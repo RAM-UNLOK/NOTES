@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Check-Up Sécurité de Google, sécurité Google, Check-up Sécurité, sécurité de compte, sécurité de compte Google, compte Google</string>
+    <string name="safety_center_account_security_summary">Le compte Google est protégé</string>
+    <string name="safety_center_app_security_footer">Play Protect vérifie régulièrement vos applis et votre appareil pour détecter tout comportement dangereux. Vous serez informé de toute faille de sécurité détectée.</string>
+    <string name="safety_center_app_security_search_terms">sécurité des applis, Play Protect, Google Play Protect</string>
+    <string name="safety_center_app_security_summary">"L'analyse Play Protect est activée"</string>
+    <string name="safety_center_device_finder_search_terms">"Localiser, recherche d'appareils, Localiser mon appareil, appareil perdu"</string>
+    <string name="safety_center_system_component_update_search_terms">mises à jour, mise à jour, mise à jour du système, mises à jour du système, mise à jour du système Google Play, mise à jour du système Play</string>
+</resources>

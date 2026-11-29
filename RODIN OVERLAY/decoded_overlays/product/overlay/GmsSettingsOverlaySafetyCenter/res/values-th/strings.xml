@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">การตรวจสอบความปลอดภัยของ Google, การรักษาความปลอดภัยของ Google, การตรวจสอบความปลอดภัย, การรักษาความปลอดภัยของบัญชี, การรักษาความปลอดภัยของบัญชี Google, บัญชี Google</string>
+    <string name="safety_center_account_security_summary">บัญชี Google ได้รับการปกป้องแล้ว</string>
+    <string name="safety_center_app_security_footer">Google Play Protect จะตรวจหาการทำงานที่เป็นอันตรายในแอปและอุปกรณ์ของคุณเป็นประจำ โดยระบบจะแจ้งเตือนให้ทราบหากพบความเสี่ยงด้านความปลอดภัย</string>
+    <string name="safety_center_app_security_search_terms">การรักษาความปลอดภัยของแอป, Play Protect, Google Play Protect, ความปลอดภัยของแอป</string>
+    <string name="safety_center_app_security_summary">การสแกนด้วย Google Play Protect เปิดอยู่</string>
+    <string name="safety_center_device_finder_search_terms">ศูนย์การค้นหา, การค้นหาอุปกรณ์, หาอุปกรณ์ของฉัน, อุปกรณ์สูญหาย</string>
+    <string name="safety_center_system_component_update_search_terms">อัปเดต, การอัปเดต, อัปเดตระบบ, การอัปเดตระบบ, อัปเดตระบบ Google Play, การอัปเดตระบบ Google Play</string>
+</resources>

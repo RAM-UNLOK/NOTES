@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Google-ის უსაფრთხოების შემოწმება, Google-ის უსაფრთხოება, უსაფრთხოების შემოწმება, ანგარიშის უსაფრთხოება, Google ანგარიშის უსაფრთხოება, Google ანგარიში</string>
+    <string name="safety_center_account_security_summary">Google ანგარიში დაცულია</string>
+    <string name="safety_center_app_security_footer">Play Protect რეგულარულად ამოწმებს თქვენს აპებსა და მოწყობილობას მავნე ქმედებების გამოსავლენად. უსაფრთხოებასთან დაკავშირებული პრობლემების აღმოჩენის შემთხვევაში თქვენ მიიღებთ შეტყობინებას.</string>
+    <string name="safety_center_app_security_search_terms">აპების უსაფრთხოება, Play Protect, Google Play Protect, აპების უსაფრთხოება</string>
+    <string name="safety_center_app_security_summary">Play Protect სკანირება ჩართულია</string>
+    <string name="safety_center_device_finder_search_terms">საძიებო ცენტრი, მოწყობილობების მოძიება, ჩემი მოწყობილობის პოვნა, დაკარგული მოწყობილობა</string>
+    <string name="safety_center_system_component_update_search_terms">განახლებები, განახლება, სისტემის განახლება, სისტემის განახლებები, Google Play სისტემის განახლება, Play სისტემის განახლება</string>
+</resources>

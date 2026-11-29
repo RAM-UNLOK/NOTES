@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Google провера безбедности, Google безбедност, провера безбедности, безбедност налога, безбедност Google налога, Google налог</string>
+    <string name="safety_center_account_security_summary">Google налог је заштићен</string>
+    <string name="safety_center_app_security_footer">Play Protect редовно проверава апликације и уређај да би открио да ли постоји штетно понашање. Добићете обавештење за све пронађене безбедносне ризике.</string>
+    <string name="safety_center_app_security_search_terms">безбедност апликација, Play заштита, Google Play заштита</string>
+    <string name="safety_center_app_security_summary">Скенирање у Play заштити је укључено</string>
+    <string name="safety_center_device_finder_search_terms">центар за проналажење, тражење уређаја, пронађи мој уређај, изгубљени уређај</string>
+    <string name="safety_center_system_component_update_search_terms">ажурирања, ажурирање, ажурирање система, ажурирања система, Google Play ажурирање система, Play ажурирање система</string>
+</resources>

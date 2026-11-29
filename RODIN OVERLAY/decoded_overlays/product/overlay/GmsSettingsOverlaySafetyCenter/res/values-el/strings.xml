@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Έλεγχος ασφαλείας Google, ασφάλεια Google, έλεγχος ασφαλείας, ασφάλεια λογαριασμού, ασφάλεια λογαριασμού Google, λογαριασμός Google</string>
+    <string name="safety_center_account_security_summary">Ο Λογαριασμός Google προστατεύεται</string>
+    <string name="safety_center_app_security_footer">Το Play Protect ελέγχει τακτικά τις εφαρμογές και τη συσκευή σας για επιβλαβή συμπεριφορά. Θα λαμβάνετε ειδοποιήσεις για τυχόν κινδύνους ασφαλείας που εντοπίζονται.</string>
+    <string name="safety_center_app_security_search_terms">Ασφάλεια εφαρμογής, Play Protect, Google Play Protect, Ασφάλεια συσκευής</string>
+    <string name="safety_center_app_security_summary">Η σάρωση του Play Protect είναι ενεργή</string>
+    <string name="safety_center_device_finder_search_terms">Κέντρο εύρεσης, Εύρεση συσκευών, Εύρεση συσκευής, Χαμένη συσκευή</string>
+    <string name="safety_center_system_component_update_search_terms">Ενημερώσεις, ενημέρωση, ενημέρωση συστήματος, ενημερώσεις συστήματος, ενημέρωση συστήματος Google Play, ενημέρωση συστήματος Play</string>
+</resources>

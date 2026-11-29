@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Google खाते की सुरक्षा जांच, Google खाते की सुरक्षा, सुरक्षा जांच, खाते की सुरक्षा, Google खाते की सुरक्षा, Google खाता</string>
+    <string name="safety_center_account_security_summary">आपका Google खाता सुरक्षित है</string>
+    <string name="safety_center_app_security_footer">Play Protect की सेवा, नुकसान पहुंचाने वाली गतिविधि का पता लगाने के लिए, नियमित तौर पर आपके ऐप्लिकेशन और डिवाइस की जांच करती है. सुरक्षा से जुड़े किसी भी खतरे का पता चलने पर, यह आपको सूचना देती है.</string>
+    <string name="safety_center_app_security_search_terms">ऐप्लिकेशन की सुरक्षा, Play Protect, Google Play Protect, ऐप्लिकेशन की सुरक्षा</string>
+    <string name="safety_center_app_security_summary">Play Protect की स्कैन करने की सुविधा चालू है</string>
+    <string name="safety_center_device_finder_search_terms">Find Hub, डिवाइसों को ढूंढना, मेरा डिवाइस ढूंढो, खोया हुआ डिवाइस</string>
+    <string name="safety_center_system_component_update_search_terms">कई अपडेट, अपडेट, सिस्टम अपडेट, सिस्टम के अपडेट, Google Play का सिस्टम अपडेट, Play का सिस्टम अपडेट</string>
+</resources>

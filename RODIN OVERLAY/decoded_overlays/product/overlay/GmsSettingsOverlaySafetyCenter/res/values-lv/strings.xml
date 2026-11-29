@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Google drošības iestatījumu pārbaude, Google drošība, Drošības iestatījumu pārbaude, konta drošība, Google konta drošība, Google konts</string>
+    <string name="safety_center_account_security_summary">Google konts ir aizsargāts</string>
+    <string name="safety_center_app_security_footer">Pakalpojumā Play Protect tiek regulāri pārbaudītas jūsu lietotnes un ierīce, vai tajās nav kaitīgu darbību. Jums tiks paziņots par visiem konstatētajiem drošības riskiem.</string>
+    <string name="safety_center_app_security_search_terms">Lietotņu drošība, Play Protect, Google Play Protect, lietotņu aizsardzība</string>
+    <string name="safety_center_app_security_summary">Play Protect pārbaude ir ieslēgta</string>
+    <string name="safety_center_device_finder_search_terms">Find Hub, ierīču meklēšana, Atrast ierīci, nozaudēta ierīce</string>
+    <string name="safety_center_system_component_update_search_terms">Atjauninājumi, atjauninājums, sistēmas atjauninājums, sistēmas atjauninājumi, Google Play sistēmas atjauninājums, Play sistēmas atjauninājums</string>
+</resources>

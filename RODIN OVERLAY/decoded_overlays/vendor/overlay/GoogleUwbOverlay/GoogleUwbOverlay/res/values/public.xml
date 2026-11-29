@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <public type="array" name="technology_preference_list" id="0x7f010000" />
+    <public type="bool" name="is_multicast_list_update_ntf_v2_supported" id="0x7f020000" />
+    <public type="bool" name="is_multicast_list_update_rsp_v2_supported" id="0x7f020001" />
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Google қауіпсіздік тексерісі, Google қауіпсіздігі, қауіпсіздік тексерісі, аккаунт қауіпсіздігі, Google аккаунтының қауіпсіздігі, Google аккаунты</string>
+    <string name="safety_center_account_security_summary">Google аккаунты қорғалған</string>
+    <string name="safety_center_app_security_footer">Play Protect қолданбалар мен құрылғыда зиянды әрекеттердің бар-жоғын тексеріп отырады. Қауіп төнген жағдайда, хабарландыру жіберіледі.</string>
+    <string name="safety_center_app_security_search_terms">Қолданбалар қауіпсіздігі, Play Protect, Google Play Protect, қолданба қауіпсіздігі</string>
+    <string name="safety_center_app_security_summary">Play Protect сканерлеу функциясы қосулы</string>
+    <string name="safety_center_device_finder_search_terms">Find Hub, құрылғы табу, Find My Device, жоғалған құрылғы</string>
+    <string name="safety_center_system_component_update_search_terms">Жаңартулар, жаңарту, жүйені жаңарту, жүйе жаңартулары, Google Play арқылы жүйені жаңарту, Play арқылы жүйені жаңарту</string>
+</resources>

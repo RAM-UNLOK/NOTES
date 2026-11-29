@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Google സുരക്ഷാ പരിശോധന, Google സുരക്ഷ, സുരക്ഷാ പരിശോധന, അക്കൗണ്ട് സുരക്ഷ, Google Account സുരക്ഷ, Google Account</string>
+    <string name="safety_center_account_security_summary">Google Account പരിരക്ഷിതമാണ്</string>
+    <string name="safety_center_app_security_footer">നിങ്ങളുടെ ആപ്പുകളിലും ഉപകരണങ്ങളിലും ദോഷകരമായ പ്രവർത്തനങ്ങളുണ്ടോ എന്നറിയാൻ Play Protect നിരന്തരം പരിശോധന നടത്തുന്നു. എന്ത് സുരക്ഷാ ഭീഷണി കണ്ടെത്തിയാലും നിങ്ങളെ അറിയിക്കും.</string>
+    <string name="safety_center_app_security_search_terms">ആപ്പ് സുരക്ഷ, Play Protect, Google Play Protect, ആപ്പിന്റെ സുരക്ഷ</string>
+    <string name="safety_center_app_security_summary">Play Protect സ്‌കാൻ ചെയ്യൽ ഓണാണ്</string>
+    <string name="safety_center_device_finder_search_terms">Find hub, ഉപകരണങ്ങൾ കണ്ടെത്തൽ, Find my device, നഷ്ടപ്പെട്ട ഉപകരണം</string>
+    <string name="safety_center_system_component_update_search_terms">അപ്‌ഡേറ്റുകൾ, അപ്‌ഡേറ്റ്, സിസ്റ്റം അപ്‌ഡേറ്റ്, സിസ്റ്റം അപ്‌ഡേറ്റുകൾ, Google Play സിസ്‌റ്റം അപ്‌ഡേറ്റ്, Play സിസ്‌റ്റം അപ്‌ഡേറ്റ്</string>
+</resources>

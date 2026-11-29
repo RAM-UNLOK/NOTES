@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">‏בדיקת האבטחה של Google, אבטחה ב-Google, בדיקת אבטחה, אבטחת החשבון, אבטחת חשבון Google, חשבון Google</string>
+    <string name="safety_center_account_security_summary">‏החשבון ב-Google מוגן</string>
+    <string name="safety_center_app_security_footer">‏השירות Play Protect מחפש כל הזמן התנהגות חשודה באפליקציות ובמכשיר שלך ומעדכן אותך על סיכוני אבטחה שמתגלים.</string>
+    <string name="safety_center_app_security_search_terms">‏אבטחת אפליקציות, Play Protect, ‏Google Play Protect, בטיחות אפליקציות</string>
+    <string name="safety_center_app_security_summary">‏הסריקה של Play Protect מופעלת</string>
+    <string name="safety_center_device_finder_search_terms">מרכז המכשירים שלי, איך למצוא מכשירים, חיפוש מכשיר, איפה המכשיר שלי, מכשיר שאבד</string>
+    <string name="safety_center_system_component_update_search_terms">‏עדכונים, עדכון, עדכון מערכת, עדכוני מערכת, עדכון מערכת של Google Play, עדכון מערכת של Play</string>
+</resources>

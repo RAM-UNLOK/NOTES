@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Инструмент на Google за проверка на сигурността, сигурност от Google, проверка на сигурността, сигурност на профила, сигурност на профила в Google, профил в Google</string>
+    <string name="safety_center_account_security_summary">Профилът в Google е защитен</string>
+    <string name="safety_center_app_security_footer">Play Protect редовно проверява приложенията и устройството ви за опасно поведение. Ще получавате известие при всяко откриване на риск за сигурността.</string>
+    <string name="safety_center_app_security_search_terms">Сигурност на приложенията, Play Protect, Google Play Protect, безопасност на приложенията</string>
+    <string name="safety_center_app_security_summary">Сканирането от Play Protect е включено</string>
+    <string name="safety_center_device_finder_search_terms">„Център за намиране“, откриване на устройства, „Намиране на устройството ми“, изгубено устройство</string>
+    <string name="safety_center_system_component_update_search_terms">Актуализации, актуализация, системна актуализация, системни актуализации, системна актуализация на Google Play</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Google సెక్యూరిటీ చెకప్, Google సెక్యూరిటీ, సెక్యూరిటీ చెకప్, ఖాతా సెక్యూరిటీ Google ఖాతా సెక్యూరిటీ, Google ఖాతా</string>
+    <string name="safety_center_account_security_summary">Google ఖాతా సురక్షితంగా ఉంది</string>
+    <string name="safety_center_app_security_footer">Play Protect మీ యాప్‌లను, డివైజ్‌ను క్రమం తప్పకుండా చెక్ చేసి, హానికర ప్రవర్తనను గుర్తిస్తుంది. ఏవైైనా సెక్యూరిటీ సమస్యలను గుర్తిస్తే అవి మీకు తెలియజేయడం జరుగుతుంది.</string>
+    <string name="safety_center_app_security_search_terms">యాప్ సెక్యూరిటీ, Play Protect, Google Play Protect, యాప్ భద్రత</string>
+    <string name="safety_center_app_security_summary">Play Protect స్కానింగ్ ఆన్‌లో ఉంది</string>
+    <string name="safety_center_device_finder_search_terms">Find hub, డివైజ్‌లను కనుగొనడం, Find my device, పోగొట్టుకున్న డివైజ్</string>
+    <string name="safety_center_system_component_update_search_terms">అప్‌డేట్‌లు, అప్‌డేట్, సిస్టమ్ అప్‌డేట్, సిస్టమ్ అప్‌డేట్‌లు, Google Play సిస్టమ్ అప్‌డేట్, Play సిస్టమ్ అప్‌డేట్</string>
+</resources>

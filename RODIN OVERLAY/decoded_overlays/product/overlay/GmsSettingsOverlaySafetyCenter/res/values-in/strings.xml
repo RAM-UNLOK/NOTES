@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Pemeriksaan keamanan Google, Keamanan Google, Pemeriksaan keamanan, Keamanan akun, Keamanan Akun Google, Akun Google</string>
+    <string name="safety_center_account_security_summary">Akun Google terlindungi</string>
+    <string name="safety_center_app_security_footer">Play Protect secara rutin memeriksa aplikasi dan perangkat Anda untuk mencari kemungkinan perilaku berbahaya. Anda akan diberi tahu jika risiko keamanan ditemukan.</string>
+    <string name="safety_center_app_security_search_terms">Keamanan aplikasi, Play Protect, Google Play Protect, Keamanan aplikasi</string>
+    <string name="safety_center_app_security_summary">Pemindaian Play Protect aktif</string>
+    <string name="safety_center_device_finder_search_terms">Hub pencari, Menemukan perangkat, Temukan perangkat saya, Perangkat hilang</string>
+    <string name="safety_center_system_component_update_search_terms">Update, Update, Update sistem, Update sistem, Update sistem Google Play, Update sistem Google Play</string>
+</resources>

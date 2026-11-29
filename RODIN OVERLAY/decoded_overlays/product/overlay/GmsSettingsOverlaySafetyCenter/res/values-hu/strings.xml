@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Google Biztonsági ellenőrzés, Google-biztonság, Biztonsági ellenőrzés, Fiókbiztonság, Google-fiókbiztonság, Google-fiók</string>
+    <string name="safety_center_account_security_summary">A Google-fiók védett</string>
+    <string name="safety_center_app_security_footer">A Google Play Protect rendszeresen ellenőrzi, hogy az eszköz és az alkalmazások kártékony viselkedést tanúsítanak-e. Az esetleges biztonsági kockázatokról értesítést küld.</string>
+    <string name="safety_center_app_security_search_terms">Alkalmazásbiztonság, Play Protect, Google Play Protect, Alkalmazásvédelem</string>
+    <string name="safety_center_app_security_summary">A Play Protect-ellenőrzés be van kapcsolva</string>
+    <string name="safety_center_device_finder_search_terms">Keresési központ, Eszközök megkeresése, Készülékkereső, Elveszett eszköz</string>
+    <string name="safety_center_system_component_update_search_terms">Frissítések, Frissítés, Rendszerfrissítés, Rendszerfrissítések, Google Play-rendszerfrissítés, Play-rendszerfrissítés</string>
+</resources>

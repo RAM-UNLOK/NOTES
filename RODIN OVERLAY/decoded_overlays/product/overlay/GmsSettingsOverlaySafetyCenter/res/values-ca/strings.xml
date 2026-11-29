@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Comprovació de seguretat de Google, seguretat de Google, Comprovació de seguretat, seguretat del compte, seguretat del Compte de Google, Compte de Google</string>
+    <string name="safety_center_account_security_summary">El Compte de Google està protegit</string>
+    <string name="safety_center_app_security_footer">Play Protect comprova regularment si hi ha cap comportament perillós a les aplicacions i al dispositiu. Rebràs una notificació si troba algun risc de seguretat.</string>
+    <string name="safety_center_app_security_search_terms">Seguretat de les aplicacions, Play Protect, Google Play Protect</string>
+    <string name="safety_center_app_security_summary">"L'anàlisi de Play Protect està activada"</string>
+    <string name="safety_center_device_finder_search_terms">Localitzador, localització de dispositius, Troba el meu dispositiu, dispositiu perdut</string>
+    <string name="safety_center_system_component_update_search_terms">Actualitzacions, actualització, actualització del sistema, actualitzacions del sistema, actualització del sistema de Google Play, actualització del sistema de Play</string>
+</resources>

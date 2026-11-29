@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Google Անվտանգության ստուգում, Google Անվտանգություն, Անվտանգության ստուգում, Հաշվի անվտանգություն, Google հաշվի անվտանգություն, Google հաշիվ</string>
+    <string name="safety_center_account_security_summary">Google հաշիվը պաշտպանված է</string>
+    <string name="safety_center_app_security_footer">Play Protect-ը պարբերաբար ստուգում է հնարավոր սպառնալիքների առկայությունը ձեր հավելվածներում և սարքերում։ Դուք կծանուցվեք անվտանգության հայտնաբերված բոլոր ռիսկերի մասին։</string>
+    <string name="safety_center_app_security_search_terms">Հավելվածների անվտանգություն, Play Protect, Google Play Protect</string>
+    <string name="safety_center_app_security_summary">Play Protect-ի ստուգումը միացված է</string>
+    <string name="safety_center_device_finder_search_terms">Find Hub, Սարքերի որոնում, Գտնել իմ սարքը, Կորցված սարք</string>
+    <string name="safety_center_system_component_update_search_terms">Թարմացումներ, Թարմացում, Համակարգի թարմացում, Համակարգի թարմացումներ, Google Play համակարգային թարմացում, Play համակարգային թարմացում</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Googleova sigurnosna provjera, Google sigurnost, sigurnosna provjera, sigurnost računa, sigurnost Google računa, Google račun</string>
+    <string name="safety_center_account_security_summary">Google račun je zaštićen</string>
+    <string name="safety_center_app_security_footer">Google Play zaštita redovno provjerava postoji li štetno ponašanje u aplikacijama ili na uređaju. Primit ćete obavještenje o bilo kojem otkrivenom sigurnosnom riziku.</string>
+    <string name="safety_center_app_security_search_terms">Sigurnost aplikacija, Google Play zaštita, Google Play zaštita, sigurnost aplikacija</string>
+    <string name="safety_center_app_security_summary">Skeniranje pomoću Google Play zaštite je uključeno</string>
+    <string name="safety_center_device_finder_search_terms">Centar za pronalaženje, pronalaženje uređaja, Pronađi moj uređaj, izgubljeni uređaj</string>
+    <string name="safety_center_system_component_update_search_terms">Ažuriranja, ažuriranje, ažuriranje sistema, ažuriranja sistema, ažuriranje sistema Google Playa, ažuriranje sistema Google Playa</string>
+</resources>

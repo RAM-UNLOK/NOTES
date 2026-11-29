@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Google নিরাপত্তা যাচাই, Google নিরাপত্তা, নিরাপত্তা যাচাই, অ্যাকাউন্টের নিরাপত্তা, Google অ্যাকাউন্টের নিরাপত্তা, Google অ্যাকাউন্ট</string>
+    <string name="safety_center_account_security_summary">Google অ্যাকাউন্টকে সুরক্ষিত করা হয়েছে</string>
+    <string name="safety_center_app_security_footer">আপনার অ্যাপ এবং ডিভাইস ক্ষতিকারক আচরণ করছে কিনা তা Play Protect নিয়মিত যাচাই করে। কোনও নিরাপত্তা সংক্রান্ত ঝুঁকি খুঁজে পাওয়া গেলে আপনাকে জানানো হবে।</string>
+    <string name="safety_center_app_security_search_terms">অ্যাপ নিরাপত্তা, Play Protect, Google Play Protect, অ্যাপ সুরক্ষা</string>
+    <string name="safety_center_app_security_summary">Play Protect-এর অ্যাপ স্ক্যান করার ফিচার চালু করা আছে</string>
+    <string name="safety_center_device_finder_search_terms">Find hub, ডিভাইস খোঁজা, Find my device, হারানো ডিভাইস</string>
+    <string name="safety_center_system_component_update_search_terms">বিভিন্ন আপডেট, আপডেট, সিস্টেম আপডেট, সিস্টেমের বিভিন্ন আপডেট, Google Play সিস্টেম আপডেট, Play সিস্টেম আপডেট</string>
+</resources>

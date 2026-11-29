@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="is_multicast_list_update_ntf_v2_supported">true</bool>
+    <bool name="is_multicast_list_update_rsp_v2_supported">true</bool>
+</resources>

@@ -26,4 +26,15 @@
     <item target="style/PermissionGrantButtonAllowOneTimeMaterial3" value="@style/MIUIPermissionGrantButtonAllowOneTimeMaterial3" />
     <item target="style/PermissionGrantButtonDenyMaterial3" value="@style/MIUIPermissionGrantButtonDenyMaterial3" />
     <item target="style/PermissionGrantButtonNoUpgradeMaterial3" value="@style/MIUIPermissionGrantButtonNoUpgradeMaterial3" />
+    <item target="style/PermissionGrantTitleMessageExpressive" value="@style/MIUIPermissionGrantTitleMessageExpressive" />
+    <item target="style/PermissionGrantDetailMessageExpressive" value="@style/MIUIPermissionGrantDetailMessageExpressive" />
+    <item target="style/PermissionGrantButtonListExpressive" value="@style/MIUIPermissionGrantButtonListExpressive" />
+    <item target="style/PermissionGrantButtonAllowExpressive" value="@style/MIUIPermissionGrantButtonAllowExpressive" />
+    <item target="style/PermissionGrantButtonAllowForegroundExpressive" value="@style/MIUIPermissionGrantButtonAllowForegroundExpressive" />
+    <item target="style/PermissionGrantButtonAllowOneTimeExpressive" value="@style/MIUIPermissionGrantButtonAllowOneTimeExpressive" />
+    <item target="style/PermissionGrantButtonAllowSelectedExpressive" value="@style/MIUIPermissionGrantButtonAllowSelectedExpressive" />
+    <item target="style/PermissionGrantButtonAllowAllExpressive" value="@style/MIUIPermissionGrantButtonAllowAllExpressive" />
+    <item target="style/PermissionGrantButtonDenyExpressive" value="@style/MIUIPermissionGrantButtonDenyExpressive" />
+    <item target="style/PermissionGrantButtonNoUpgradeExpressive" value="@style/MIUIPermissionGrantButtonNoUpgradeExpressive" />
+    <item target="style/PermissionGrantButtonDontAllowMoreExpressive" value="@style/MIUIPermissionGrantButtonDontAllowMoreExpressive" />
 </overlay>

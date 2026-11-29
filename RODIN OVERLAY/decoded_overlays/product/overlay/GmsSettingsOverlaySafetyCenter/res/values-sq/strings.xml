@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Kontrolli i sigurisë së Google, Siguria e Google, Kontrolli i sigurisë, Siguria e llogarisë, Siguria e \"Llogarisë së Google\", \"Llogaria e Google\"</string>
+    <string name="safety_center_account_security_summary">\"Llogaria e Google\" është e mbrojtur</string>
+    <string name="safety_center_app_security_footer">Play Protect i kontrollon rregullisht aplikacionet dhe pajisjen tënde për sjellje të dëmshme. Do të njoftohesh për çdo rrezik sigurie që gjendet.</string>
+    <string name="safety_center_app_security_search_terms">Siguria e aplikacioneve, Play Protect, Google Play Protect, Siguria e aplikacioneve</string>
+    <string name="safety_center_app_security_summary">Skanimi i Play Protect është aktiv</string>
+    <string name="safety_center_device_finder_search_terms">\"Qendra e gjetjes\", Gjetja e pajisjeve, Gjej pajisjen time, Pajisje e humbur</string>
+    <string name="safety_center_system_component_update_search_terms">Përditësime, Përditësim, Përditësim i sistemit, Përditësime të sistemit, Përditësimi i sistemit të Google Play, Përditësimi i sistemit të Play</string>
+</resources>

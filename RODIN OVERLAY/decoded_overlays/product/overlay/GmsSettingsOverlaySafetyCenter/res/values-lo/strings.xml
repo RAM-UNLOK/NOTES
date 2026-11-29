@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">ການກວດກາຄວາມປອດໄພ Google, ຄວາມປອດໄພ Google, ການກວດກາຄວາມປອດໄພ, ຄວາມປອດໄພຂອງບັນຊີ, ຄວາມປອດໄພຂອງບັນຊີ Google, ບັນຊີ Google</string>
+    <string name="safety_center_account_security_summary">ບັນຊີ Google ໄດ້ຮັບການປົກປ້ອງແລ້ວ</string>
+    <string name="safety_center_app_security_footer">Play Protect ຈະກວດສອບແອັບ ແລະ ອຸປະກອນຂອງທ່ານຢ່າງເປັນປະຈຳວ່າມີການເຮັດວຽກທີ່ເປັນອັນຕະລາຍຫຼືບໍ່. ທ່ານຈະໄດ້ຮັບການແຈ້ງເຕືອນເມື່ອພົບເຫັນຄວາມສ່ຽງດ້ານຄວາມປອດໄພ.</string>
+    <string name="safety_center_app_security_search_terms">ຄວາມປອດໄພຂອງແອັບ, Play Protect, Google Play Protect, ຄວາມປອດໄພຂອງແອັບ</string>
+    <string name="safety_center_app_security_summary">ການສະແກນ Play Protect ເປີດຢູ່</string>
+    <string name="safety_center_device_finder_search_terms">ສູນການຊອກຫາ, ການຊອກຫາອຸປະກອນ, ຊອກຫາອຸປະກອນຂອງຂ້ອຍ, ອຸປະກອນສູນຫາຍ</string>
+    <string name="safety_center_system_component_update_search_terms">ການອັບເດດ, ອັບເດດ, ອັບເດດລະບົບ, ການອັບເດດລະບົບ, ການອັບເດດລະບົບ Google Play, ອັບເດດລະບົບ Play</string>
+</resources>

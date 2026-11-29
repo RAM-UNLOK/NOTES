@@ -12,7 +12,6 @@
     <bool name="config_mtk_call_drop_stats_supported">true</bool>
     <bool name="config_mtk_cloud_modem_feature_supported">true</bool>
     <bool name="config_mtk_disable_n8_n28_supported">true</bool>
-    <bool name="config_mtk_modem_status_track_supported">true</bool>
     <bool name="config_mtk_ping_pong_opt_supported">true</bool>
     <bool name="config_mtk_video_sbp_optimization_supported">true</bool>
     <bool name="config_nsa_scg_poor_optimization_supported">true</bool>

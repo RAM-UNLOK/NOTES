@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Google-ren Segurtasun-egiaztapena, Google-ren segurtasuna, Segurtasun-egiaztapena, kontuaren segurtasuna, Google-ko kontuaren segurtasuna, Google-ko kontua</string>
+    <string name="safety_center_account_security_summary">Google-ko kontua babestuta dago</string>
+    <string name="safety_center_app_security_footer">Google Play Protect-ek erregularki egiaztatzen ditu aplikazioak eta gailua portaera kaltegarririk dagoen zehazteko. Segurtasun-arriskurik aurkituz gero, haren berri emango dizugu.</string>
+    <string name="safety_center_app_security_search_terms">Aplikazioen segurtasuna, Play Protect, Google Play Protect, aplikazioen babesa</string>
+    <string name="safety_center_app_security_summary">Google Play Protect-en azterketa aktibatuta dago</string>
+    <string name="safety_center_device_finder_search_terms">Aurkitzailea, Gailuak aurkitzea, Bilatu nire gailua, Galdutako gailua</string>
+    <string name="safety_center_system_component_update_search_terms">Eguneratzeak, eguneratzea, sistemaren eguneratzea, sistemaren eguneratzeak, Google Play-ren sistemaren eguneratzea, Google Play-ren sistemaren eguneratzea</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">перевірка безпеки Google, безпека Google, перевірка безпеки, безпека облікового запису, безпека облікового запису Google, обліковий запис Google</string>
+    <string name="safety_center_account_security_summary">Обліковий запис Google захищено</string>
+    <string name="safety_center_app_security_footer">Play Захист регулярно шукає шкідливі процеси у ваших додатках і пристроях. Ми сповістимо вас, якщо буде загроза.</string>
+    <string name="safety_center_app_security_search_terms">безпека додатків, Play Захист, Google Play Захист, захист додатків</string>
+    <string name="safety_center_app_security_summary">Play Захист увімкнено</string>
+    <string name="safety_center_device_finder_search_terms">Центр пошуку, пошук пристроїв, знайти пристрій, загублено пристрій</string>
+    <string name="safety_center_system_component_update_search_terms">оновлення, оновити, оновлення системи, оновлення системи Google Play, оновлення системи Play</string>
+</resources>

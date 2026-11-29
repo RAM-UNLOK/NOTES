@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Verificarea securității Google, Securitate Google, Verificarea securității, Securitatea contului, Securitatea contului Google, Cont Google</string>
+    <string name="safety_center_account_security_summary">Contul Google este protejat</string>
+    <string name="safety_center_app_security_footer">Play Protect îți verifică periodic aplicațiile și dispozitivul pentru a stabili dacă există comportament dăunător. Vei primi o notificare dacă se identifică un risc de securitate.</string>
+    <string name="safety_center_app_security_search_terms">Securitatea aplicațiilor, Play Protect, Google Play Protect, Siguranța aplicațiilor</string>
+    <string name="safety_center_app_security_summary">Scanarea Play Protect este activată</string>
+    <string name="safety_center_device_finder_search_terms">Localizator, Găsirea dispozitivelor, Găsește-mi dispozitivul, Dispozitiv pierdut</string>
+    <string name="safety_center_system_component_update_search_terms">Actualizări, Actualizare, Actualizare de sistem, Actualizări de sistem, Actualizare de sistem Google play, Actualizare de sistem Play</string>
+</resources>

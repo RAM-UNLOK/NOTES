@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Revisión de seguranza de Google, seguranza de Google, Revisión de seguranza, seguranza da conta, seguranza da conta de Google, conta de Google</string>
+    <string name="safety_center_account_security_summary">A Conta de Google está protexida</string>
+    <string name="safety_center_app_security_footer">Play Protect comproba de forma habitual as túas aplicacións e o dispositivo en busca de comportamentos daniños. Recibirás unha notificación en caso de que se atopen riscos para a seguranza.</string>
+    <string name="safety_center_app_security_search_terms">Seguranza das aplicacións, Play Protect, Google Play Protect</string>
+    <string name="safety_center_app_security_summary">A análise de Play Protect está activada</string>
+    <string name="safety_center_device_finder_search_terms">Atopador, atopar dispositivos, Localizar o meu dispositivo, dispositivo perdido</string>
+    <string name="safety_center_system_component_update_search_terms">Actualizacións, actualización, actualización do sistema, actualizacións do sistema, actualización do sistema de Google Play, actualización do sistema de Play</string>
+</resources>

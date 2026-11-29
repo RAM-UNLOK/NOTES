@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">‏فحص الأمان من Google، أمان Google، فحص الأمان، أمان الحساب، أمان حساب Google، حساب Google</string>
+    <string name="safety_center_account_security_summary">‏حساب Google محمي</string>
+    <string name="safety_center_app_security_footer">‏تفحص خدمات \"Play للحماية\" تطبيقاتك وجهازك بشكل دوري بحثًا عن أيّ سلوك ضار. وسيصلك إشعار بأي مخاطر أمان يتم رصدها.</string>
+    <string name="safety_center_app_security_search_terms">‏أمان التطبيقات، Play للحماية، Google Play للحماية، سلامة التطبيقات</string>
+    <string name="safety_center_app_security_summary">‏ميزة الفحص بواسطة خدمات \"Play للحماية\" مفعّلة</string>
+    <string name="safety_center_device_finder_search_terms">مركز العثور، العثور على الأجهزة، العثور على جهازي، جهاز مفقود</string>
+    <string name="safety_center_system_component_update_search_terms">‏تحديثات، تحديث، تحديث النظام، تحديثات النظام، تحديث نظام Google Play، تحديث نظام Play</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Google təhlükəsizlik yoxlanışı, Google Təhlükəsizliyi, Təhlükəsizlik yoxlanışı, Hesab təhlükəsizliyi, Google hesabının təhlükəsizliyi, Google hesabı</string>
+    <string name="safety_center_account_security_summary">Google Hesabı qorunur</string>
+    <string name="safety_center_app_security_footer">Play Protect tətbiqləri və cihazı zərərli fəaliyyət ilə bağlı müntəzəm yoxlayır. Təhlükəsizlik riski aşkar edilərsə, sizə bildiriləcək.</string>
+    <string name="safety_center_app_security_search_terms">Tətbiq təhlükəsizliyi, Play Protect, Google Play Protect, Tətbiq təhlükəsizliyi</string>
+    <string name="safety_center_app_security_summary">Play Protect skanlaması aktivdir</string>
+    <string name="safety_center_device_finder_search_terms">Cihazın tapılması, Cihazların tapılması, Cihazın tapılması, İtmiş cihaz</string>
+    <string name="safety_center_system_component_update_search_terms">Güncəllənmələr, Güncəllənmə, Sistem güncəllənməsi, Sistem güncəllənmələri, Google Play sistem güncəllənməsi, Google Play sistem güncəllənməsi</string>
+</resources>

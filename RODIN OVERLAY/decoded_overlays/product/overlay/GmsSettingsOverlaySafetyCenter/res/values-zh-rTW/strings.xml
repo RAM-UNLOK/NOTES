@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Google 安全檢查, Google 安全性, 安全檢查, 帳號安全性, Google 帳戶安全性, Google 帳戶</string>
+    <string name="safety_center_account_security_summary">Google 帳戶已受到妥善保護</string>
+    <string name="safety_center_app_security_footer">Play 安全防護會定期檢查應用程式和裝置是否出現有害行為。如果發現任何安全性風險，系統會通知你。</string>
+    <string name="safety_center_app_security_search_terms">應用程式安全性, Play 安全防護, Google Play 安全防護, 應用程式安全</string>
+    <string name="safety_center_app_security_summary">Play 安全防護掃描功能已開啟</string>
+    <string name="safety_center_device_finder_search_terms">尋找中心, 尋找裝置, 尋找我的裝置, 裝置遺失</string>
+    <string name="safety_center_system_component_update_search_terms">更新, 系統更新, Google Play 系統更新, Play 系統更新</string>
+</resources>

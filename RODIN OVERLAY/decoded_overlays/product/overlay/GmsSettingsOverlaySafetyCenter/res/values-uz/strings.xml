@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Google xavfsizlik tekshiruvi, Google xavfsizlik , Xavfsizlik tekshiruvi, hisob xavfsizligi, Google hisob xavfsizligi, Google hisobi</string>
+    <string name="safety_center_account_security_summary">Google hisobi himoyalangan</string>
+    <string name="safety_center_app_security_footer">Play Protect himoyalash uchun ilova va qurilmalarni muntazam tekshirib boradi. Barcha xavf-xatarlar haqida xabardor boʻlasiz.</string>
+    <string name="safety_center_app_security_search_terms">Ilovalar xavfsizligi, Play Protect, Google Play Protect, ilova xavfsizligi</string>
+    <string name="safety_center_app_security_summary">Play Protect tekshiruvi yoniq</string>
+    <string name="safety_center_device_finder_search_terms">Find Hub, Qurilmalarni topish, Qurilmam qayerda, Yoʻqolgan qurilma</string>
+    <string name="safety_center_system_component_update_search_terms">Yangilanishlar, yangilanish, tizim yangilanishi, tizim yangilanishlari, Google play tizim yangilanishi, Play tizim yangilanishi</string>
+</resources>

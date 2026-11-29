@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="TextAppearance.DeviceDefault.Notification" parent="@android:style/TextAppearance.Material.Notification">
+        <item name="android:textStyle">normal</item>
+        <item name="android:fontFamily">mipro-normal</item>
+    </style>
+    <style name="TextAppearance.DeviceDefault.Notification.Title" parent="@android:style/TextAppearance.Material.Notification.Title">
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+</resources>

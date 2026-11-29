@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="safety_center_account_security_search_terms">Kontrola zabezpečenia od Googlu, zabezpečenie od Googlu, kontrola zabezpečenia, zabezpečenie účtu, zabezpečenie účtu Google, účet Google</string>
+    <string name="safety_center_account_security_summary">Účet Google je chránený</string>
+    <string name="safety_center_app_security_footer">Play Protect pravidelne kontroluje, či vo vašich aplikáciách a zariadení nedochádza k škodlivému správaniu. Ak sa nájdu bezpečnostné riziká, upozorníme vás.</string>
+    <string name="safety_center_app_security_search_terms">Zabezpečenie aplikácií, Play Protect Google Play Protect, bezpečnosť aplikácií</string>
+    <string name="safety_center_app_security_summary">Kontrola Play Protect je zapnutá</string>
+    <string name="safety_center_device_finder_search_terms">Hľadacie centrum, vyhľadávanie zariadení, Nájdi moje zariadenie, stratené zariadenie</string>
+    <string name="safety_center_system_component_update_search_terms">Aktualizácie, aktualizácia, aktualizácia systému, aktualizácie systému, aktualizácia systému pre Google Play, aktualizácia systému Google Play</string>
+</resources>
